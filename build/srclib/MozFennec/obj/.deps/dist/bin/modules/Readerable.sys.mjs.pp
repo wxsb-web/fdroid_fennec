@@ -1,0 +1,2 @@
+dist/bin/modules/Readerable.sys.mjs: /root/fdroid/build/srclib/MozFennec/toolkit/components/reader/Readerable.js /root/fdroid/build/srclib/MozFennec/toolkit/components/reader/readability/Readability-readerable.js /root/fdroid/build/srclib/MozFennec/toolkit/components/reader/Readerable.sys.mjs
+/root/fdroid/build/srclib/MozFennec/toolkit/components/reader/Readerable.js /root/fdroid/build/srclib/MozFennec/toolkit/components/reader/Readerable.sys.mjs /root/fdroid/build/srclib/MozFennec/toolkit/components/reader/readability/Readability-readerable.js:

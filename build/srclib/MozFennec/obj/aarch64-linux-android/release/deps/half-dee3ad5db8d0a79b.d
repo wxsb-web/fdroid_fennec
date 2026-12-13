@@ -1,0 +1,15 @@
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/deps/half-dee3ad5db8d0a79b.d: /root/fdroid/build/srclib/MozFennec/third_party/rust/half/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/half/src/bfloat.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/half/src/bfloat/convert.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/half/src/binary16.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/half/src/binary16/arch.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/half/src/binary16/arch/aarch64.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/half/src/leading_zeros.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/half/src/num_traits.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/half/src/slice.rs
+
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/deps/libhalf-dee3ad5db8d0a79b.rlib: /root/fdroid/build/srclib/MozFennec/third_party/rust/half/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/half/src/bfloat.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/half/src/bfloat/convert.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/half/src/binary16.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/half/src/binary16/arch.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/half/src/binary16/arch/aarch64.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/half/src/leading_zeros.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/half/src/num_traits.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/half/src/slice.rs
+
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/deps/libhalf-dee3ad5db8d0a79b.rmeta: /root/fdroid/build/srclib/MozFennec/third_party/rust/half/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/half/src/bfloat.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/half/src/bfloat/convert.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/half/src/binary16.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/half/src/binary16/arch.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/half/src/binary16/arch/aarch64.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/half/src/leading_zeros.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/half/src/num_traits.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/half/src/slice.rs
+
+/root/fdroid/build/srclib/MozFennec/third_party/rust/half/src/lib.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/half/src/bfloat.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/half/src/bfloat/convert.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/half/src/binary16.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/half/src/binary16/arch.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/half/src/binary16/arch/aarch64.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/half/src/leading_zeros.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/half/src/num_traits.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/half/src/slice.rs:

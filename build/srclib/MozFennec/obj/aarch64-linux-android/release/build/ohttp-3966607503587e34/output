@@ -1,0 +1,9 @@
+cargo:rerun-if-env-changed=NSS_DIR
+cargo:rustc-link-lib=dylib=nss3
+cargo:rustc-link-search=native=/root/fdroid/build/srclib/MozFennec/obj/security
+cargo:rerun-if-changed=bindings/bindings.toml
+cargo:rerun-if-changed=bindings/nspr_err.h
+cargo:rerun-if-changed=bindings/nss_init.h
+cargo:rerun-if-changed=bindings/nspr_error.h
+cargo:rerun-if-changed=bindings/nss_p11.h
+cargo:rerun-if-changed=bindings/nss_secerr.h

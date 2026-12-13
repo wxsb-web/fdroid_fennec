@@ -1,0 +1,2 @@
+cargo:rerun-if-changed=
+cargo:include-dir=/root/fdroid/build/srclib/MozFennec/third_party/rust/encoding_c_mem/include

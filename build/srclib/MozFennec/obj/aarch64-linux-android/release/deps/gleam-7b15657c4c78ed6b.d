@@ -1,0 +1,15 @@
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/deps/gleam-7b15657c4c78ed6b.d: /root/fdroid/build/srclib/MozFennec/third_party/rust/gleam/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/gleam/src/gl.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/gleam/src/gl_fns.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/gleam/src/gles_fns.rs /root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/build/gleam-fec6fe7785c160f6/out/gl_and_gles_bindings.rs /root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/build/gleam-fec6fe7785c160f6/out/gl_bindings.rs /root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/build/gleam-fec6fe7785c160f6/out/gles_bindings.rs
+
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/deps/libgleam-7b15657c4c78ed6b.rlib: /root/fdroid/build/srclib/MozFennec/third_party/rust/gleam/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/gleam/src/gl.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/gleam/src/gl_fns.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/gleam/src/gles_fns.rs /root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/build/gleam-fec6fe7785c160f6/out/gl_and_gles_bindings.rs /root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/build/gleam-fec6fe7785c160f6/out/gl_bindings.rs /root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/build/gleam-fec6fe7785c160f6/out/gles_bindings.rs
+
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/deps/libgleam-7b15657c4c78ed6b.rmeta: /root/fdroid/build/srclib/MozFennec/third_party/rust/gleam/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/gleam/src/gl.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/gleam/src/gl_fns.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/gleam/src/gles_fns.rs /root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/build/gleam-fec6fe7785c160f6/out/gl_and_gles_bindings.rs /root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/build/gleam-fec6fe7785c160f6/out/gl_bindings.rs /root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/build/gleam-fec6fe7785c160f6/out/gles_bindings.rs
+
+/root/fdroid/build/srclib/MozFennec/third_party/rust/gleam/src/lib.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/gleam/src/gl.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/gleam/src/gl_fns.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/gleam/src/gles_fns.rs:
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/build/gleam-fec6fe7785c160f6/out/gl_and_gles_bindings.rs:
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/build/gleam-fec6fe7785c160f6/out/gl_bindings.rs:
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/build/gleam-fec6fe7785c160f6/out/gles_bindings.rs:
+
+# env-dep:OUT_DIR=/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/build/gleam-fec6fe7785c160f6/out

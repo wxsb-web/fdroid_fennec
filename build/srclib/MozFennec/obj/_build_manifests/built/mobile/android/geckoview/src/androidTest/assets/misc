@@ -1,0 +1,15 @@
+5
+1_tests/testing/mochitest/tests/junit/browsing-data.xpi/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/androidTest/assets/web_extensions/browsing-data.xpi
+1_tests/testing/mochitest/tests/junit/download-flags-false.xpi/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/androidTest/assets/web_extensions/download-flags-false.xpi
+1_tests/testing/mochitest/tests/junit/download-flags-true.xpi/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/androidTest/assets/web_extensions/download-flags-true.xpi
+1_tests/testing/mochitest/tests/junit/download-onChanged.xpi/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/androidTest/assets/web_extensions/download-onChanged.xpi
+1_tests/testing/mochitest/tests/junit/page-history.xpi/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/androidTest/assets/web_extensions/page-history.xpi
+1_tests/testing/mochitest/tests/junit/permission-request.xpi/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/androidTest/assets/web_extensions/permission-request.xpi
+1_tests/testing/mochitest/tests/junit/tabs-activate-remove-2.xpi/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/androidTest/assets/web_extensions/tabs-activate-remove-2.xpi
+1_tests/testing/mochitest/tests/junit/tabs-activate-remove.xpi/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/androidTest/assets/web_extensions/tabs-activate-remove.xpi
+1_tests/testing/mochitest/tests/junit/update-1.xpi/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/androidTest/assets/web_extensions/update-1.xpi
+1_tests/testing/mochitest/tests/junit/update-2.xpi/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/androidTest/assets/web_extensions/update-2.xpi
+1_tests/testing/mochitest/tests/junit/update-postpone-1.xpi/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/androidTest/assets/web_extensions/update-postpone-1.xpi
+1_tests/testing/mochitest/tests/junit/update-postpone-2.xpi/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/androidTest/assets/web_extensions/update-postpone-2.xpi
+1_tests/testing/mochitest/tests/junit/update-with-perms-1.xpi/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/androidTest/assets/web_extensions/update-with-perms-1.xpi
+1_tests/testing/mochitest/tests/junit/update-with-perms-2.xpi/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/androidTest/assets/web_extensions/update-with-perms-2.xpi

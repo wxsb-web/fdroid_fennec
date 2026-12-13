@@ -1,0 +1,6 @@
+cargo:rustc-link-search=native=/root/fdroid/build/srclib/MozFennec/obj/dist/bin
+cargo:rustc-link-lib=dylib=nss3
+cargo:rustc-link-lib=dylib=mozglue
+cargo:rustc-link-search=native=/root/fdroid/build/srclib/MozFennec/obj/dist/lib
+cargo:rustc-link-lib=static=mozpkix
+cargo:rustc-link-lib=static=pure_virtual

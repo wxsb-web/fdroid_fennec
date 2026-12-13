@@ -1,0 +1,16 @@
+# THIS FILE WAS AUTOMATICALLY GENERATED. DO NOT MODIFY BY HAND.
+
+["include:dom/cache/test/marionette/manifest.toml"]
+["include:dom/indexedDB/test/marionette/manifest.toml"]
+["include:dom/notification/test/marionette/manifest.toml"]
+["include:dom/quota/test/marionette/manifest.toml"]
+["include:dom/workers/test/marionette/manifest.toml"]
+["include:extensions/pref/autoconfig/test/marionette/manifest.toml"]
+["include:ipc/glue/test/marionette/manifest.toml"]
+["include:layout/base/tests/marionette/manifest.toml"]
+["include:testing/marionette/harness/marionette_harness/tests/unit/unit-tests.toml"]
+["include:toolkit/components/antitracking/bouncetrackingprotection/test/marionette/manifest.toml"]
+["include:toolkit/components/cleardata/tests/marionette/manifest.toml"]
+["include:toolkit/components/downloads/test/marionette/manifest.toml"]
+["include:toolkit/modules/tests/marionette/manifest.toml"]
+["include:toolkit/xre/test/marionette/manifest.toml"]

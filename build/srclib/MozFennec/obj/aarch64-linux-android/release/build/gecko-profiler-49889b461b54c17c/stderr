@@ -1,0 +1,4 @@
+clang diag: /root/fdroid/build/srclib/llvm/build/stage1/clang/lib/clang/22/include/__stddef_offsetof.h:16:24: warning: 'offsetof' on non-standard-layout type 'ArenaChunkBase' [-Winvalid-offsetof]
+clang diag: /root/fdroid/build/srclib/llvm/build/stage1/clang/lib/clang/22/include/__stddef_offsetof.h:16:24: warning: 'offsetof' on non-standard-layout type 'ArenaChunkBase' [-Winvalid-offsetof]
+clang diag: /root/fdroid/build/srclib/llvm/build/stage1/clang/lib/clang/22/include/__stddef_offsetof.h:16:24: warning: 'offsetof' on non-standard-layout type 'ArenaChunkInfo' [-Winvalid-offsetof]
+clang diag: /root/fdroid/build/srclib/llvm/build/stage1/clang/lib/clang/22/include/__stddef_offsetof.h:16:24: warning: 'offsetof' on non-standard-layout type 'BaseProxyHandler' [-Winvalid-offsetof]

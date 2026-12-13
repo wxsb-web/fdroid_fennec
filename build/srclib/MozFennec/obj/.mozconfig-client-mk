@@ -1,0 +1,4 @@
+MOZ_OBJDIR=/root/fdroid/build/srclib/MozFennec/obj
+OBJDIR=/root/fdroid/build/srclib/MozFennec/obj
+FOUND_MOZCONFIG=/root/fdroid/build/srclib/MozFennec/mozconfig
+export FOUND_MOZCONFIG

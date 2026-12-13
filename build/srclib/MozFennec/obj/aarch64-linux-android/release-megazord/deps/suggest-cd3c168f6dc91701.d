@@ -1,0 +1,21 @@
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release-megazord/deps/suggest-cd3c168f6dc91701.d: third_party/application-services/components/suggest/src/lib.rs third_party/application-services/components/suggest/src/config.rs third_party/application-services/components/suggest/src/db.rs third_party/application-services/components/suggest/src/error.rs third_party/application-services/components/suggest/src/geoname.rs third_party/application-services/components/suggest/src/metrics.rs third_party/application-services/components/suggest/src/provider.rs third_party/application-services/components/suggest/src/query.rs third_party/application-services/components/suggest/src/rs.rs third_party/application-services/components/suggest/src/schema.rs third_party/application-services/components/suggest/src/store.rs third_party/application-services/components/suggest/src/suggestion.rs third_party/application-services/components/suggest/src/util.rs third_party/application-services/components/suggest/src/weather.rs third_party/application-services/components/suggest/src/yelp.rs
+
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release-megazord/deps/libsuggest-cd3c168f6dc91701.rlib: third_party/application-services/components/suggest/src/lib.rs third_party/application-services/components/suggest/src/config.rs third_party/application-services/components/suggest/src/db.rs third_party/application-services/components/suggest/src/error.rs third_party/application-services/components/suggest/src/geoname.rs third_party/application-services/components/suggest/src/metrics.rs third_party/application-services/components/suggest/src/provider.rs third_party/application-services/components/suggest/src/query.rs third_party/application-services/components/suggest/src/rs.rs third_party/application-services/components/suggest/src/schema.rs third_party/application-services/components/suggest/src/store.rs third_party/application-services/components/suggest/src/suggestion.rs third_party/application-services/components/suggest/src/util.rs third_party/application-services/components/suggest/src/weather.rs third_party/application-services/components/suggest/src/yelp.rs
+
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release-megazord/deps/libsuggest-cd3c168f6dc91701.rmeta: third_party/application-services/components/suggest/src/lib.rs third_party/application-services/components/suggest/src/config.rs third_party/application-services/components/suggest/src/db.rs third_party/application-services/components/suggest/src/error.rs third_party/application-services/components/suggest/src/geoname.rs third_party/application-services/components/suggest/src/metrics.rs third_party/application-services/components/suggest/src/provider.rs third_party/application-services/components/suggest/src/query.rs third_party/application-services/components/suggest/src/rs.rs third_party/application-services/components/suggest/src/schema.rs third_party/application-services/components/suggest/src/store.rs third_party/application-services/components/suggest/src/suggestion.rs third_party/application-services/components/suggest/src/util.rs third_party/application-services/components/suggest/src/weather.rs third_party/application-services/components/suggest/src/yelp.rs
+
+third_party/application-services/components/suggest/src/lib.rs:
+third_party/application-services/components/suggest/src/config.rs:
+third_party/application-services/components/suggest/src/db.rs:
+third_party/application-services/components/suggest/src/error.rs:
+third_party/application-services/components/suggest/src/geoname.rs:
+third_party/application-services/components/suggest/src/metrics.rs:
+third_party/application-services/components/suggest/src/provider.rs:
+third_party/application-services/components/suggest/src/query.rs:
+third_party/application-services/components/suggest/src/rs.rs:
+third_party/application-services/components/suggest/src/schema.rs:
+third_party/application-services/components/suggest/src/store.rs:
+third_party/application-services/components/suggest/src/suggestion.rs:
+third_party/application-services/components/suggest/src/util.rs:
+third_party/application-services/components/suggest/src/weather.rs:
+third_party/application-services/components/suggest/src/yelp.rs:

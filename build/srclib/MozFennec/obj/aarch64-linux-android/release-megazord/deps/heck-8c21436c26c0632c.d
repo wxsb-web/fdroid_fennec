@@ -1,0 +1,15 @@
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release-megazord/deps/heck-8c21436c26c0632c.d: /root/fdroid/build/srclib/MozFennec/third_party/rust/heck/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/heck/src/kebab.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/heck/src/lower_camel.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/heck/src/shouty_kebab.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/heck/src/shouty_snake.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/heck/src/snake.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/heck/src/title.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/heck/src/train.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/heck/src/upper_camel.rs
+
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release-megazord/deps/libheck-8c21436c26c0632c.rlib: /root/fdroid/build/srclib/MozFennec/third_party/rust/heck/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/heck/src/kebab.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/heck/src/lower_camel.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/heck/src/shouty_kebab.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/heck/src/shouty_snake.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/heck/src/snake.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/heck/src/title.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/heck/src/train.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/heck/src/upper_camel.rs
+
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release-megazord/deps/libheck-8c21436c26c0632c.rmeta: /root/fdroid/build/srclib/MozFennec/third_party/rust/heck/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/heck/src/kebab.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/heck/src/lower_camel.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/heck/src/shouty_kebab.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/heck/src/shouty_snake.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/heck/src/snake.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/heck/src/title.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/heck/src/train.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/heck/src/upper_camel.rs
+
+/root/fdroid/build/srclib/MozFennec/third_party/rust/heck/src/lib.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/heck/src/kebab.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/heck/src/lower_camel.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/heck/src/shouty_kebab.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/heck/src/shouty_snake.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/heck/src/snake.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/heck/src/title.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/heck/src/train.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/heck/src/upper_camel.rs:

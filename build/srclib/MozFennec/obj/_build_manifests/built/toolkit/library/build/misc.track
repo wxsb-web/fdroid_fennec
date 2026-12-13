@@ -1,0 +1,4 @@
+5
+1dist/bin/dependentlibs.list/root/fdroid/build/srclib/MozFennec/obj/toolkit/library/build/dependentlibs.list
+1dist/bin/dependentlibs.list.gtest/root/fdroid/build/srclib/MozFennec/obj/toolkit/library/build/dependentlibs.list.gtest
+1dist/bin/libxul.so-gdb.py/root/fdroid/build/srclib/MozFennec/toolkit/library/libxul.so-gdb.py

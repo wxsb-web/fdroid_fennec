@@ -1,0 +1,14 @@
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release-megazord/deps/bitflags-b292c920e4977b74.d: /root/fdroid/build/srclib/MozFennec/third_party/rust/bitflags/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/bitflags/src/iter.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/bitflags/src/parser.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/bitflags/src/traits.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/bitflags/src/public.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/bitflags/src/internal.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/bitflags/src/external.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/bitflags/src/external/serde.rs
+
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release-megazord/deps/libbitflags-b292c920e4977b74.rlib: /root/fdroid/build/srclib/MozFennec/third_party/rust/bitflags/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/bitflags/src/iter.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/bitflags/src/parser.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/bitflags/src/traits.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/bitflags/src/public.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/bitflags/src/internal.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/bitflags/src/external.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/bitflags/src/external/serde.rs
+
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release-megazord/deps/libbitflags-b292c920e4977b74.rmeta: /root/fdroid/build/srclib/MozFennec/third_party/rust/bitflags/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/bitflags/src/iter.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/bitflags/src/parser.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/bitflags/src/traits.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/bitflags/src/public.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/bitflags/src/internal.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/bitflags/src/external.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/bitflags/src/external/serde.rs
+
+/root/fdroid/build/srclib/MozFennec/third_party/rust/bitflags/src/lib.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/bitflags/src/iter.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/bitflags/src/parser.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/bitflags/src/traits.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/bitflags/src/public.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/bitflags/src/internal.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/bitflags/src/external.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/bitflags/src/external/serde.rs:

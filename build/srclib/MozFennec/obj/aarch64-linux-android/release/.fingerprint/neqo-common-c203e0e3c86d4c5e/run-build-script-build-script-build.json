@@ -1,0 +1,1 @@
+{"rustc":7458672600737419911,"features":"","declared_features":"","target":0,"profile":0,"path":0,"deps":[[8948881822175150881,"build_script_build",false,12430212515420088952]],"local":[{"Precalculated":"0.36.0"}],"rustflags":["-C","debuginfo=2","-C","strip=none","--cap-lints","warn","-Cembed-bitcode=yes","-C","codegen-units=1"],"config":0,"compile_kind":0}

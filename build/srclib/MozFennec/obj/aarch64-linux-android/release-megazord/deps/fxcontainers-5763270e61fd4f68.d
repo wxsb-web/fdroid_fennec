@@ -1,0 +1,15 @@
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release-megazord/deps/fxcontainers-5763270e61fd4f68.d: third_party/application-services/components/fxcontainers/src/lib.rs third_party/application-services/components/fxcontainers/src/container.rs third_party/application-services/components/fxcontainers/src/data.rs third_party/application-services/components/fxcontainers/src/defaults.rs third_party/application-services/components/fxcontainers/src/definitions.rs third_party/application-services/components/fxcontainers/src/error.rs third_party/application-services/components/fxcontainers/src/format/mod.rs third_party/application-services/components/fxcontainers/src/format/migrations.rs third_party/application-services/components/fxcontainers/src/store.rs
+
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release-megazord/deps/libfxcontainers-5763270e61fd4f68.rlib: third_party/application-services/components/fxcontainers/src/lib.rs third_party/application-services/components/fxcontainers/src/container.rs third_party/application-services/components/fxcontainers/src/data.rs third_party/application-services/components/fxcontainers/src/defaults.rs third_party/application-services/components/fxcontainers/src/definitions.rs third_party/application-services/components/fxcontainers/src/error.rs third_party/application-services/components/fxcontainers/src/format/mod.rs third_party/application-services/components/fxcontainers/src/format/migrations.rs third_party/application-services/components/fxcontainers/src/store.rs
+
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release-megazord/deps/libfxcontainers-5763270e61fd4f68.rmeta: third_party/application-services/components/fxcontainers/src/lib.rs third_party/application-services/components/fxcontainers/src/container.rs third_party/application-services/components/fxcontainers/src/data.rs third_party/application-services/components/fxcontainers/src/defaults.rs third_party/application-services/components/fxcontainers/src/definitions.rs third_party/application-services/components/fxcontainers/src/error.rs third_party/application-services/components/fxcontainers/src/format/mod.rs third_party/application-services/components/fxcontainers/src/format/migrations.rs third_party/application-services/components/fxcontainers/src/store.rs
+
+third_party/application-services/components/fxcontainers/src/lib.rs:
+third_party/application-services/components/fxcontainers/src/container.rs:
+third_party/application-services/components/fxcontainers/src/data.rs:
+third_party/application-services/components/fxcontainers/src/defaults.rs:
+third_party/application-services/components/fxcontainers/src/definitions.rs:
+third_party/application-services/components/fxcontainers/src/error.rs:
+third_party/application-services/components/fxcontainers/src/format/mod.rs:
+third_party/application-services/components/fxcontainers/src/format/migrations.rs:
+third_party/application-services/components/fxcontainers/src/store.rs:

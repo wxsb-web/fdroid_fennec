@@ -1,0 +1,43 @@
+{
+  "mozconfig": {
+    "configure_args": [
+      "--disable-crashreporter",
+      "--disable-debug",
+      "--disable-tests",
+      "--disable-updater",
+      "--enable-application=mobile/android",
+      "--enable-appservices-in-tree",
+      "--enable-release",
+      "--enable-update-channel=release",
+      "--target=aarch64-linux-android",
+      "--with-android-ndk=/root/fdroid/sdk/ndk/30.0.16248370",
+      "--with-android-sdk=/root/fdroid/sdk",
+      "--with-java-bin-path=/usr/lib/jvm/java-25-openjdk-amd64/bin",
+      "--with-gradle=/root/fdroid/bin/gradle",
+      "--with-wasi-sysroot=/root/fdroid/build/srclib/wasi-sdk/build/sysroot/install/share/wasi-sysroot",
+      "CC=/root/fdroid/build/srclib/llvm/build/stage1/clang/bin/clang",
+      "CXX=/root/fdroid/build/srclib/llvm/build/stage1/clang/bin/clang++",
+      "STRIP=/root/fdroid/build/srclib/llvm/build/stage1/clang/bin/llvm-strip"
+    ],
+    "env": {
+      "added": {},
+      "modified": {},
+      "removed": {},
+      "unmodified": {}
+    },
+    "make_extra": [],
+    "make_flags": [],
+    "path": "/root/fdroid/build/srclib/MozFennec/mozconfig",
+    "topobjdir": "/root/fdroid/build/srclib/MozFennec/obj",
+    "vars": {
+      "added": {
+        "_mozconfig_opt": "MOZ_OBJDIR=@TOPSRCDIR@/obj"
+      },
+      "modified": {},
+      "removed": {},
+      "unmodified": {}
+    }
+  },
+  "topobjdir": "/root/fdroid/build/srclib/MozFennec/obj",
+  "topsrcdir": "/root/fdroid/build/srclib/MozFennec"
+}

@@ -1,0 +1,148 @@
+cargo:rerun-if-changed=res
+cargo:rerun-if-changed=res/base.glsl
+cargo:rerun-if-changed=res/blend.glsl
+cargo:rerun-if-changed=res/border_shared.glsl
+cargo:rerun-if-changed=res/composite.glsl
+cargo:rerun-if-changed=res/cs_blur.glsl
+cargo:rerun-if-changed=res/cs_border_segment.glsl
+cargo:rerun-if-changed=res/cs_border_solid.glsl
+cargo:rerun-if-changed=res/cs_line_decoration.glsl
+cargo:rerun-if-changed=res/cs_path_tile.glsl
+cargo:rerun-if-changed=res/cs_scale.glsl
+cargo:rerun-if-changed=res/cs_svg_filter_node.glsl
+cargo:rerun-if-changed=res/debug.glsl
+cargo:rerun-if-changed=res/debug_color.glsl
+cargo:rerun-if-changed=res/debug_font.glsl
+cargo:rerun-if-changed=res/dithering.glsl
+cargo:rerun-if-changed=res/ellipse.glsl
+cargo:rerun-if-changed=res/gpu_buffer.glsl
+cargo:rerun-if-changed=res/image_source.glsl
+cargo:rerun-if-changed=res/path_tile.glsl
+cargo:rerun-if-changed=res/prim_shared.glsl
+cargo:rerun-if-changed=res/ps_clear.glsl
+cargo:rerun-if-changed=res/ps_copy.glsl
+cargo:rerun-if-changed=res/ps_path_tile.glsl
+cargo:rerun-if-changed=res/ps_quad.glsl
+cargo:rerun-if-changed=res/ps_quad_backdrop.glsl
+cargo:rerun-if-changed=res/ps_quad_blend.glsl
+cargo:rerun-if-changed=res/ps_quad_box_shadow.glsl
+cargo:rerun-if-changed=res/ps_quad_gradient.glsl
+cargo:rerun-if-changed=res/ps_quad_mask.glsl
+cargo:rerun-if-changed=res/ps_quad_mix_blend.glsl
+cargo:rerun-if-changed=res/ps_quad_repeat.glsl
+cargo:rerun-if-changed=res/ps_quad_textured.glsl
+cargo:rerun-if-changed=res/ps_quad_yuv.glsl
+cargo:rerun-if-changed=res/ps_split_composite.glsl
+cargo:rerun-if-changed=res/ps_text_run.glsl
+cargo:rerun-if-changed=res/rect.glsl
+cargo:rerun-if-changed=res/render_task.glsl
+cargo:rerun-if-changed=res/sample_color0.glsl
+cargo:rerun-if-changed=res/shared.glsl
+cargo:rerun-if-changed=res/shared_other.glsl
+cargo:rerun-if-changed=res/transform.glsl
+cargo:rerun-if-changed=res/yuv.glsl
+cargo:rerun-if-env-changed=WR_SHADER_OVERRIDE_DIR
+Optimizing shader ShaderOptimizationInput { shader_name: "ps_quad_blend", config: "TEXTURE_2D", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "ps_quad_blend", config: "TEXTURE_2D", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "ps_quad_mask", config: "", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "ps_quad_mask", config: "", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "ps_quad_mask", config: "FAST_PATH", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "ps_quad_mask", config: "FAST_PATH", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "ps_quad_mask", config: "SUPERELLIPSE", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "ps_quad_mask", config: "SUPERELLIPSE", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "ps_quad_repeat", config: "", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "ps_quad_repeat", config: "", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "debug_font", config: "", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "debug_font", config: "", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "debug_color", config: "", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "debug_color", config: "", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "cs_svg_filter_node", config: "", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "cs_svg_filter_node", config: "", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "cs_border_segment", config: "", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "cs_border_segment", config: "", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "cs_border_segment", config: "SUPERELLIPSE", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "cs_border_segment", config: "SUPERELLIPSE", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "composite", config: "TEXTURE_2D", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "composite", config: "TEXTURE_2D", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "composite", config: "TEXTURE_EXTERNAL", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "composite", config: "TEXTURE_EXTERNAL", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "composite", config: "TEXTURE_EXTERNAL_ESSL1", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "composite", config: "TEXTURE_EXTERNAL_ESSL1", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "composite", config: "TEXTURE_2D,YUV", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "composite", config: "TEXTURE_2D,YUV", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "composite", config: "TEXTURE_EXTERNAL,YUV", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "composite", config: "TEXTURE_EXTERNAL,YUV", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "composite", config: "FAST_PATH,TEXTURE_2D", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "composite", config: "FAST_PATH,TEXTURE_2D", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "composite", config: "FAST_PATH,TEXTURE_2D,YUV", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "composite", config: "FAST_PATH,TEXTURE_2D,YUV", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "composite", config: "FAST_PATH,TEXTURE_EXTERNAL", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "composite", config: "FAST_PATH,TEXTURE_EXTERNAL", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "composite", config: "FAST_PATH,TEXTURE_EXTERNAL,YUV", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "composite", config: "FAST_PATH,TEXTURE_EXTERNAL,YUV", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "composite", config: "FAST_PATH,TEXTURE_EXTERNAL_ESSL1", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "composite", config: "FAST_PATH,TEXTURE_EXTERNAL_ESSL1", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "ps_split_composite", config: "", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "ps_split_composite", config: "", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "ps_quad_mix_blend", config: "TEXTURE_2D", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "ps_quad_mix_blend", config: "TEXTURE_2D", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "ps_quad_gradient", config: "", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "ps_quad_gradient", config: "", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "cs_path_tile", config: "PATH_SSAA4", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "cs_path_tile", config: "PATH_SSAA4", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "cs_path_tile", config: "PATH_SSAA8", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "cs_path_tile", config: "PATH_SSAA8", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "cs_path_tile", config: "", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "cs_path_tile", config: "", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "cs_blur", config: "ALPHA_TARGET", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "cs_blur", config: "ALPHA_TARGET", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "cs_blur", config: "COLOR_TARGET", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "cs_blur", config: "COLOR_TARGET", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "cs_border_solid", config: "", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "cs_border_solid", config: "", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "cs_border_solid", config: "SUPERELLIPSE", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "cs_border_solid", config: "SUPERELLIPSE", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "ps_quad_yuv", config: "TEXTURE_2D", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "ps_quad_yuv", config: "TEXTURE_2D", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "ps_quad_yuv", config: "TEXTURE_EXTERNAL", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "ps_quad_yuv", config: "TEXTURE_EXTERNAL", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "ps_path_tile", config: "PATH_SSAA4", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "ps_path_tile", config: "PATH_SSAA4", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "ps_path_tile", config: "PATH_SSAA8", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "ps_path_tile", config: "PATH_SSAA8", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "ps_path_tile", config: "", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "ps_path_tile", config: "", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "ps_quad_backdrop", config: "TEXTURE_2D", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "ps_quad_backdrop", config: "TEXTURE_2D", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "ps_copy", config: "", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "ps_copy", config: "", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "cs_line_decoration", config: "", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "cs_line_decoration", config: "", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "ps_text_run", config: "ALPHA_PASS,TEXTURE_2D", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "ps_text_run", config: "ALPHA_PASS,TEXTURE_2D", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "ps_text_run", config: "ALPHA_PASS,GLYPH_TRANSFORM,TEXTURE_2D", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "ps_text_run", config: "ALPHA_PASS,GLYPH_TRANSFORM,TEXTURE_2D", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "ps_text_run", config: "DEBUG_OVERDRAW,TEXTURE_2D", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "ps_text_run", config: "DEBUG_OVERDRAW,TEXTURE_2D", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "ps_text_run", config: "ALPHA_PASS,DUAL_SOURCE_BLENDING,TEXTURE_2D", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "ps_text_run", config: "ALPHA_PASS,DUAL_SOURCE_BLENDING,TEXTURE_2D", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "ps_text_run", config: "ALPHA_PASS,DUAL_SOURCE_BLENDING,GLYPH_TRANSFORM,TEXTURE_2D", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "ps_text_run", config: "ALPHA_PASS,DUAL_SOURCE_BLENDING,GLYPH_TRANSFORM,TEXTURE_2D", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "ps_text_run", config: "DEBUG_OVERDRAW,DUAL_SOURCE_BLENDING,TEXTURE_2D", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "ps_text_run", config: "DEBUG_OVERDRAW,DUAL_SOURCE_BLENDING,TEXTURE_2D", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "ps_clear", config: "", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "ps_clear", config: "", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "cs_scale", config: "TEXTURE_2D", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "cs_scale", config: "TEXTURE_2D", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "cs_scale", config: "TEXTURE_EXTERNAL", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "cs_scale", config: "TEXTURE_EXTERNAL", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "cs_scale", config: "TEXTURE_EXTERNAL_ESSL1", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "cs_scale", config: "TEXTURE_EXTERNAL_ESSL1", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "ps_quad_textured", config: "TEXTURE_2D", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "ps_quad_textured", config: "TEXTURE_2D", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "ps_quad_textured", config: "TEXTURE_EXTERNAL", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "ps_quad_textured", config: "TEXTURE_EXTERNAL", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "ps_quad_box_shadow", config: "", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "ps_quad_box_shadow", config: "", gl_version: Gles }
+Optimizing shader ShaderOptimizationInput { shader_name: "ps_quad_box_shadow", config: "SUPERELLIPSE", gl_version: Gles }
+Finished optimizing shader ShaderOptimizationInput { shader_name: "ps_quad_box_shadow", config: "SUPERELLIPSE", gl_version: Gles }

@@ -1,0 +1,18 @@
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/deps/gecko_trace-a03d9eee58a41a66.d: toolkit/components/gecko-trace/src/lib.rs toolkit/components/gecko-trace/src/collector.rs toolkit/components/gecko-trace/src/glean_adapter.rs toolkit/components/gecko-trace/src/proto.rs /root/fdroid/build/srclib/MozFennec/obj/toolkit/components/gecko-trace/src/generated/glean_adapter.rs /root/fdroid/build/srclib/MozFennec/third_party/opentelemetry-cpp/third_party/opentelemetry-proto/opentelemetry.proto.common.v1.rs /root/fdroid/build/srclib/MozFennec/third_party/opentelemetry-cpp/third_party/opentelemetry-proto/opentelemetry.proto.trace.v1.rs /root/fdroid/build/srclib/MozFennec/third_party/opentelemetry-cpp/third_party/opentelemetry-proto/opentelemetry.proto.resource.v1.rs /root/fdroid/build/srclib/MozFennec/third_party/opentelemetry-cpp/third_party/opentelemetry-proto/opentelemetry.proto.collector.trace.v1.rs
+
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/deps/libgecko_trace-a03d9eee58a41a66.rlib: toolkit/components/gecko-trace/src/lib.rs toolkit/components/gecko-trace/src/collector.rs toolkit/components/gecko-trace/src/glean_adapter.rs toolkit/components/gecko-trace/src/proto.rs /root/fdroid/build/srclib/MozFennec/obj/toolkit/components/gecko-trace/src/generated/glean_adapter.rs /root/fdroid/build/srclib/MozFennec/third_party/opentelemetry-cpp/third_party/opentelemetry-proto/opentelemetry.proto.common.v1.rs /root/fdroid/build/srclib/MozFennec/third_party/opentelemetry-cpp/third_party/opentelemetry-proto/opentelemetry.proto.trace.v1.rs /root/fdroid/build/srclib/MozFennec/third_party/opentelemetry-cpp/third_party/opentelemetry-proto/opentelemetry.proto.resource.v1.rs /root/fdroid/build/srclib/MozFennec/third_party/opentelemetry-cpp/third_party/opentelemetry-proto/opentelemetry.proto.collector.trace.v1.rs
+
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/deps/libgecko_trace-a03d9eee58a41a66.rmeta: toolkit/components/gecko-trace/src/lib.rs toolkit/components/gecko-trace/src/collector.rs toolkit/components/gecko-trace/src/glean_adapter.rs toolkit/components/gecko-trace/src/proto.rs /root/fdroid/build/srclib/MozFennec/obj/toolkit/components/gecko-trace/src/generated/glean_adapter.rs /root/fdroid/build/srclib/MozFennec/third_party/opentelemetry-cpp/third_party/opentelemetry-proto/opentelemetry.proto.common.v1.rs /root/fdroid/build/srclib/MozFennec/third_party/opentelemetry-cpp/third_party/opentelemetry-proto/opentelemetry.proto.trace.v1.rs /root/fdroid/build/srclib/MozFennec/third_party/opentelemetry-cpp/third_party/opentelemetry-proto/opentelemetry.proto.resource.v1.rs /root/fdroid/build/srclib/MozFennec/third_party/opentelemetry-cpp/third_party/opentelemetry-proto/opentelemetry.proto.collector.trace.v1.rs
+
+toolkit/components/gecko-trace/src/lib.rs:
+toolkit/components/gecko-trace/src/collector.rs:
+toolkit/components/gecko-trace/src/glean_adapter.rs:
+toolkit/components/gecko-trace/src/proto.rs:
+/root/fdroid/build/srclib/MozFennec/obj/toolkit/components/gecko-trace/src/generated/glean_adapter.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/opentelemetry-cpp/third_party/opentelemetry-proto/opentelemetry.proto.common.v1.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/opentelemetry-cpp/third_party/opentelemetry-proto/opentelemetry.proto.trace.v1.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/opentelemetry-cpp/third_party/opentelemetry-proto/opentelemetry.proto.resource.v1.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/opentelemetry-cpp/third_party/opentelemetry-proto/opentelemetry.proto.collector.trace.v1.rs:
+
+# env-dep:MOZ_TOPOBJDIR=/root/fdroid/build/srclib/MozFennec/obj
+# env-dep:MOZ_TOPSRCDIR=/root/fdroid/build/srclib/MozFennec

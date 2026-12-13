@@ -1,0 +1,16 @@
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release-megazord/deps/sql_support-4dbc28896002afaa.d: third_party/application-services/components/support/sql/src/lib.rs third_party/application-services/components/support/sql/src/conn_ext.rs third_party/application-services/components/support/sql/src/debug_tools.rs third_party/application-services/components/support/sql/src/each_chunk.rs third_party/application-services/components/support/sql/src/lazy.rs third_party/application-services/components/support/sql/src/maintenance.rs third_party/application-services/components/support/sql/src/maybe_cached.rs third_party/application-services/components/support/sql/src/open_database.rs third_party/application-services/components/support/sql/src/path.rs third_party/application-services/components/support/sql/src/repeat.rs
+
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release-megazord/deps/libsql_support-4dbc28896002afaa.rlib: third_party/application-services/components/support/sql/src/lib.rs third_party/application-services/components/support/sql/src/conn_ext.rs third_party/application-services/components/support/sql/src/debug_tools.rs third_party/application-services/components/support/sql/src/each_chunk.rs third_party/application-services/components/support/sql/src/lazy.rs third_party/application-services/components/support/sql/src/maintenance.rs third_party/application-services/components/support/sql/src/maybe_cached.rs third_party/application-services/components/support/sql/src/open_database.rs third_party/application-services/components/support/sql/src/path.rs third_party/application-services/components/support/sql/src/repeat.rs
+
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release-megazord/deps/libsql_support-4dbc28896002afaa.rmeta: third_party/application-services/components/support/sql/src/lib.rs third_party/application-services/components/support/sql/src/conn_ext.rs third_party/application-services/components/support/sql/src/debug_tools.rs third_party/application-services/components/support/sql/src/each_chunk.rs third_party/application-services/components/support/sql/src/lazy.rs third_party/application-services/components/support/sql/src/maintenance.rs third_party/application-services/components/support/sql/src/maybe_cached.rs third_party/application-services/components/support/sql/src/open_database.rs third_party/application-services/components/support/sql/src/path.rs third_party/application-services/components/support/sql/src/repeat.rs
+
+third_party/application-services/components/support/sql/src/lib.rs:
+third_party/application-services/components/support/sql/src/conn_ext.rs:
+third_party/application-services/components/support/sql/src/debug_tools.rs:
+third_party/application-services/components/support/sql/src/each_chunk.rs:
+third_party/application-services/components/support/sql/src/lazy.rs:
+third_party/application-services/components/support/sql/src/maintenance.rs:
+third_party/application-services/components/support/sql/src/maybe_cached.rs:
+third_party/application-services/components/support/sql/src/open_database.rs:
+third_party/application-services/components/support/sql/src/path.rs:
+third_party/application-services/components/support/sql/src/repeat.rs:

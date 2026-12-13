@@ -1,0 +1,13 @@
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/deps/futures_core-779f20df8750ba44.d: /root/fdroid/build/srclib/MozFennec/third_party/rust/futures-core/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/futures-core/src/future.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/futures-core/src/stream.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/futures-core/src/task/mod.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/futures-core/src/task/poll.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/futures-core/src/task/__internal/mod.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/futures-core/src/task/__internal/atomic_waker.rs
+
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/deps/libfutures_core-779f20df8750ba44.rlib: /root/fdroid/build/srclib/MozFennec/third_party/rust/futures-core/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/futures-core/src/future.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/futures-core/src/stream.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/futures-core/src/task/mod.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/futures-core/src/task/poll.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/futures-core/src/task/__internal/mod.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/futures-core/src/task/__internal/atomic_waker.rs
+
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/deps/libfutures_core-779f20df8750ba44.rmeta: /root/fdroid/build/srclib/MozFennec/third_party/rust/futures-core/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/futures-core/src/future.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/futures-core/src/stream.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/futures-core/src/task/mod.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/futures-core/src/task/poll.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/futures-core/src/task/__internal/mod.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/futures-core/src/task/__internal/atomic_waker.rs
+
+/root/fdroid/build/srclib/MozFennec/third_party/rust/futures-core/src/lib.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/futures-core/src/future.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/futures-core/src/stream.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/futures-core/src/task/mod.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/futures-core/src/task/poll.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/futures-core/src/task/__internal/mod.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/futures-core/src/task/__internal/atomic_waker.rs:

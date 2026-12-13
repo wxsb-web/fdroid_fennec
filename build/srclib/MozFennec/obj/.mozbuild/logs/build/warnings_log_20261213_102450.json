@@ -1,0 +1,1830 @@
+{
+  "files": {
+    "/root/fdroid/build/srclib/MozFennec/nsprpub/lib/libc/src/plgetopt.c": {
+      "hash": "f77d9ab31d50c05b98178a92a0983255100b5930",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/lib/libc/src/plgetopt.c",
+          "line": 154,
+          "column": 46,
+          "message": "comparison of integers of different signs: '__size_t' (aka 'unsigned long') and 'PRIntn' (aka 'int')",
+          "flag": "-Wsign-compare",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/io/priometh.c": {
+      "hash": "6cdb770f2dec3fd7381c0864bf08032d5bcd241f",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/io/priometh.c",
+          "line": 357,
+          "column": 40,
+          "message": "comparison of integers of different signs: 'PROffset32' (aka 'int') and 'PRSize' (aka 'unsigned long')",
+          "flag": "-Wsign-compare",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/io/pripv6.c": {
+      "hash": "3caf95cd4f8f83779868383492ae8cb4ea956e52",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/io/pripv6.c",
+          "line": 185,
+          "column": 14,
+          "message": "variable 'rv' set but not used",
+          "flag": "-Wunused-but-set-variable",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/io/pripv6.c",
+          "line": 144,
+          "column": 14,
+          "message": "variable 'rv' set but not used",
+          "flag": "-Wunused-but-set-variable",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/io/prlayer.c": {
+      "hash": "87b7cc284b052f6de64a3773dd97695f8392da9e",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/io/prlayer.c",
+          "line": 325,
+          "column": 14,
+          "message": "variable 'rv' set but not used",
+          "flag": "-Wunused-but-set-variable",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/io/prlayer.c",
+          "line": 198,
+          "column": 14,
+          "message": "variable 'rv' set but not used",
+          "flag": "-Wunused-but-set-variable",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/io/prprf.c": {
+      "hash": "5e7a2508c1e5dcce93d630ed59e7c81e2f1584b6",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/io/prprf.c",
+          "line": 328,
+          "column": 31,
+          "message": "comparison of integers of different signs: 'int' and '__size_t' (aka 'unsigned long')",
+          "flag": "-Wsign-compare",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/io/prprf.c",
+          "line": 954,
+          "column": 27,
+          "message": "comparison of integers of different signs: 'int' and '__size_t' (aka 'unsigned long')",
+          "flag": "-Wsign-compare",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/md/unix/unix.c": {
+      "hash": "e486c68282d98286e680bc33d48126b324479520",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/md/unix/unix.c",
+          "line": 3471,
+          "column": 16,
+          "message": "comparison of integers of different signs: 'PRUint32' (aka 'unsigned int') and 'PROffset32' (aka 'int')",
+          "flag": "-Wsign-compare",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/md/unix/unix.c",
+          "line": 3247,
+          "column": 61,
+          "message": "passing 'int *' to parameter of type 'socklen_t * _Nonnull' (aka 'unsigned int *') converts between pointers to integer types with different sign",
+          "flag": "-Wpointer-sign",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/md/unix/unix.c",
+          "line": 2748,
+          "column": 9,
+          "message": "variable 'rv' set but not used",
+          "flag": "-Wunused-but-set-variable",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/md/unix/uxproces.c": {
+      "hash": "424e0926b31884acc9c3836f8792693331ea7f7d",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/md/unix/uxproces.c",
+          "line": 700,
+          "column": 9,
+          "message": "variable 'rv' set but not used",
+          "flag": "-Wunused-but-set-variable",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/md/unix/uxproces.c",
+          "line": 681,
+          "column": 9,
+          "message": "variable 'rv' set but not used",
+          "flag": "-Wunused-but-set-variable",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/misc/prdtoa.c": {
+      "hash": "cf05b7e85a3436f3608c2a14332d82d4512a5721",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/misc/prdtoa.c",
+          "line": 570,
+          "column": 56,
+          "message": "comparison of integers of different signs: '__ptrdiff_t' (aka 'long') and '__size_t' (aka 'unsigned long')",
+          "flag": "-Wsign-compare",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/misc/prdtoa.c",
+          "line": 2716,
+          "column": 66,
+          "message": "comparison of integers of different signs: '__size_t' (aka 'unsigned long') and 'int'",
+          "flag": "-Wsign-compare",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptio.c": {
+      "hash": "5efd8a9e3dadf14aa35c435b305035800784036a",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptio.c",
+          "line": 964,
+          "column": 12,
+          "message": "comparison of integers of different signs: 'ssize_t' (aka 'long') and 'size_t' (aka 'unsigned long')",
+          "flag": "-Wsign-compare",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptio.c",
+          "line": 1236,
+          "column": 27,
+          "message": "comparison of integers of different signs: 'PRInt32' (aka 'int') and '__kernel_size_t' (aka 'unsigned long')",
+          "flag": "-Wsign-compare",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptio.c",
+          "line": 2879,
+          "column": 80,
+          "message": "passing 'pt_SockLen *' (aka 'int *') to parameter of type 'socklen_t * _Nonnull' (aka 'unsigned int *') converts between pointers to integer types with different sign",
+          "flag": "-Wpointer-sign",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptio.c",
+          "line": 1523,
+          "column": 64,
+          "message": "passing 'pt_SockLen *' (aka 'int *') to parameter of type 'socklen_t * _Nullable' (aka 'unsigned int *') converts between pointers to integer types with different sign",
+          "flag": "-Wpointer-sign",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptio.c",
+          "line": 778,
+          "column": 17,
+          "message": "comparison of integers of different signs: 'int' and 'PRSize' (aka 'unsigned long')",
+          "flag": "-Wsign-compare",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptio.c",
+          "line": 2606,
+          "column": 16,
+          "message": "comparison of integers of different signs: 'ssize_t' (aka 'long') and 'size_t' (aka 'unsigned long')",
+          "flag": "-Wsign-compare",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptio.c",
+          "line": 2863,
+          "column": 33,
+          "message": "passing 'pt_SockLen *' (aka 'int *') to parameter of type 'socklen_t * _Nonnull' (aka 'unsigned int *') converts between pointers to integer types with different sign",
+          "flag": "-Wpointer-sign",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptio.c",
+          "line": 2829,
+          "column": 33,
+          "message": "passing 'pt_SockLen *' (aka 'int *') to parameter of type 'socklen_t * _Nonnull' (aka 'unsigned int *') converts between pointers to integer types with different sign",
+          "flag": "-Wpointer-sign",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptio.c",
+          "line": 725,
+          "column": 23,
+          "message": "comparison of integers of different signs: 'PRIntn' (aka 'int') and '__kernel_size_t' (aka 'unsigned long')",
+          "flag": "-Wsign-compare",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptio.c",
+          "line": 573,
+          "column": 12,
+          "message": "comparison of integers of different signs: 'int' and 'PRSize' (aka 'unsigned long')",
+          "flag": "-Wsign-compare",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptio.c",
+          "line": 2843,
+          "column": 33,
+          "message": "passing 'pt_SockLen *' (aka 'int *') to parameter of type 'socklen_t * _Nonnull' (aka 'unsigned int *') converts between pointers to integer types with different sign",
+          "flag": "-Wpointer-sign",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptio.c",
+          "line": 1102,
+          "column": 29,
+          "message": "comparison of integers of different signs: 'unsigned int' and 'PRInt32' (aka 'int')",
+          "flag": "-Wsign-compare",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptio.c",
+          "line": 949,
+          "column": 11,
+          "message": "variable 'oldoffset' set but not used",
+          "flag": "-Wunused-but-set-variable",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptio.c",
+          "line": 2898,
+          "column": 71,
+          "message": "passing 'pt_SockLen *' (aka 'int *') to parameter of type 'socklen_t * _Nonnull' (aka 'unsigned int *') converts between pointers to integer types with different sign",
+          "flag": "-Wpointer-sign",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptio.c",
+          "line": 723,
+          "column": 39,
+          "message": "comparison of integers of different signs: 'PRIntn' (aka 'int') and 'PRSize' (aka 'unsigned long')",
+          "flag": "-Wsign-compare",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptio.c",
+          "line": 2872,
+          "column": 61,
+          "message": "passing 'pt_SockLen *' (aka 'int *') to parameter of type 'socklen_t * _Nonnull' (aka 'unsigned int *') converts between pointers to integer types with different sign",
+          "flag": "-Wpointer-sign",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptio.c",
+          "line": 592,
+          "column": 17,
+          "message": "comparison of integers of different signs: 'int' and 'PRSize' (aka 'unsigned long')",
+          "flag": "-Wsign-compare",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptio.c",
+          "line": 4395,
+          "column": 23,
+          "message": "comparison of integers of different signs: '__kernel_ulong_t' (aka 'unsigned long') and 'PRIntn' (aka 'int')",
+          "flag": "-Wsign-compare",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptio.c",
+          "line": 1111,
+          "column": 27,
+          "message": "comparison of integers of different signs: 'unsigned int' and 'PRInt32' (aka 'int')",
+          "flag": "-Wsign-compare",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptio.c",
+          "line": 2784,
+          "column": 67,
+          "message": "passing 'pt_SockLen *' (aka 'int *') to parameter of type 'socklen_t * _Nonnull' (aka 'unsigned int *') converts between pointers to integer types with different sign",
+          "flag": "-Wpointer-sign",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptio.c",
+          "line": 2026,
+          "column": 46,
+          "message": "passing 'pt_SockLen *' (aka 'int *') to parameter of type 'socklen_t * _Nullable' (aka 'unsigned int *') converts between pointers to integer types with different sign",
+          "flag": "-Wpointer-sign",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptio.c",
+          "line": 2852,
+          "column": 33,
+          "message": "passing 'pt_SockLen *' (aka 'int *') to parameter of type 'socklen_t * _Nonnull' (aka 'unsigned int *') converts between pointers to integer types with different sign",
+          "flag": "-Wpointer-sign",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptio.c",
+          "line": 2889,
+          "column": 80,
+          "message": "passing 'pt_SockLen *' (aka 'int *') to parameter of type 'socklen_t * _Nonnull' (aka 'unsigned int *') converts between pointers to integer types with different sign",
+          "flag": "-Wpointer-sign",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptio.c",
+          "line": 3833,
+          "column": 22,
+          "message": "comparison of integers of different signs: 'PRIntn' (aka 'int') and 'PRUint32' (aka 'unsigned int')",
+          "flag": "-Wsign-compare",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptio.c",
+          "line": 3887,
+          "column": 44,
+          "message": "comparison of integers of different signs: 'unsigned int' and 'PRInt32' (aka 'int')",
+          "flag": "-Wsign-compare",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptio.c",
+          "line": 572,
+          "column": 62,
+          "message": "passing 'pt_SockLen *' (aka 'int *') to parameter of type 'socklen_t * _Nullable' (aka 'unsigned int *') converts between pointers to integer types with different sign",
+          "flag": "-Wpointer-sign",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptio.c",
+          "line": 2911,
+          "column": 33,
+          "message": "passing 'pt_SockLen *' (aka 'int *') to parameter of type 'socklen_t * _Nonnull' (aka 'unsigned int *') converts between pointers to integer types with different sign",
+          "flag": "-Wpointer-sign",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptio.c",
+          "line": 617,
+          "column": 17,
+          "message": "comparison of integers of different signs: 'int' and 'PRSize' (aka 'unsigned long')",
+          "flag": "-Wsign-compare",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptio.c",
+          "line": 776,
+          "column": 51,
+          "message": "passing 'pt_SockLen *' (aka 'int *') to parameter of type 'socklen_t * _Nullable' (aka 'unsigned int *') converts between pointers to integer types with different sign",
+          "flag": "-Wpointer-sign",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptio.c",
+          "line": 2753,
+          "column": 67,
+          "message": "passing 'pt_SockLen *' (aka 'int *') to parameter of type 'socklen_t * _Nonnull' (aka 'unsigned int *') converts between pointers to integer types with different sign",
+          "flag": "-Wpointer-sign",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptsynch.c": {
+      "hash": "d71e27c53f0d8864f2d421830b7f3dae733a1ab1",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptsynch.c",
+          "line": 605,
+          "column": 12,
+          "message": "variable 'rv' set but not used",
+          "flag": "-Wunused-but-set-variable",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptsynch.c",
+          "line": 1232,
+          "column": 9,
+          "message": "variable 'rv' set but not used",
+          "flag": "-Wunused-but-set-variable",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptsynch.c",
+          "line": 67,
+          "column": 19,
+          "message": "variable 'rv' set but not used",
+          "flag": "-Wunused-but-set-variable",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptsynch.c",
+          "line": 550,
+          "column": 9,
+          "message": "variable 'rv' set but not used",
+          "flag": "-Wunused-but-set-variable",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptsynch.c",
+          "line": 634,
+          "column": 12,
+          "message": "variable 'rv' set but not used",
+          "flag": "-Wunused-but-set-variable",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptsynch.c",
+          "line": 574,
+          "column": 12,
+          "message": "variable 'rv' set but not used",
+          "flag": "-Wunused-but-set-variable",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptsynch.c",
+          "line": 1201,
+          "column": 9,
+          "message": "variable 'rv' set but not used",
+          "flag": "-Wunused-but-set-variable",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptsynch.c",
+          "line": 1242,
+          "column": 9,
+          "message": "variable 'rv' set but not used",
+          "flag": "-Wunused-but-set-variable",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptsynch.c",
+          "line": 150,
+          "column": 12,
+          "message": "variable 'rv' set but not used",
+          "flag": "-Wunused-but-set-variable",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptsynch.c",
+          "line": 129,
+          "column": 12,
+          "message": "variable 'rv' set but not used",
+          "flag": "-Wunused-but-set-variable",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptsynch.c",
+          "line": 192,
+          "column": 12,
+          "message": "variable 'rv' set but not used",
+          "flag": "-Wunused-but-set-variable",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptsynch.c",
+          "line": 170,
+          "column": 12,
+          "message": "variable 'rv' set but not used",
+          "flag": "-Wunused-but-set-variable",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptsynch.c",
+          "line": 49,
+          "column": 9,
+          "message": "variable 'rv' set but not used",
+          "flag": "-Wunused-but-set-variable",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptsynch.c",
+          "line": 466,
+          "column": 12,
+          "message": "variable 'rv' set but not used",
+          "flag": "-Wunused-but-set-variable",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptthread.c": {
+      "hash": "ea7704f25d7859ca348f4d2666c3c19bbe3250bf",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptthread.c",
+          "line": 1484,
+          "column": 9,
+          "message": "variable 'rv' set but not used",
+          "flag": "-Wunused-but-set-variable",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptthread.c",
+          "line": 592,
+          "column": 9,
+          "message": "variable 'rv' set but not used",
+          "flag": "-Wunused-but-set-variable",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptthread.c",
+          "line": 740,
+          "column": 16,
+          "message": "variable 'rv' set but not used",
+          "flag": "-Wunused-but-set-variable",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptthread.c",
+          "line": 1016,
+          "column": 9,
+          "message": "variable 'rv' set but not used",
+          "flag": "-Wunused-but-set-variable",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptthread.c",
+          "line": 215,
+          "column": 31,
+          "message": "comparison of integers of different signs: 'PRInt32' (aka 'int') and 'PRUintn' (aka 'unsigned int')",
+          "flag": "-Wsign-compare",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptthread.c",
+          "line": 269,
+          "column": 13,
+          "message": "variable 'rv' set but not used",
+          "flag": "-Wunused-but-set-variable",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptthread.c",
+          "line": 1169,
+          "column": 12,
+          "message": "variable 'rv' set but not used",
+          "flag": "-Wunused-but-set-variable",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptthread.c",
+          "line": 460,
+          "column": 39,
+          "message": "comparison of integers of different signs: 'PRInt32' (aka 'int') and 'PRUintn' (aka 'unsigned int')",
+          "flag": "-Wsign-compare",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptthread.c",
+          "line": 818,
+          "column": 9,
+          "message": "variable 'rv' set but not used",
+          "flag": "-Wunused-but-set-variable",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptthread.c",
+          "line": 1050,
+          "column": 9,
+          "message": "variable 'rv' set but not used",
+          "flag": "-Wunused-but-set-variable",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptthread.c",
+          "line": 1055,
+          "column": 29,
+          "message": "comparison of integers of different signs: 'PRInt32' (aka 'int') and 'PRUintn' (aka 'unsigned int')",
+          "flag": "-Wsign-compare",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/nsprpub/pr/src/pthreads/ptthread.c",
+          "line": 1375,
+          "column": 12,
+          "message": "variable 'rv' set but not used",
+          "flag": "-Wunused-but-set-variable",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/third_party/sqlite3/ext/sqlite-vec/sqlite-vec.c": {
+      "hash": "91c1f192f57bd72b1e368eaed474a97d19db1979",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/third_party/sqlite3/ext/sqlite-vec/sqlite-vec.c",
+          "line": 309,
+          "column": 51,
+          "message": "incompatible vector types passing 'int8x16_t' (vector of 16 'int8_t' values) to parameter of type 'uint8x16_t' (vector of 16 'uint8_t' values)",
+          "flag": "-Wvector-conversion",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/third_party/sqlite3/ext/sqlite-vec/sqlite-vec.c",
+          "line": 7347,
+          "column": 7,
+          "message": "unused variable 'numValueEntries'",
+          "flag": "-Wunused-variable",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/third_party/sqlite3/ext/sqlite-vec/sqlite-vec.c",
+          "line": 1653,
+          "column": 5,
+          "message": "'return' will never be executed",
+          "flag": "-Wunreachable-code-return",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/third_party/sqlite3/ext/sqlite-vec/sqlite-vec.c",
+          "line": 314,
+          "column": 28,
+          "message": "incompatible vector types passing 'uint32x4_t' (vector of 4 'uint32_t' values) to parameter of type 'int32x4_t' (vector of 4 'int32_t' values)",
+          "flag": "-Wvector-conversion",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/third_party/sqlite3/ext/sqlite-vec/sqlite-vec.c",
+          "line": 1637,
+          "column": 5,
+          "message": "'return' will never be executed",
+          "flag": "-Wunreachable-code-return",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/third_party/sqlite3/ext/sqlite-vec/sqlite-vec.c",
+          "line": 6998,
+          "column": 24,
+          "message": "result of comparison of unsigned expression < 0 is always false",
+          "flag": "-Wtautological-unsigned-zero-compare",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/third_party/sqlite3/ext/sqlite-vec/sqlite-vec.c",
+          "line": 1645,
+          "column": 5,
+          "message": "'return' will never be executed",
+          "flag": "-Wunreachable-code-return",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/third_party/sqlite3/ext/sqlite-vec/sqlite-vec.c",
+          "line": 329,
+          "column": 51,
+          "message": "incompatible vector types passing 'int8x16_t' (vector of 16 'int8_t' values) to parameter of type 'uint8x16_t' (vector of 16 'uint8_t' values)",
+          "flag": "-Wvector-conversion",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/third_party/sqlite3/ext/sqlite-vec/sqlite-vec.c",
+          "line": 314,
+          "column": 51,
+          "message": "incompatible vector types passing 'int8x16_t' (vector of 16 'int8_t' values) to parameter of type 'uint8x16_t' (vector of 16 'uint8_t' values)",
+          "flag": "-Wvector-conversion",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/third_party/sqlite3/ext/sqlite-vec/sqlite-vec.c",
+          "line": 319,
+          "column": 28,
+          "message": "incompatible vector types passing 'uint32x4_t' (vector of 4 'uint32_t' values) to parameter of type 'int32x4_t' (vector of 4 'int32_t' values)",
+          "flag": "-Wvector-conversion",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/third_party/sqlite3/ext/sqlite-vec/sqlite-vec.c",
+          "line": 2861,
+          "column": 12,
+          "message": "unused function 'vec0_parse_diskann_options'",
+          "flag": "-Wunused-function",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/third_party/sqlite3/ext/sqlite-vec/sqlite-vec.c",
+          "line": 329,
+          "column": 28,
+          "message": "incompatible vector types passing 'uint32x4_t' (vector of 4 'uint32_t' values) to parameter of type 'int32x4_t' (vector of 4 'int32_t' values)",
+          "flag": "-Wvector-conversion",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/third_party/sqlite3/ext/sqlite-vec/sqlite-vec.c",
+          "line": 319,
+          "column": 51,
+          "message": "incompatible vector types passing 'int8x16_t' (vector of 16 'int8_t' values) to parameter of type 'uint8x16_t' (vector of 16 'uint8_t' values)",
+          "flag": "-Wvector-conversion",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/third_party/sqlite3/ext/sqlite-vec/sqlite-vec.c",
+          "line": 6786,
+          "column": 5,
+          "message": "code will never be executed",
+          "flag": "-Wunreachable-code",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/third_party/sqlite3/ext/sqlite-vec/sqlite-vec.c",
+          "line": 304,
+          "column": 51,
+          "message": "incompatible vector types passing 'int8x16_t' (vector of 16 'int8_t' values) to parameter of type 'uint8x16_t' (vector of 16 'uint8_t' values)",
+          "flag": "-Wvector-conversion",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/third_party/sqlite3/ext/sqlite-vec/sqlite-vec.c",
+          "line": 9333,
+          "column": 7,
+          "message": "variable 'chunk_offset' is used uninitialized whenever 'if' condition is false",
+          "flag": "-Wsometimes-uninitialized",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/third_party/sqlite3/ext/sqlite-vec/sqlite-vec.c",
+          "line": 9333,
+          "column": 7,
+          "message": "variable 'chunk_rowid' is used uninitialized whenever 'if' condition is false",
+          "flag": "-Wsometimes-uninitialized",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/third_party/sqlite3/ext/sqlite-vec/sqlite-vec.c",
+          "line": 304,
+          "column": 28,
+          "message": "incompatible vector types passing 'uint32x4_t' (vector of 4 'uint32_t' values) to parameter of type 'int32x4_t' (vector of 4 'int32_t' values)",
+          "flag": "-Wvector-conversion",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/third_party/sqlite3/ext/sqlite-vec/sqlite-vec.c",
+          "line": 309,
+          "column": 28,
+          "message": "incompatible vector types passing 'uint32x4_t' (vector of 4 'uint32_t' values) to parameter of type 'int32x4_t' (vector of 4 'int32_t' values)",
+          "flag": "-Wvector-conversion",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/third_party/sqlite3/src/sqlite3.c": {
+      "hash": "7c87abb524f984cd3a79521655e381f7b9934409",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/third_party/sqlite3/src/sqlite3.c",
+          "line": 183679,
+          "column": 9,
+          "message": "code will never be executed",
+          "flag": "-Wunreachable-code",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/third_party/sqlite3/src/sqlite3.c",
+          "line": 161387,
+          "column": 10,
+          "message": "'return' will never be executed",
+          "flag": "-Wunreachable-code-return",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/third_party/sqlite3/src/sqlite3.c",
+          "line": 97141,
+          "column": 10,
+          "message": "'return' will never be executed",
+          "flag": "-Wunreachable-code-return",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/third_party/sqlite3/src/sqlite3.c",
+          "line": 92111,
+          "column": 3,
+          "message": "'return' will never be executed",
+          "flag": "-Wunreachable-code-return",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/media/libopus/celt/celt.c": {
+      "hash": "af71993bfeb5c896848ee44ac9edb1c1ca3ec9a1",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/media/libopus/celt/celt.c",
+          "line": 89,
+          "column": 13,
+          "message": "code will never be executed",
+          "flag": "-Wunreachable-code",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/media/libopus/silk/float/SigProc_FLP.h": {
+      "hash": "59ee7b42e23f9066a4ba59f5d21ae93dd99ab74f",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/media/libopus/silk/float/SigProc_FLP.h",
+          "line": 147,
+          "column": 9,
+          "message": "'PI' macro redefined",
+          "flag": "-Wmacro-redefined",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/media/libvorbis/lib/vorbis_floor1.c": {
+      "hash": "042e7cccf4bc67c9fd94eff23025d167e1747a03",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/media/libvorbis/lib/vorbis_floor1.c",
+          "line": 458,
+          "column": 26,
+          "message": "variable 'y2b' set but not used",
+          "flag": "-Wunused-but-set-variable",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/media/libvpx/libvpx/vp8/decoder/onyxd_if.c": {
+      "hash": "c23dc856a7ee0b7beb1ba5ede067f8ccfaee6fac",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/media/libvpx/libvpx/vp8/decoder/onyxd_if.c",
+          "line": 169,
+          "column": 12,
+          "message": "'return' will never be executed",
+          "flag": "-Wunreachable-code-return",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/media/libvpx/libvpx/vp8/decoder/onyxd_if.c",
+          "line": 138,
+          "column": 12,
+          "message": "'return' will never be executed",
+          "flag": "-Wunreachable-code-return",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/intl/icu/source/common/locdspnm.cpp": {
+      "hash": "9d32436a70843e520600b77d616029235cb60939",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/intl/icu/source/common/locdspnm.cpp",
+          "line": 246,
+          "column": 14,
+          "message": "private field 'capitalizationBrkIter' is not used",
+          "flag": "-Wunused-private-field",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/media/libvpx/libvpx/vp9/decoder/vp9_decodemv.c": {
+      "hash": "7736b5c4f085b5f95a21757a2f6841405b17ff83",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/media/libvpx/libvpx/vp9/decoder/vp9_decodemv.c",
+          "line": 712,
+          "column": 7,
+          "message": "'return' will never be executed",
+          "flag": "-Wunreachable-code-return",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/media/libvpx/libvpx/vp9/decoder/vp9_decoder.c": {
+      "hash": "7de03d8f5c6a5a54099650bd173a5fc9f1197962",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/media/libvpx/libvpx/vp9/decoder/vp9_decoder.c",
+          "line": 324,
+          "column": 12,
+          "message": "'return' will never be executed",
+          "flag": "-Wunreachable-code-return",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/media/libvpx/libvpx/vp9/decoder/vp9_decoder.c",
+          "line": 281,
+          "column": 14,
+          "message": "'return' will never be executed",
+          "flag": "-Wunreachable-code-return",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/media/libvpx/libvpx/vp9/decoder/vp9_decoder.c",
+          "line": 457,
+          "column": 12,
+          "message": "'return' will never be executed",
+          "flag": "-Wunreachable-code-return",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/media/libvpx/libvpx/vp9/decoder/vp9_decoder.c",
+          "line": 318,
+          "column": 12,
+          "message": "'return' will never be executed",
+          "flag": "-Wunreachable-code-return",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/media/libvpx/libvpx/vp9/encoder/vp9_encoder.c": {
+      "hash": "65ca389d5de4195485d971fa4ae79d1e4c9514f4",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/media/libvpx/libvpx/vp9/encoder/vp9_encoder.c",
+          "line": 5708,
+          "column": 13,
+          "message": "'return' will never be executed",
+          "flag": "-Wunreachable-code-return",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/media/libvpx/libvpx/vp9/encoder/vp9_encoder.c",
+          "line": 5702,
+          "column": 13,
+          "message": "'return' will never be executed",
+          "flag": "-Wunreachable-code-return",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/media/libvpx/libvpx/vp9/encoder/vp9_encoder.c",
+          "line": 5719,
+          "column": 15,
+          "message": "'return' will never be executed",
+          "flag": "-Wunreachable-code-return",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/media/libvpx/libvpx/vp9/encoder/vp9_encoder.c",
+          "line": 5714,
+          "column": 15,
+          "message": "'return' will never be executed",
+          "flag": "-Wunreachable-code-return",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/media/libvpx/libvpx/vp9/vp9_dx_iface.c": {
+      "hash": "83b48a6fafa7607f127410c913775d66a2777eb9",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/media/libvpx/libvpx/vp9/vp9_dx_iface.c",
+          "line": 222,
+          "column": 14,
+          "message": "'return' will never be executed",
+          "flag": "-Wunreachable-code-return",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/intl/icu/source/common/ucnv.cpp": {
+      "hash": "6de264f567f2d896669b2c6f2f85ac7be7bf8c26",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/intl/icu/source/common/ucnv.cpp",
+          "line": 492,
+          "column": 13,
+          "message": "'ucnv_safeClone_78' is deprecated",
+          "flag": "-Wdeprecated-declarations",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/intl/icu/source/common/ucnv.cpp",
+          "line": 326,
+          "column": 12,
+          "message": "'ucnv_safeClone_78' is deprecated",
+          "flag": "-Wdeprecated-declarations",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/intl/icu/source/i18n/smpdtfmt.cpp": {
+      "hash": "ceca96c58a5d3b6606eca8d918662fdf24236b47",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/intl/icu/source/i18n/smpdtfmt.cpp",
+          "line": 1546,
+          "column": 56,
+          "message": "variable 'capContextUsageType' set but not used",
+          "flag": "-Wunused-but-set-variable",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/dom/media/webrtc/jsapi/RTCRtpScriptTransformer.cpp": {
+      "hash": "b18a1ff1cee628d60d1cbf55c42352a94a2484d0",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/dom/media/webrtc/jsapi/RTCRtpScriptTransformer.cpp",
+          "line": 321,
+          "column": 25,
+          "message": "'GetTimestamp' is deprecated: Use GetRtpTimestampInfo instead",
+          "flag": "-Wdeprecated-declarations",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/dom/media/webrtc/jsapi/RTCRtpScriptTransformer.cpp",
+          "line": 324,
+          "column": 59,
+          "message": "'GetTimestamp' is deprecated: Use GetRtpTimestampInfo instead",
+          "flag": "-Wdeprecated-declarations",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/dom/media/webrtc/jsapi/RTCEncodedAudioFrame.cpp": {
+      "hash": "544c03cd1dbd9d00cdd892114f6c85fd4bc0c52a",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/dom/media/webrtc/jsapi/RTCEncodedAudioFrame.cpp",
+          "line": 38,
+          "column": 45,
+          "message": "'GetTimestamp' is deprecated: Use GetRtpTimestampInfo instead",
+          "flag": "-Wdeprecated-declarations",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/dom/media/webrtc/jsapi/RTCEncodedVideoFrame.cpp": {
+      "hash": "e11b49057cfc63c94f29475c7c616373231de56a",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/dom/media/webrtc/jsapi/RTCEncodedVideoFrame.cpp",
+          "line": 76,
+          "column": 48,
+          "message": "'GetTimestamp' is deprecated: Use GetRtpTimestampInfo instead",
+          "flag": "-Wdeprecated-declarations",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/dom/media/webrtc/libwebrtcglue/WebrtcCallWrapper.cpp": {
+      "hash": "69037fc9af9311fd48213607bee76de55ae96e2e",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/dom/media/webrtc/libwebrtcglue/WebrtcCallWrapper.cpp",
+          "line": 26,
+          "column": 28,
+          "message": "'CallConfig' is deprecated: Use CreateSingleThreaded or the multi-argument constructor instead.",
+          "flag": "-Wdeprecated-declarations",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/dom/media/webrtc/MediaEngineWebRTCAudio.cpp": {
+      "hash": "e1117e9149450c34250cfcdfd2dd69de29eeff67",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/dom/media/webrtc/MediaEngineWebRTCAudio.cpp",
+          "line": 1053,
+          "column": 24,
+          "message": "'voice_detected' is deprecated: bugs.webrtc.org/11226",
+          "flag": "-Wdeprecated-declarations",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/gfx/pixman/pixman/pixman/pixman-glyph.c": {
+      "hash": "0758b043a78a02acb56648fa2c288f141516b424",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/gfx/pixman/pixman/pixman/pixman-glyph.c",
+          "line": 638,
+          "column": 16,
+          "message": "unknown attribute '__force_align_arg_pointer__' ignored",
+          "flag": "-Wunknown-attributes",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/media/libmkv/EbmlBufferWriter.c": {
+      "hash": "02ebd615031f9a3eacabeb1547605494eed50e96",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/media/libmkv/EbmlBufferWriter.c",
+          "line": 43,
+          "column": 13,
+          "message": "unused function '_Serialize'",
+          "flag": "-Wunused-function",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/media/libnestegg/src/nestegg.c": {
+      "hash": "6f18f36c5b2dfe7fb67cb3d825a017714c04d179",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/media/libnestegg/src/nestegg.c",
+          "line": 1520,
+          "column": 22,
+          "message": "variable 'peeked_id' set but not used",
+          "flag": "-Wunused-but-set-variable",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/media/libpng/png.c": {
+      "hash": "1b5babbe3295438d9bdc6dc080010428dd053bf9",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/media/libpng/png.c",
+          "line": 1989,
+          "column": 45,
+          "message": "result of comparison of 33-bit unsigned value > 2305843009213693944 is always false",
+          "flag": "-Wtautological-value-range-compare",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/media/libpng/pngrutil.c": {
+      "hash": "b58d7ce4351886f8fa5848527cbb9ea5999a662f",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/media/libpng/pngrutil.c",
+          "line": 1216,
+          "column": 11,
+          "message": "'png_handle_sBIT' macro redefined",
+          "flag": "-Wmacro-redefined",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/media/libpng/pngrutil.c",
+          "line": 1892,
+          "column": 11,
+          "message": "'png_handle_bKGD' macro redefined",
+          "flag": "-Wmacro-redefined",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/media/libpng/pngrutil.c",
+          "line": 2720,
+          "column": 11,
+          "message": "'png_handle_iTXt' macro redefined",
+          "flag": "-Wmacro-redefined",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/media/libpng/pngrutil.c",
+          "line": 3160,
+          "column": 9,
+          "message": "'png_handle_fcTL' macro redefined",
+          "flag": "-Wmacro-redefined",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/media/libpng/pngrutil.c",
+          "line": 2096,
+          "column": 11,
+          "message": "'png_handle_hIST' macro redefined",
+          "flag": "-Wmacro-redefined",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/media/libpng/pngrutil.c",
+          "line": 2571,
+          "column": 11,
+          "message": "'png_handle_zTXt' macro redefined",
+          "flag": "-Wmacro-redefined",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/media/libpng/pngrutil.c",
+          "line": 3161,
+          "column": 9,
+          "message": "'png_handle_fdAT' macro redefined",
+          "flag": "-Wmacro-redefined",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/media/libpng/pngrutil.c",
+          "line": 2272,
+          "column": 11,
+          "message": "'png_handle_pCAL' macro redefined",
+          "flag": "-Wmacro-redefined",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/media/libpng/pngrutil.c",
+          "line": 2455,
+          "column": 11,
+          "message": "'png_handle_tEXt' macro redefined",
+          "flag": "-Wmacro-redefined",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/media/libpng/pngrutil.c",
+          "line": 1696,
+          "column": 11,
+          "message": "'png_handle_sPLT' macro redefined",
+          "flag": "-Wmacro-redefined",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/media/libpng/pngrutil.c",
+          "line": 2347,
+          "column": 11,
+          "message": "'png_handle_sCAL' macro redefined",
+          "flag": "-Wmacro-redefined",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/media/libpng/pngrutil.c",
+          "line": 3159,
+          "column": 9,
+          "message": "'png_handle_acTL' macro redefined",
+          "flag": "-Wmacro-redefined",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/media/libpng/pngrutil.c",
+          "line": 2122,
+          "column": 11,
+          "message": "'png_handle_pHYs' macro redefined",
+          "flag": "-Wmacro-redefined",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/media/libpng/pngrutil.c",
+          "line": 2148,
+          "column": 11,
+          "message": "'png_handle_oFFs' macro redefined",
+          "flag": "-Wmacro-redefined",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/media/libpng/pngrutil.c",
+          "line": 2383,
+          "column": 11,
+          "message": "'png_handle_tIME' macro redefined",
+          "flag": "-Wmacro-redefined",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/modules/freetype2/src/truetype/ttgxvar.c": {
+      "hash": "a8f9185eec9bf0318b081f4f9dab0b378eb9775f",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/modules/freetype2/src/truetype/ttgxvar.c",
+          "line": 590,
+          "column": 36,
+          "message": "result of comparison of constant 3074457345618258602 with expression of type 'FT_UInt' (aka 'unsigned int') is always false",
+          "flag": "-Wtautological-constant-out-of-range-compare",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/third_party/libwebrtc/api/transport/network_types.cc": {
+      "hash": "71a3eb68b2a145357d6a8578ed6a8f4f84f54083",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/third_party/libwebrtc/api/transport/network_types.cc",
+          "line": 49,
+          "column": 27,
+          "message": "'transport_supports_ecn' is deprecated: Use HasPacketWithBleachedEct1() instead",
+          "flag": "-Wdeprecated-declarations",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/third_party/libwebrtc/call/adaptation/video_stream_adapter.cc": {
+      "hash": "8f11f2c33ad90f726667ea7ca77166a21b04043a",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/third_party/libwebrtc/call/adaptation/video_stream_adapter.cc",
+          "line": 241,
+          "column": 10,
+          "message": "returning variable 'current_restrictions_' by reference requires holding mutex 'sequence_checker_'",
+          "flag": "-Wthread-safety-reference-return",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/third_party/libwebrtc/audio/audio_send_stream.cc": {
+      "hash": "6555059144f0f1a6b803feaf217fa991fcdf077d",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/third_party/libwebrtc/audio/audio_send_stream.cc",
+          "line": 192,
+          "column": 10,
+          "message": "returning variable 'config_' by reference requires holding mutex 'worker_thread_checker_'",
+          "flag": "-Wthread-safety-reference-return",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/third_party/libwebrtc/video/rtp_video_stream_receiver2.h": {
+      "hash": "52c7e5e13756a38a518671a7b4dec1c509e72ed9",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/third_party/libwebrtc/video/rtp_video_stream_receiver2.h",
+          "line": 175,
+          "column": 12,
+          "message": "returning variable 'last_seq_num_for_pic_id_' by reference requires holding mutex 'worker_queue_'",
+          "flag": "-Wthread-safety-reference-return",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/third_party/libwebrtc/video/rtp_video_stream_receiver2.h",
+          "line": 179,
+          "column": 12,
+          "message": "returning variable 'last_timestamp_for_pic_id_' by reference requires holding mutex 'worker_queue_'",
+          "flag": "-Wthread-safety-reference-return",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/third_party/libwebrtc/call/rtp_demuxer.h": {
+      "hash": "16798dc039c21aeb507344d69ed655027f3587c8",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/third_party/libwebrtc/call/rtp_demuxer.h",
+          "line": 260,
+          "column": 14,
+          "message": "private field 'use_mid_' is not used",
+          "flag": "-Wunused-private-field",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/obj/third_party/libwebrtc/common_audio/common_audio_gn/Unified_cpp_common_audio_gn0.cpp": {
+      "hash": "dcd0cac5e420901496c73f25dddcaee4ce3cb12e",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/obj/third_party/libwebrtc/common_audio/common_audio_gn/Unified_cpp_common_audio_gn0.cpp",
+          "line": 110,
+          "column": 10,
+          "message": "the current #pragma pack alignment value is modified in the included file",
+          "flag": "-Wpragma-pack",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/third_party/libwebrtc/modules/rtp_rtcp/source/rtp_video_layers_allocation_extension.cc": {
+      "hash": "28582e4cfeaf93e857b5c34de14b456b23b05b70",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/third_party/libwebrtc/modules/rtp_rtcp/source/rtp_video_layers_allocation_extension.cc",
+          "line": 67,
+          "column": 40,
+          "message": "result of comparison 'const uint8_t' (aka 'const unsigned char') > 255 is always false",
+          "flag": "-Wtautological-type-limit-compare",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/third_party/libwebrtc/modules/video_coding/loss_notification_controller.cc": {
+      "hash": "c0a3b29a32b481c9f344170fcaaf9f2c27b3ad86",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/third_party/libwebrtc/modules/video_coding/loss_notification_controller.cc",
+          "line": 138,
+          "column": 13,
+          "message": "passing pointer to variable 'decodable_frame_ids_' requires holding mutex 'sequence_checker_'",
+          "flag": "-Wthread-safety-pointer",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/third_party/libwebrtc/modules/video_coding/codecs/vp9/libvpx_vp9_encoder.cc": {
+      "hash": "1ad41a179dbb3d9f9614fb81f0e108aa3b80a1ad",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/third_party/libwebrtc/modules/video_coding/codecs/vp9/libvpx_vp9_encoder.cc",
+          "line": 288,
+          "column": 7,
+          "message": "field 'enable_svc_for_simulcast_' will be initialized after field 'num_cores_'",
+          "flag": "-Wreorder-ctor",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/third_party/libwebrtc/system_wrappers/source/metrics.cc": {
+      "hash": "795b49ac131cc106ee6dd5e23ae2a53fbde2c7c4",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/third_party/libwebrtc/system_wrappers/source/metrics.cc",
+          "line": 75,
+          "column": 44,
+          "message": "returning variable 'info_' by reference requires holding mutex 'mutex_'",
+          "flag": "-Wthread-safety-reference-return",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/third_party/libwebrtc/video/video_source_sink_controller.cc": {
+      "hash": "db14d091288f17c4a67b4b0077483b6fbfc7bdc2",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/third_party/libwebrtc/video/video_source_sink_controller.cc",
+          "line": 106,
+          "column": 10,
+          "message": "returning variable 'resolutions_' by reference requires holding mutex 'sequence_checker_'",
+          "flag": "-Wthread-safety-reference-return",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/third_party/libwebrtc/video/video_receive_stream2.cc": {
+      "hash": "4d54c3f0b203782f4d1d163700358cbf3eb4df86",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/third_party/libwebrtc/video/video_receive_stream2.cc",
+          "line": 355,
+          "column": 10,
+          "message": "returning variable 'config_' by reference requires holding mutex 'worker_sequence_checker_'",
+          "flag": "-Wthread-safety-reference-return",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/toolkit/components/protobuf/src/google/protobuf/arena.cc": {
+      "hash": "e8249478845ea2dea13146337670c1eb186419f6",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/toolkit/components/protobuf/src/google/protobuf/arena.cc",
+          "line": 638,
+          "column": 5,
+          "message": "'return' will never be executed",
+          "flag": "-Wunreachable-code-return",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/toolkit/components/protobuf/src/google/protobuf/extension_set.cc": {
+      "hash": "0d15f00e6777e03b30ea07096421a951b1ca3090",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/toolkit/components/protobuf/src/google/protobuf/extension_set.cc",
+          "line": 1464,
+          "column": 10,
+          "message": "'return' will never be executed",
+          "flag": "-Wunreachable-code-return",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/toolkit/components/protobuf/src/google/protobuf/generated_message_tctable_lite.cc": {
+      "hash": "11942b7f2f09f1d2d694d1745eee2ea15f5c1ad7",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/toolkit/components/protobuf/src/google/protobuf/generated_message_tctable_lite.cc",
+          "line": 2043,
+          "column": 9,
+          "message": "'return' will never be executed",
+          "flag": "-Wunreachable-code-return",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/toolkit/components/protobuf/src/google/protobuf/generated_message_tctable_lite.cc",
+          "line": 2055,
+          "column": 9,
+          "message": "'return' will never be executed",
+          "flag": "-Wunreachable-code-return",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/toolkit/components/protobuf/src/google/protobuf/generated_message_tctable_lite.cc",
+          "line": 2124,
+          "column": 9,
+          "message": "'return' will never be executed",
+          "flag": "-Wunreachable-code-return",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/toolkit/components/protobuf/src/google/protobuf/generated_message_tctable_lite.cc",
+          "line": 2110,
+          "column": 9,
+          "message": "'return' will never be executed",
+          "flag": "-Wunreachable-code-return",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/toolkit/components/protobuf/src/google/protobuf/io/zero_copy_stream.cc": {
+      "hash": "b563e79f206aedfe7700f2ef45b60e55455d124b",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/toolkit/components/protobuf/src/google/protobuf/io/zero_copy_stream.cc",
+          "line": 121,
+          "column": 10,
+          "message": "'return' will never be executed",
+          "flag": "-Wunreachable-code-return",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/toolkit/components/protobuf/src/google/protobuf/message_lite.cc": {
+      "hash": "81ee0a687a87dff1746c7dfbfc3193f28f5491af",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/toolkit/components/protobuf/src/google/protobuf/message_lite.cc",
+          "line": 611,
+          "column": 27,
+          "message": "'STLStringResizeUninitializedAmortized<std::string>' is deprecated",
+          "flag": "-Wdeprecated-declarations",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/media/ffvpx/config_android64.h": {
+      "hash": "6373d3759dc05506f1c5f9c94da62e028ba7dcdb",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/media/ffvpx/config_android64.h",
+          "line": 658,
+          "column": 9,
+          "message": "'CONFIG_CBS' macro redefined",
+          "flag": "-Wmacro-redefined",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/media/ffvpx/config_android64.h",
+          "line": 664,
+          "column": 9,
+          "message": "'CONFIG_CBS_VP9' macro redefined",
+          "flag": "-Wmacro-redefined",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/media/ffvpx/libavcodec/mediacodecenc.c": {
+      "hash": "53c1f1b319a250f3a996a8a5527dac708fee01f9",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/media/ffvpx/libavcodec/mediacodecenc.c",
+          "line": 904,
+          "column": 12,
+          "message": "'return' will never be executed",
+          "flag": "-Wunreachable-code-return",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/media/ffvpx/libavutil/cpu.c": {
+      "hash": "c5fb435704d8bad714c6dbaaeabc6da6f5816611",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/media/ffvpx/libavutil/cpu.c",
+          "line": 78,
+          "column": 12,
+          "message": "'return' will never be executed",
+          "flag": "-Wunreachable-code-return",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/media/ffvpx/libavutil/cpu.c",
+          "line": 122,
+          "column": 76,
+          "message": "implicit conversion from 'long' to 'double' changes value from 9223372036854775807 to 9223372036854775808",
+          "flag": "-Wimplicit-const-int-float-conversion",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/media/ffvpx/libavutil/cpu.c",
+          "line": 305,
+          "column": 12,
+          "message": "'return' will never be executed",
+          "flag": "-Wunreachable-code-return",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/media/ffvpx/libavutil/aarch64/crc.h": {
+      "hash": "7775ab495e6565844f10e65031480c683b1b16c2",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/media/ffvpx/libavutil/aarch64/crc.h",
+          "line": 185,
+          "column": 9,
+          "message": "unused variable 'cpu_flags'",
+          "flag": "-Wunused-variable",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/media/ffvpx/libavutil/eval.c": {
+      "hash": "4f6b17cb61c43d7854343b1f9c6c164d7a97f5f9",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/media/ffvpx/libavutil/eval.c",
+          "line": 265,
+          "column": 44,
+          "message": "implicit conversion from 'unsigned long' to 'double' changes value from 18446744073709551615 to 18446744073709551616",
+          "flag": "-Wimplicit-const-int-float-conversion",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/media/ffvpx/libavutil/eval.c",
+          "line": 259,
+          "column": 29,
+          "message": "implicit conversion from 'unsigned long' to 'double' changes value from 18446744073709551615 to 18446744073709551616",
+          "flag": "-Wimplicit-const-int-float-conversion",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/media/ffvpx/libavutil/opt.c": {
+      "hash": "bdcef4611acd0455598f34c60a97ce9f37cebf86",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/media/ffvpx/libavutil/opt.c",
+          "line": 538,
+          "column": 12,
+          "message": "'return' will never be executed",
+          "flag": "-Wunreachable-code-return",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/media/ffvpx/libavutil/time.c": {
+      "hash": "f8dc9de87c1a92b37266ed520c5ba5634eab2758",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/media/ffvpx/libavutil/time.c",
+          "line": 68,
+          "column": 12,
+          "message": "'return' will never be executed",
+          "flag": "-Wunreachable-code-return",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/security/nss/cmd/lib/secutil.c": {
+      "hash": "c03778c72f9b2b30efbd0394eecae9e4a826649d",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/security/nss/cmd/lib/secutil.c",
+          "line": 4729,
+          "column": 22,
+          "message": "'strtok' is deprecated: strtok() is not thread-safe; use strtok_r() instead",
+          "flag": "-Wdeprecated-declarations",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/security/nss/cmd/lib/secutil.c",
+          "line": 4645,
+          "column": 15,
+          "message": "'strtok' is deprecated: strtok() is not thread-safe; use strtok_r() instead",
+          "flag": "-Wdeprecated-declarations",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/security/nss/cmd/lib/secutil.c",
+          "line": 4544,
+          "column": 13,
+          "message": "'strtok' is deprecated: strtok() is not thread-safe; use strtok_r() instead",
+          "flag": "-Wdeprecated-declarations",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/security/nss/cmd/lib/secutil.c",
+          "line": 4333,
+          "column": 15,
+          "message": "'strtok' is deprecated: strtok() is not thread-safe; use strtok_r() instead",
+          "flag": "-Wdeprecated-declarations",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/security/nss/cmd/lib/secutil.c",
+          "line": 4336,
+          "column": 13,
+          "message": "'strtok' is deprecated: strtok() is not thread-safe; use strtok_r() instead",
+          "flag": "-Wdeprecated-declarations",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/security/nss/cmd/lib/secutil.c",
+          "line": 4366,
+          "column": 9,
+          "message": "'strtok' is deprecated: strtok() is not thread-safe; use strtok_r() instead",
+          "flag": "-Wdeprecated-declarations",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/security/nss/cmd/lib/secutil.c",
+          "line": 4536,
+          "column": 15,
+          "message": "'strtok' is deprecated: strtok() is not thread-safe; use strtok_r() instead",
+          "flag": "-Wdeprecated-declarations",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/security/nss/cmd/lib/secutil.c",
+          "line": 4652,
+          "column": 13,
+          "message": "'strtok' is deprecated: strtok() is not thread-safe; use strtok_r() instead",
+          "flag": "-Wdeprecated-declarations",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/security/nss/cmd/lib/secutil.c",
+          "line": 4743,
+          "column": 21,
+          "message": "'strtok' is deprecated: strtok() is not thread-safe; use strtok_r() instead",
+          "flag": "-Wdeprecated-declarations",
+          "type": "warning"
+        },
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/security/nss/cmd/lib/secutil.c",
+          "line": 4374,
+          "column": 13,
+          "message": "'strtok' is deprecated: strtok() is not thread-safe; use strtok_r() instead",
+          "flag": "-Wdeprecated-declarations",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/third_party/angle/src/libANGLE/renderer/gl/FunctionsGL.cpp": {
+      "hash": "52bafc0d1cb9c8bc75f078560ece97c174553746",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/third_party/angle/src/libANGLE/renderer/gl/FunctionsGL.cpp",
+          "line": 64,
+          "column": 9,
+          "message": "'ASSIGN' macro redefined",
+          "flag": "-Wmacro-redefined",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/third_party/angle/src/libANGLE/Program.cpp": {
+      "hash": "578f873c18ebf42f43a7939e104590bb6a4e4dd9",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/third_party/angle/src/libANGLE/Program.cpp",
+          "line": 337,
+          "column": 23,
+          "message": "result of comparison of 31-bit unsigned value != 4294967295 is always true",
+          "flag": "-Wtautological-value-range-compare",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/third_party/angle/src/libANGLE/validationEGL.cpp": {
+      "hash": "376f03d49e53d01ddfced2661532639634fb9763",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/third_party/angle/src/libANGLE/validationEGL.cpp",
+          "line": 7255,
+          "column": 69,
+          "message": "variable 'querySurfaceValue' is uninitialized when passed as a const pointer argument here",
+          "flag": "-Wuninitialized-const-pointer",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/gfx/graphite2/src/inc/List.h": {
+      "hash": "7d1cdacc71c3832ecf40dae8ad08aa3a660188cc",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/gfx/graphite2/src/inc/List.h",
+          "line": 140,
+          "column": 33,
+          "message": "first argument in call to 'memmove' is a pointer to non-trivially copyable type 'graphite2::FeatureVal'",
+          "flag": "-Wnontrivial-memcall",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/gfx/graphite2/src/Slot.cpp": {
+      "hash": "ca77bbf298278a071cf4c8ca6b10ebb27e0b904f",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/gfx/graphite2/src/Slot.cpp",
+          "line": 55,
+          "column": 16,
+          "message": "first argument in call to 'memcpy' is a pointer to non-trivially copyable type 'SlotJustify'",
+          "flag": "-Wnontrivial-memcall",
+          "type": "warning"
+        }
+      ]
+    },
+    "/root/fdroid/build/srclib/MozFennec/third_party/dav1d/src/cpu.c": {
+      "hash": "ecacfef9bae45162fb74e009ca1dd3dbd4f84ff3",
+      "warnings": [
+        {
+          "filename": "/root/fdroid/build/srclib/MozFennec/third_party/dav1d/src/cpu.c",
+          "line": 111,
+          "column": 9,
+          "message": "code will never be executed",
+          "flag": "-Wunreachable-code",
+          "type": "warning"
+        }
+      ]
+    }
+  }
+}

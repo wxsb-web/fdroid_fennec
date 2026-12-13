@@ -1,0 +1,11 @@
+# THIS FILE WAS AUTOMATICALLY GENERATED. DO NOT MODIFY BY HAND.
+
+["include:dom/credentialmanagement/tests/crashtests/crashtests.list"]
+["include:dom/documentpip/crashtests/crashtests.list"]
+["include:dom/media/mediasession/test/crashtests/crashtests.list"]
+["include:dom/media/webcodecs/crashtests/crashtests.list"]
+["include:dom/media/webrtc/tests/crashtests/crashtests.list"]
+["include:dom/media/webvtt/test/crashtests/crashtests.list"]
+["include:dom/serializers/crashtests/crashtests.list"]
+["include:testing/crashtest/crashtests.list"]
+["include:toolkit/components/find/test/crashtests/crashtests.list"]

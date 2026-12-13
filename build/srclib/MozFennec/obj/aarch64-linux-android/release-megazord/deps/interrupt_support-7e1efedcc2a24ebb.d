@@ -1,0 +1,15 @@
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release-megazord/deps/interrupt_support-7e1efedcc2a24ebb.d: third_party/application-services/components/support/interrupt/src/lib.rs third_party/application-services/components/support/interrupt/src/error.rs third_party/application-services/components/support/interrupt/src/interruptee.rs third_party/application-services/components/support/interrupt/src/shutdown.rs third_party/application-services/components/support/interrupt/src/sql.rs /root/fdroid/build/srclib/MozFennec/third_party/application-services/components/support/interrupt/Cargo.toml /root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release-megazord/build/interrupt-support-0670944e71a3977e/out/interrupt_support.uniffi.rs
+
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release-megazord/deps/libinterrupt_support-7e1efedcc2a24ebb.rlib: third_party/application-services/components/support/interrupt/src/lib.rs third_party/application-services/components/support/interrupt/src/error.rs third_party/application-services/components/support/interrupt/src/interruptee.rs third_party/application-services/components/support/interrupt/src/shutdown.rs third_party/application-services/components/support/interrupt/src/sql.rs /root/fdroid/build/srclib/MozFennec/third_party/application-services/components/support/interrupt/Cargo.toml /root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release-megazord/build/interrupt-support-0670944e71a3977e/out/interrupt_support.uniffi.rs
+
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release-megazord/deps/libinterrupt_support-7e1efedcc2a24ebb.rmeta: third_party/application-services/components/support/interrupt/src/lib.rs third_party/application-services/components/support/interrupt/src/error.rs third_party/application-services/components/support/interrupt/src/interruptee.rs third_party/application-services/components/support/interrupt/src/shutdown.rs third_party/application-services/components/support/interrupt/src/sql.rs /root/fdroid/build/srclib/MozFennec/third_party/application-services/components/support/interrupt/Cargo.toml /root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release-megazord/build/interrupt-support-0670944e71a3977e/out/interrupt_support.uniffi.rs
+
+third_party/application-services/components/support/interrupt/src/lib.rs:
+third_party/application-services/components/support/interrupt/src/error.rs:
+third_party/application-services/components/support/interrupt/src/interruptee.rs:
+third_party/application-services/components/support/interrupt/src/shutdown.rs:
+third_party/application-services/components/support/interrupt/src/sql.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/application-services/components/support/interrupt/Cargo.toml:
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release-megazord/build/interrupt-support-0670944e71a3977e/out/interrupt_support.uniffi.rs:
+
+# env-dep:OUT_DIR=/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release-megazord/build/interrupt-support-0670944e71a3977e/out

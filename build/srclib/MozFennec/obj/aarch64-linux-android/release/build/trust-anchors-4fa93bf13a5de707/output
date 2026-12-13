@@ -1,0 +1,4 @@
+cargo:rerun-if-changed=/root/fdroid/build/srclib/MozFennec/security/manager/ssl/tests/unit/test_trust_anchors/certdata.txt
+cargo:rerun-if-changed=/root/fdroid/build/srclib/MozFennec/security/nss/lib/ckfw/builtins/certdata.txt
+cargo:rerun-if-changed=/root/fdroid/build/srclib/MozFennec/security/nss/lib/ckfw/builtins/nssckbi.h
+cargo:rerun-if-changed=/root/fdroid/build/srclib/MozFennec/security/manager/ssl/trust_anchors/bundled_intermediates.txt

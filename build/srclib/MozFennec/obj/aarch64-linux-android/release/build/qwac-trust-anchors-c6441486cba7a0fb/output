@@ -1,0 +1,2 @@
+cargo:rerun-if-changed=trust_anchors.pem
+cargo:rerun-if-changed=test_trust_anchors

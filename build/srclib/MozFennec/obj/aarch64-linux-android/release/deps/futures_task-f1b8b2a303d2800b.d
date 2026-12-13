@@ -1,0 +1,13 @@
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/deps/futures_task-f1b8b2a303d2800b.d: /root/fdroid/build/srclib/MozFennec/third_party/rust/futures-task/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/futures-task/src/spawn.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/futures-task/src/arc_wake.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/futures-task/src/waker.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/futures-task/src/waker_ref.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/futures-task/src/future_obj.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/futures-task/src/noop_waker.rs
+
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/deps/libfutures_task-f1b8b2a303d2800b.rlib: /root/fdroid/build/srclib/MozFennec/third_party/rust/futures-task/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/futures-task/src/spawn.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/futures-task/src/arc_wake.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/futures-task/src/waker.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/futures-task/src/waker_ref.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/futures-task/src/future_obj.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/futures-task/src/noop_waker.rs
+
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/deps/libfutures_task-f1b8b2a303d2800b.rmeta: /root/fdroid/build/srclib/MozFennec/third_party/rust/futures-task/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/futures-task/src/spawn.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/futures-task/src/arc_wake.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/futures-task/src/waker.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/futures-task/src/waker_ref.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/futures-task/src/future_obj.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/futures-task/src/noop_waker.rs
+
+/root/fdroid/build/srclib/MozFennec/third_party/rust/futures-task/src/lib.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/futures-task/src/spawn.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/futures-task/src/arc_wake.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/futures-task/src/waker.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/futures-task/src/waker_ref.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/futures-task/src/future_obj.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/futures-task/src/noop_waker.rs:

@@ -1,0 +1,12 @@
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/deps/gpu_allocator-5e7561e684d880ac.d: /root/fdroid/build/srclib/MozFennec/third_party/rust/gpu-allocator/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/gpu-allocator/src/result.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/gpu-allocator/src/allocator/mod.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/gpu-allocator/src/allocator/dedicated_block_allocator/mod.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/gpu-allocator/src/allocator/free_list_allocator/mod.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/gpu-allocator/src/vulkan/mod.rs
+
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/deps/libgpu_allocator-5e7561e684d880ac.rlib: /root/fdroid/build/srclib/MozFennec/third_party/rust/gpu-allocator/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/gpu-allocator/src/result.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/gpu-allocator/src/allocator/mod.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/gpu-allocator/src/allocator/dedicated_block_allocator/mod.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/gpu-allocator/src/allocator/free_list_allocator/mod.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/gpu-allocator/src/vulkan/mod.rs
+
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/deps/libgpu_allocator-5e7561e684d880ac.rmeta: /root/fdroid/build/srclib/MozFennec/third_party/rust/gpu-allocator/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/gpu-allocator/src/result.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/gpu-allocator/src/allocator/mod.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/gpu-allocator/src/allocator/dedicated_block_allocator/mod.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/gpu-allocator/src/allocator/free_list_allocator/mod.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/gpu-allocator/src/vulkan/mod.rs
+
+/root/fdroid/build/srclib/MozFennec/third_party/rust/gpu-allocator/src/lib.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/gpu-allocator/src/result.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/gpu-allocator/src/allocator/mod.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/gpu-allocator/src/allocator/dedicated_block_allocator/mod.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/gpu-allocator/src/allocator/free_list_allocator/mod.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/gpu-allocator/src/vulkan/mod.rs:

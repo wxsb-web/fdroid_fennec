@@ -1,0 +1,4 @@
+cargo:rerun-if-changed=./src/places.udl
+cargo:rerun-if-env-changed=UNIFFI_TESTS_DISABLE_EXTENSIONS
+cargo::rerun-if-env-changed=GLEAN_PYTHON_VENV_DIR
+cargo::rerun-if-changed=metrics.yaml

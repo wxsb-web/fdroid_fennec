@@ -1,0 +1,206 @@
+5
+4crashtest/crashtest.toml
+4firefox-ui/./firefox-ui-functional.toml
+4marionette/./marionette.toml
+1modules/AboutAddonsTestUtils.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/mozapps/extensions/internal/AboutAddonsTestUtils.sys.mjs
+1modules/AddonTestUtils.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/mozapps/extensions/internal/AddonTestUtils.sys.mjs
+1modules/AllJavascriptTypes.mjs/root/fdroid/build/srclib/MozFennec/devtools/shared/tests/objects/AllJavascriptTypes.mjs
+1modules/AppUiTestDelegate.sys.mjs/root/fdroid/build/srclib/MozFennec/mobile/shared/modules/test/AppUiTestDelegate.sys.mjs
+1modules/AsyncSpellCheckTestHelper.sys.mjs/root/fdroid/build/srclib/MozFennec/editor/AsyncSpellCheckTestHelper.sys.mjs
+1modules/BackgroundTasksTestUtils.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/backgroundtasks/BackgroundTasksTestUtils.sys.mjs
+1modules/ContentClassifierTestUtils.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/content-classifier/test/ContentClassifierTestUtils.sys.mjs
+1modules/CookieXPCShellUtils.sys.mjs/root/fdroid/build/srclib/MozFennec/netwerk/cookie/CookieXPCShellUtils.sys.mjs
+1modules/DoHTestUtils.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/doh/DoHTestUtils.sys.mjs
+1modules/ExtensionTestCommon.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/extensions/ExtensionTestCommon.sys.mjs
+1modules/ExtensionXPCShellUtils.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/extensions/ExtensionXPCShellUtils.sys.mjs
+1modules/FormHistoryTestUtils.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/satchel/test/FormHistoryTestUtils.sys.mjs
+1modules/JSObjectsTestUtils.sys.mjs/root/fdroid/build/srclib/MozFennec/devtools/shared/tests/objects/JSObjectsTestUtils.sys.mjs
+1modules/LangPackMatcherTestUtils.sys.mjs/root/fdroid/build/srclib/MozFennec/intl/locale/tests/LangPackMatcherTestUtils.sys.mjs
+1modules/LoginTestUtils.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/passwordmgr/test/LoginTestUtils.sys.mjs
+1modules/MLPerfTestUtils.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/ml/tests/MLPerfTestUtils.sys.mjs
+1modules/MLTestUtils.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/ml/tests/MLTestUtils.sys.mjs
+1modules/MessageChannel.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/extensions/MessageChannel.sys.mjs
+1modules/MockDocument.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/modules/tests/modules/MockDocument.sys.mjs
+1modules/NimbusTestUtils.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/nimbus/test/NimbusTestUtils.sys.mjs
+1modules/OSKeyStoreTestUtils.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/modules/tests/modules/OSKeyStoreTestUtils.sys.mjs
+1modules/PerTestCoverageUtils.sys.mjs/root/fdroid/build/srclib/MozFennec/tools/code-coverage/PerTestCoverageUtils.sys.mjs
+1modules/PermissionTestUtils.sys.mjs/root/fdroid/build/srclib/MozFennec/extensions/permissions/test/PermissionTestUtils.sys.mjs
+1modules/ProfilerTestUtils.sys.mjs/root/fdroid/build/srclib/MozFennec/tools/profiler/tests/ProfilerTestUtils.sys.mjs
+1modules/PromiseTestUtils.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/modules/tests/modules/PromiseTestUtils.sys.mjs
+1modules/PromptTestUtils.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/prompts/test/PromptTestUtils.sys.mjs
+1modules/RegionTestUtils.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/modules/tests/xpcshell/RegionTestUtils.sys.mjs
+1modules/SearchTestUtils.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/search/tests/SearchTestUtils.sys.mjs
+1modules/SiteDataTestUtils.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/cleardata/SiteDataTestUtils.sys.mjs
+1modules/TelemetryArchiveTesting.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/telemetry/tests/unit/TelemetryArchiveTesting.sys.mjs
+1modules/TelemetryEnvironmentTesting.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/telemetry/tests/unit/TelemetryEnvironmentTesting.sys.mjs
+1modules/TestIntegration.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/modules/tests/xpcshell/TestIntegration.sys.mjs
+1modules/TestProcessActorChild.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/actors/TestProcessActorChild.sys.mjs
+1modules/TestProcessActorParent.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/actors/TestProcessActorParent.sys.mjs
+1modules/TestWindowChild.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/actors/TestWindowChild.sys.mjs
+1modules/TestWindowParent.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/actors/TestWindowParent.sys.mjs
+1modules/TestWorkerWatcherChild.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/extensions/test/xpcshell/data/TestWorkerWatcherChild.sys.mjs
+1modules/TestWorkerWatcherParent.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/extensions/test/xpcshell/data/TestWorkerWatcherParent.sys.mjs
+1modules/backgroundtasks/BackgroundTask_automaticrestart.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/backgroundtasks/tests/BackgroundTask_automaticrestart.sys.mjs
+1modules/backgroundtasks/BackgroundTask_backgroundtask_specific_pref.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/backgroundtasks/tests/BackgroundTask_backgroundtask_specific_pref.sys.mjs
+1modules/backgroundtasks/BackgroundTask_console.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/backgroundtasks/tests/BackgroundTask_console.sys.mjs
+1modules/backgroundtasks/BackgroundTask_crash.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/backgroundtasks/tests/BackgroundTask_crash.sys.mjs
+1modules/backgroundtasks/BackgroundTask_crashReporterStatus.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/backgroundtasks/tests/BackgroundTask_crashReporterStatus.sys.mjs
+1modules/backgroundtasks/BackgroundTask_file_exists.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/backgroundtasks/tests/BackgroundTask_file_exists.sys.mjs
+1modules/backgroundtasks/BackgroundTask_jsdebugger.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/backgroundtasks/tests/BackgroundTask_jsdebugger.sys.mjs
+1modules/backgroundtasks/BackgroundTask_localization.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/backgroundtasks/tests/BackgroundTask_localization.sys.mjs
+1modules/backgroundtasks/BackgroundTask_minruntime.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/backgroundtasks/tests/BackgroundTask_minruntime.sys.mjs
+1modules/backgroundtasks/BackgroundTask_no_output.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/backgroundtasks/tests/BackgroundTask_no_output.sys.mjs
+1modules/backgroundtasks/BackgroundTask_not_ephemeral_profile.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/backgroundtasks/tests/BackgroundTask_not_ephemeral_profile.sys.mjs
+1modules/backgroundtasks/BackgroundTask_policies.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/backgroundtasks/tests/BackgroundTask_policies.sys.mjs
+1modules/backgroundtasks/BackgroundTask_profile_is_slim.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/backgroundtasks/tests/BackgroundTask_profile_is_slim.sys.mjs
+1modules/backgroundtasks/BackgroundTask_shouldnotprocessupdates.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/backgroundtasks/tests/BackgroundTask_shouldnotprocessupdates.sys.mjs
+1modules/backgroundtasks/BackgroundTask_shouldprocessupdates.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/backgroundtasks/tests/BackgroundTask_shouldprocessupdates.sys.mjs
+1modules/backgroundtasks/BackgroundTask_timeout.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/backgroundtasks/tests/BackgroundTask_timeout.sys.mjs
+1modules/backgroundtasks/BackgroundTask_unique_profile.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/backgroundtasks/tests/BackgroundTask_unique_profile.sys.mjs
+1modules/backgroundtasks/BackgroundTask_update_sync_manager.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/backgroundtasks/tests/BackgroundTask_update_sync_manager.sys.mjs
+1modules/backgroundtasks/BackgroundTask_wait.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/backgroundtasks/tests/BackgroundTask_wait.sys.mjs
+1modules/devtools/compatibility/mock-css-properties.json/root/fdroid/build/srclib/MozFennec/devtools/shared/compatibility/dataset/mock-css-properties.json
+1modules/dom/quota/test/modules/FileUtils.sys.mjs/root/fdroid/build/srclib/MozFennec/dom/quota/test/modules/system/FileUtils.sys.mjs
+1modules/dom/quota/test/modules/ModuleLoader.sys.mjs/root/fdroid/build/srclib/MozFennec/dom/quota/test/modules/system/ModuleLoader.sys.mjs
+1modules/dom/quota/test/modules/PrefUtils.sys.mjs/root/fdroid/build/srclib/MozFennec/dom/quota/test/modules/system/PrefUtils.sys.mjs
+1modules/dom/quota/test/modules/PrincipalUtils.sys.mjs/root/fdroid/build/srclib/MozFennec/dom/quota/test/modules/system/PrincipalUtils.sys.mjs
+1modules/dom/quota/test/modules/ProcessUtils.sys.mjs/root/fdroid/build/srclib/MozFennec/dom/quota/test/modules/system/ProcessUtils.sys.mjs
+1modules/dom/quota/test/modules/QuotaUtils.sys.mjs/root/fdroid/build/srclib/MozFennec/dom/quota/test/modules/system/QuotaUtils.sys.mjs
+1modules/dom/quota/test/modules/RequestError.sys.mjs/root/fdroid/build/srclib/MozFennec/dom/quota/test/modules/system/RequestError.sys.mjs
+1modules/dom/quota/test/modules/StorageUtils.sys.mjs/root/fdroid/build/srclib/MozFennec/dom/quota/test/modules/system/StorageUtils.sys.mjs
+1modules/dom/quota/test/modules/Utils.sys.mjs/root/fdroid/build/srclib/MozFennec/dom/quota/test/modules/system/Utils.sys.mjs
+1modules/dom/quota/test/modules/UtilsParent.sys.mjs/root/fdroid/build/srclib/MozFennec/dom/quota/test/modules/system/UtilsParent.sys.mjs
+1modules/dom/quota/test/modules/WorkerDriver.sys.mjs/root/fdroid/build/srclib/MozFennec/dom/quota/test/modules/system/WorkerDriver.sys.mjs
+1modules/dom/quota/test/modules/worker/Assert.js/root/fdroid/build/srclib/MozFennec/dom/quota/test/modules/system/worker/Assert.js
+1modules/dom/quota/test/modules/worker/ModuleLoader.js/root/fdroid/build/srclib/MozFennec/dom/quota/test/modules/system/worker/ModuleLoader.js
+1modules/dom/quota/test/modules/worker/Utils.js/root/fdroid/build/srclib/MozFennec/dom/quota/test/modules/system/worker/Utils.js
+1modules/dom/quota/test/modules/worker/UtilsChild.mjs/root/fdroid/build/srclib/MozFennec/dom/quota/test/modules/system/worker/UtilsChild.mjs
+1modules/dom/quota/test/modules/worker/head.js/root/fdroid/build/srclib/MozFennec/dom/quota/test/modules/system/worker/head.js
+1modules/ipprotection/IPPAlwaysOn.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/ipprotection/enterprise/IPPAlwaysOn.sys.mjs
+1modules/ipprotection/IPPDummyAuthProvider.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/ipprotection/tests/IPPDummyAuthProvider.sys.mjs
+1modules/ipprotection/IPPEnterpriseAuthProvider.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/ipprotection/enterprise/IPPEnterpriseAuthProvider.sys.mjs
+1modules/ipprotection/IPPGpiAuthProvider.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/ipprotection/gpi/IPPGpiAuthProvider.sys.mjs
+1modules/nimbus/schemas/ExperimentFeature.schema.json/root/fdroid/build/srclib/MozFennec/toolkit/components/nimbus/schemas/ExperimentFeature.schema.json
+1modules/nimbus/schemas/NimbusEnrollment.schema.json/root/fdroid/build/srclib/MozFennec/toolkit/components/nimbus/schemas/NimbusEnrollment.schema.json
+1modules/resource_test_file.html/root/fdroid/build/srclib/MozFennec/caps/tests/mochitest/resource_test_file.html
+1modules/services/common/logging.sys.mjs/root/fdroid/build/srclib/MozFennec/services/common/modules-testing/logging.sys.mjs
+5mozbase/manifestparser/**/root/fdroid/build/srclib/MozFennec/testing/mozbasemanifestparser/**mozbase
+5mozbase/mozcrash/**/root/fdroid/build/srclib/MozFennec/testing/mozbasemozcrash/**mozbase
+5mozbase/mozdebug/**/root/fdroid/build/srclib/MozFennec/testing/mozbasemozdebug/**mozbase
+5mozbase/mozdevice/**/root/fdroid/build/srclib/MozFennec/testing/mozbasemozdevice/**mozbase
+5mozbase/mozfile/**/root/fdroid/build/srclib/MozFennec/testing/mozbasemozfile/**mozbase
+5mozbase/mozgeckoprofiler/**/root/fdroid/build/srclib/MozFennec/testing/mozbasemozgeckoprofiler/**mozbase
+5mozbase/mozhttpd/**/root/fdroid/build/srclib/MozFennec/testing/mozbasemozhttpd/**mozbase
+5mozbase/mozinfo/**/root/fdroid/build/srclib/MozFennec/testing/mozbasemozinfo/**mozbase
+5mozbase/mozinstall/**/root/fdroid/build/srclib/MozFennec/testing/mozbasemozinstall/**mozbase
+5mozbase/mozleak/**/root/fdroid/build/srclib/MozFennec/testing/mozbasemozleak/**mozbase
+5mozbase/mozlog/**/root/fdroid/build/srclib/MozFennec/testing/mozbasemozlog/**mozbase
+5mozbase/moznetwork/**/root/fdroid/build/srclib/MozFennec/testing/mozbasemoznetwork/**mozbase
+5mozbase/mozpower/**/root/fdroid/build/srclib/MozFennec/testing/mozbasemozpower/**mozbase
+5mozbase/mozprocess/**/root/fdroid/build/srclib/MozFennec/testing/mozbasemozprocess/**mozbase
+5mozbase/mozprofile/**/root/fdroid/build/srclib/MozFennec/testing/mozbasemozprofile/**mozbase
+5mozbase/mozproxy/**/root/fdroid/build/srclib/MozFennec/testing/mozbasemozproxy/**mozbase
+5mozbase/mozrunner/**/root/fdroid/build/srclib/MozFennec/testing/mozbasemozrunner/**mozbase
+5mozbase/mozscreenshot/**/root/fdroid/build/srclib/MozFennec/testing/mozbasemozscreenshot/**mozbase
+5mozbase/mozserve/**/root/fdroid/build/srclib/MozFennec/testing/mozbasemozserve/**mozbase
+5mozbase/mozshellutil/**/root/fdroid/build/srclib/MozFennec/testing/mozbasemozshellutil/**mozbase
+5mozbase/mozsystemmonitor/**/root/fdroid/build/srclib/MozFennec/testing/mozbasemozsystemmonitor/**mozbase
+5mozbase/moztest/**/root/fdroid/build/srclib/MozFennec/testing/mozbasemoztest/**mozbase
+5mozbase/mozversion/**/root/fdroid/build/srclib/MozFennec/testing/mozbasemozversion/**mozbase
+1mozbase/setup_development.py/root/fdroid/build/srclib/MozFennec/testing/mozbase/setup_development.py
+4python/./python.toml
+1reftest/fonts/CharisSILCompact-B.ttf/root/fdroid/build/srclib/MozFennec/mobile/android/fonts/CharisSILCompact-B.ttf
+1reftest/fonts/CharisSILCompact-BI.ttf/root/fdroid/build/srclib/MozFennec/mobile/android/fonts/CharisSILCompact-BI.ttf
+1reftest/fonts/CharisSILCompact-I.ttf/root/fdroid/build/srclib/MozFennec/mobile/android/fonts/CharisSILCompact-I.ttf
+1reftest/fonts/CharisSILCompact-R.ttf/root/fdroid/build/srclib/MozFennec/mobile/android/fonts/CharisSILCompact-R.ttf
+4reftest/reftest.toml
+4testing/mochitest/browser/browser-chrome.toml
+1testing/mochitest/browser/dom/quota/test/common/browser.js/root/fdroid/build/srclib/MozFennec/dom/quota/test/common/browser.js
+1testing/mochitest/browser/dom/quota/test/common/content.js/root/fdroid/build/srclib/MozFennec/dom/quota/test/common/content.js
+1testing/mochitest/browser/dom/quota/test/common/file.js/root/fdroid/build/srclib/MozFennec/dom/quota/test/common/file.js
+1testing/mochitest/browser/dom/quota/test/common/global.js/root/fdroid/build/srclib/MozFennec/dom/quota/test/common/global.js
+1testing/mochitest/browser/dom/quota/test/common/nestedtest.js/root/fdroid/build/srclib/MozFennec/dom/quota/test/common/nestedtest.js
+1testing/mochitest/browser/dom/quota/test/common/system.js/root/fdroid/build/srclib/MozFennec/dom/quota/test/common/system.js
+1testing/mochitest/browser/dom/quota/test/common/test_simpledb.js/root/fdroid/build/srclib/MozFennec/dom/quota/test/common/test_simpledb.js
+1testing/mochitest/browser/dom/quota/test/common/test_storage_manager_persist_allow.js/root/fdroid/build/srclib/MozFennec/dom/quota/test/common/test_storage_manager_persist_allow.js
+1testing/mochitest/browser/dom/quota/test/common/test_storage_manager_persist_deny.js/root/fdroid/build/srclib/MozFennec/dom/quota/test/common/test_storage_manager_persist_deny.js
+1testing/mochitest/browser/dom/quota/test/common/test_storage_manager_persisted.js/root/fdroid/build/srclib/MozFennec/dom/quota/test/common/test_storage_manager_persisted.js
+1testing/mochitest/browser/toolkit/crashreporter/test/browser/crashreport.sjs/root/fdroid/build/srclib/MozFennec/toolkit/crashreporter/test/browser/crashreport.sjs
+4testing/mochitest/chrome/chrome.toml
+1testing/mochitest/fonts/CharisSILCompact-B.ttf/root/fdroid/build/srclib/MozFennec/mobile/android/fonts/CharisSILCompact-B.ttf
+1testing/mochitest/fonts/CharisSILCompact-BI.ttf/root/fdroid/build/srclib/MozFennec/mobile/android/fonts/CharisSILCompact-BI.ttf
+1testing/mochitest/fonts/CharisSILCompact-I.ttf/root/fdroid/build/srclib/MozFennec/mobile/android/fonts/CharisSILCompact-I.ttf
+1testing/mochitest/fonts/CharisSILCompact-R.ttf/root/fdroid/build/srclib/MozFennec/mobile/android/fonts/CharisSILCompact-R.ttf
+1testing/mochitest/tests/docshell/test/chrome/215405_nocache.html/root/fdroid/build/srclib/MozFennec/docshell/test/chrome/215405_nocache.html
+1testing/mochitest/tests/docshell/test/chrome/215405_nocache.html^headers^/root/fdroid/build/srclib/MozFennec/docshell/test/chrome/215405_nocache.html^headers^
+1testing/mochitest/tests/docshell/test/chrome/215405_nostore.html/root/fdroid/build/srclib/MozFennec/docshell/test/chrome/215405_nostore.html
+1testing/mochitest/tests/docshell/test/chrome/215405_nostore.html^headers^/root/fdroid/build/srclib/MozFennec/docshell/test/chrome/215405_nostore.html^headers^
+1testing/mochitest/tests/docshell/test/chrome/allowContentRetargeting.sjs/root/fdroid/build/srclib/MozFennec/docshell/test/chrome/allowContentRetargeting.sjs
+1testing/mochitest/tests/docshell/test/chrome/blue.png/root/fdroid/build/srclib/MozFennec/docshell/test/chrome/blue.png
+1testing/mochitest/tests/docshell/test/chrome/bug89419.sjs/root/fdroid/build/srclib/MozFennec/docshell/test/chrome/bug89419.sjs
+1testing/mochitest/tests/docshell/test/chrome/red.png/root/fdroid/build/srclib/MozFennec/docshell/test/chrome/red.png
+1testing/mochitest/tests/dom/media/webaudio/test/blink/audio-testing.js/root/fdroid/build/srclib/MozFennec/dom/media/webaudio/test/blink/audio-testing.js
+1testing/mochitest/tests/dom/media/webaudio/test/blink/convolution-testing.js/root/fdroid/build/srclib/MozFennec/dom/media/webaudio/test/blink/convolution-testing.js
+1testing/mochitest/tests/dom/media/webaudio/test/blink/panner-model-testing.js/root/fdroid/build/srclib/MozFennec/dom/media/webaudio/test/blink/panner-model-testing.js
+1testing/mochitest/tests/dom/quota/test/common/content.js/root/fdroid/build/srclib/MozFennec/dom/quota/test/common/content.js
+1testing/mochitest/tests/dom/quota/test/common/file.js/root/fdroid/build/srclib/MozFennec/dom/quota/test/common/file.js
+1testing/mochitest/tests/dom/quota/test/common/global.js/root/fdroid/build/srclib/MozFennec/dom/quota/test/common/global.js
+1testing/mochitest/tests/dom/quota/test/common/mochitest.js/root/fdroid/build/srclib/MozFennec/dom/quota/test/common/mochitest.js
+1testing/mochitest/tests/dom/quota/test/common/test_simpledb.js/root/fdroid/build/srclib/MozFennec/dom/quota/test/common/test_simpledb.js
+1testing/mochitest/tests/dom/quota/test/common/test_storage_manager_persist_allow.js/root/fdroid/build/srclib/MozFennec/dom/quota/test/common/test_storage_manager_persist_allow.js
+1testing/mochitest/tests/dom/quota/test/common/test_storage_manager_persist_deny.js/root/fdroid/build/srclib/MozFennec/dom/quota/test/common/test_storage_manager_persist_deny.js
+1testing/mochitest/tests/dom/quota/test/common/test_storage_manager_persisted.js/root/fdroid/build/srclib/MozFennec/dom/quota/test/common/test_storage_manager_persisted.js
+1testing/mochitest/tests/dom/quota/test/modules/Assert.mjs/root/fdroid/build/srclib/MozFennec/dom/quota/test/modules/content/Assert.mjs
+1testing/mochitest/tests/dom/quota/test/modules/ModuleLoader.mjs/root/fdroid/build/srclib/MozFennec/dom/quota/test/modules/content/ModuleLoader.mjs
+1testing/mochitest/tests/dom/quota/test/modules/StorageUtils.mjs/root/fdroid/build/srclib/MozFennec/dom/quota/test/modules/content/StorageUtils.mjs
+1testing/mochitest/tests/dom/quota/test/modules/Utils.mjs/root/fdroid/build/srclib/MozFennec/dom/quota/test/modules/content/Utils.mjs
+1testing/mochitest/tests/dom/quota/test/modules/UtilsParent.mjs/root/fdroid/build/srclib/MozFennec/dom/quota/test/modules/content/UtilsParent.mjs
+1testing/mochitest/tests/dom/quota/test/modules/WorkerDriver.mjs/root/fdroid/build/srclib/MozFennec/dom/quota/test/modules/content/WorkerDriver.mjs
+1testing/mochitest/tests/dom/quota/test/modules/worker/Assert.js/root/fdroid/build/srclib/MozFennec/dom/quota/test/modules/content/worker/Assert.js
+1testing/mochitest/tests/dom/quota/test/modules/worker/ModuleLoader.js/root/fdroid/build/srclib/MozFennec/dom/quota/test/modules/content/worker/ModuleLoader.js
+1testing/mochitest/tests/dom/quota/test/modules/worker/Utils.js/root/fdroid/build/srclib/MozFennec/dom/quota/test/modules/content/worker/Utils.js
+1testing/mochitest/tests/dom/quota/test/modules/worker/UtilsChild.mjs/root/fdroid/build/srclib/MozFennec/dom/quota/test/modules/content/worker/UtilsChild.mjs
+1testing/mochitest/tests/dom/quota/test/modules/worker/head.js/root/fdroid/build/srclib/MozFennec/dom/quota/test/modules/content/worker/head.js
+1testing/mochitest/tests/fonts/Ahem.ttf/root/fdroid/build/srclib/MozFennec/layout/reftests/fonts/Ahem.ttf
+1testing/mochitest/tests/fonts/mplus/mplus-1p-regular.ttf/root/fdroid/build/srclib/MozFennec/layout/reftests/fonts/mplus/mplus-1p-regular.ttf
+4testing/mochitest/tests/junit/browsing-data.xpi
+4testing/mochitest/tests/junit/download-flags-false.xpi
+4testing/mochitest/tests/junit/download-flags-true.xpi
+4testing/mochitest/tests/junit/download-onChanged.xpi
+1testing/mochitest/tests/junit/forms_iframe.html/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/androidTest/assets/www/forms_iframe.html
+1testing/mochitest/tests/junit/forms_xorigin.html/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/androidTest/assets/www/forms_xorigin.html
+1testing/mochitest/tests/junit/framebusting_child.html/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/androidTest/assets/www/framebusting_child.html
+1testing/mochitest/tests/junit/framebusting_parent.html/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/androidTest/assets/www/framebusting_parent.html
+1testing/mochitest/tests/junit/hello.html/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/androidTest/assets/www/hello.html
+1testing/mochitest/tests/junit/hsts_header.sjs/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/androidTest/assets/www/hsts_header.sjs
+1testing/mochitest/tests/junit/iframe_http_only.html/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/androidTest/assets/www/iframe_http_only.html
+1testing/mochitest/tests/junit/open_window.html/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/androidTest/assets/www/worker/open_window.html
+1testing/mochitest/tests/junit/open_window.js/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/androidTest/assets/www/worker/open_window.js
+1testing/mochitest/tests/junit/open_window_target.html/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/androidTest/assets/www/worker/open_window_target.html
+4testing/mochitest/tests/junit/page-history.xpi
+4testing/mochitest/tests/junit/permission-request.xpi
+1testing/mochitest/tests/junit/service-worker.js/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/androidTest/assets/www/worker/service-worker.js
+1testing/mochitest/tests/junit/simple_redirect.sjs/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/androidTest/assets/www/simple_redirect.sjs
+4testing/mochitest/tests/junit/tabs-activate-remove-2.xpi
+4testing/mochitest/tests/junit/tabs-activate-remove.xpi
+4testing/mochitest/tests/junit/update-1.xpi
+4testing/mochitest/tests/junit/update-2.xpi
+4testing/mochitest/tests/junit/update-postpone-1.xpi
+4testing/mochitest/tests/junit/update-postpone-2.xpi
+4testing/mochitest/tests/junit/update-with-perms-1.xpi
+4testing/mochitest/tests/junit/update-with-perms-2.xpi
+1testing/mochitest/tests/junit/update_manifest.json/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/androidTest/assets/www/update_manifest.json
+1testing/mochitest/tests/junit/webauthn_related_origin.html/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/androidTest/assets/www/webauthn_related_origin.html
+4testing/mochitest/tests/mochitest.toml
+4testing/perf/perf/perftest.toml
+4toolkit/components/telemetry/tests/marionette/./telemetry-tests-client.toml
+4xpcshell/./xpcshell.toml
+1xpcshell/dom/quota/test/common/file.js/root/fdroid/build/srclib/MozFennec/dom/quota/test/common/file.js
+1xpcshell/dom/quota/test/common/global.js/root/fdroid/build/srclib/MozFennec/dom/quota/test/common/global.js
+1xpcshell/dom/quota/test/common/system.js/root/fdroid/build/srclib/MozFennec/dom/quota/test/common/system.js
+1xpcshell/dom/quota/test/common/test_simpledb.js/root/fdroid/build/srclib/MozFennec/dom/quota/test/common/test_simpledb.js
+1xpcshell/dom/quota/test/common/xpcshell.js/root/fdroid/build/srclib/MozFennec/dom/quota/test/common/xpcshell.js
+1xpcshell/dom/quota/test/xpcshell/common/head.js/root/fdroid/build/srclib/MozFennec/dom/quota/test/xpcshell/common/head.js
+1xpcshell/dom/quota/test/xpcshell/common/utils.js/root/fdroid/build/srclib/MozFennec/dom/quota/test/xpcshell/common/utils.js
+1xpcshell/toolkit/components/downloads/test/data/empty.txt/root/fdroid/build/srclib/MozFennec/toolkit/components/downloads/test/data/empty.txt
+1xpcshell/toolkit/components/downloads/test/data/source.txt/root/fdroid/build/srclib/MozFennec/toolkit/components/downloads/test/data/source.txt
