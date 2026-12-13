@@ -1,0 +1,144 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.microg.gms",
+    "module": "play-services-fido",
+    "version": "0.3.18.252432",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.microg.gms",
+          "module": "play-services-base",
+          "version": {
+            "requires": "0.3.18.252432"
+          }
+        },
+        {
+          "group": "org.microg.gms",
+          "module": "play-services-basement",
+          "version": {
+            "requires": "0.3.18.252432"
+          }
+        },
+        {
+          "group": "org.microg.gms",
+          "module": "play-services-tasks",
+          "version": {
+            "requires": "0.3.18.252432"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "play-services-fido-0.3.18.252432.aar",
+          "url": "play-services-fido-0.3.18.252432.aar",
+          "size": 223375,
+          "sha512": "bdf53a561ad1191772109971374ad18e4796f589f3dfa81a777e6e4d2ea4ed392ef0f9a980565c16c278b2a6dde05689786c42d37797331b6783b49b7611b547",
+          "sha256": "3101700e5828bb6b9d13706ba3efb9db8b44084c4102dfd7433dffe5b73d3069",
+          "sha1": "f73b99544916d638d4faedc6a2dad69631d0e7e8",
+          "md5": "9fb9cc414a5c313864f4706f8aa0ca34"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.microg.gms",
+          "module": "play-services-base",
+          "version": {
+            "requires": "0.3.18.252432"
+          }
+        },
+        {
+          "group": "org.microg.gms",
+          "module": "play-services-basement",
+          "version": {
+            "requires": "0.3.18.252432"
+          }
+        },
+        {
+          "group": "org.microg.gms",
+          "module": "play-services-tasks",
+          "version": {
+            "requires": "0.3.18.252432"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "play-services-fido-0.3.18.252432.aar",
+          "url": "play-services-fido-0.3.18.252432.aar",
+          "size": 223375,
+          "sha512": "bdf53a561ad1191772109971374ad18e4796f589f3dfa81a777e6e4d2ea4ed392ef0f9a980565c16c278b2a6dde05689786c42d37797331b6783b49b7611b547",
+          "sha256": "3101700e5828bb6b9d13706ba3efb9db8b44084c4102dfd7433dffe5b73d3069",
+          "sha1": "f73b99544916d638d4faedc6a2dad69631d0e7e8",
+          "md5": "9fb9cc414a5c313864f4706f8aa0ca34"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "play-services-fido-0.3.18.252432-sources.jar",
+          "url": "play-services-fido-0.3.18.252432-sources.jar",
+          "size": 95353,
+          "sha512": "73e1fee057b2812b889ac157fcef697019f4f950d373a0c047f151e4b7e9b15ff90b2c291799d6b73141bb8f5a6836d19ed135b3e41519b18bb6c04c697d0522",
+          "sha256": "d70b2cf5b00b80dfc13aa646961e1ede1ab3aa2f73de5744dbd87db475158cd1",
+          "sha1": "b426a99167788109c9598abebe1c54df88dd5e51",
+          "md5": "8853ffdbf2e0578e629288dbf3b63e3e"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "play-services-fido-0.3.18.252432-javadoc.jar",
+          "url": "play-services-fido-0.3.18.252432-javadoc.jar",
+          "size": 261,
+          "sha512": "1487e5a20c9e4d74f298e07c42e96a61be11b7a768c3fbc199ee138cd68e1fc2267d1cfe3f11f288acc05df755315344d052cc5f6f751f126ab4fe1caa5125ea",
+          "sha256": "c6deada2fac53b8ea6523dbda77597b128006674616f140f04df23264c6d1aa3",
+          "sha1": "2ad14aed781c4a73ed4dbb421966d408a0a06686",
+          "md5": "f43436d6bec321290f6af228ad602604"
+        }
+      ]
+    }
+  ]
+}

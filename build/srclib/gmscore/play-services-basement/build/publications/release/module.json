@@ -1,0 +1,158 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.microg.gms",
+    "module": "play-services-basement",
+    "version": "0.3.18.252432",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.collection",
+          "module": "collection",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core",
+          "version": {
+            "requires": "1.2.0"
+          }
+        },
+        {
+          "group": "androidx.fragment",
+          "module": "fragment",
+          "version": {
+            "requires": "1.1.0"
+          }
+        },
+        {
+          "group": "androidx.legacy",
+          "module": "legacy-support-core-utils",
+          "version": {
+            "requires": "1.0.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "play-services-basement-0.3.18.252432.aar",
+          "url": "play-services-basement-0.3.18.252432.aar",
+          "size": 165653,
+          "sha512": "422e5661756fd43469bbac8278c18b73d6a041e9083c304563730a8ec73adbf67e1cc295c08631821dbb0d14dc656838357e74feb2d7db8fae610ace8f06e51d",
+          "sha256": "cfc037a47242a9b005c47d2f46ff4c564e8b5668f8300b1d82576b64fff48414",
+          "sha1": "377d0a5f0521d953ec12d62353a54571aa1ce060",
+          "md5": "9493a9c7cd71751a5ec1746ccaf9cdd8"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.collection",
+          "module": "collection",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core",
+          "version": {
+            "requires": "1.2.0"
+          }
+        },
+        {
+          "group": "androidx.fragment",
+          "module": "fragment",
+          "version": {
+            "requires": "1.1.0"
+          }
+        },
+        {
+          "group": "androidx.legacy",
+          "module": "legacy-support-core-utils",
+          "version": {
+            "requires": "1.0.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "play-services-basement-0.3.18.252432.aar",
+          "url": "play-services-basement-0.3.18.252432.aar",
+          "size": 165653,
+          "sha512": "422e5661756fd43469bbac8278c18b73d6a041e9083c304563730a8ec73adbf67e1cc295c08631821dbb0d14dc656838357e74feb2d7db8fae610ace8f06e51d",
+          "sha256": "cfc037a47242a9b005c47d2f46ff4c564e8b5668f8300b1d82576b64fff48414",
+          "sha1": "377d0a5f0521d953ec12d62353a54571aa1ce060",
+          "md5": "9493a9c7cd71751a5ec1746ccaf9cdd8"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "play-services-basement-0.3.18.252432-sources.jar",
+          "url": "play-services-basement-0.3.18.252432-sources.jar",
+          "size": 81888,
+          "sha512": "31d369b678c4ab6dcd998cba69447c8cbd2cd7b68ec76acb7d3c7bc21cbb237abd5e60f00895bad292b341bc83add0e18ccd4e76b607bdedb6790a3e2eeb451e",
+          "sha256": "4161e230f0a19e5c56e36f7c2fd00275d3a48a68205080678d27c26ccba3105a",
+          "sha1": "e3eedbfac0112849033461106fb4e1d6cc51195c",
+          "md5": "af21b50620d3c01d66e18a1a7d1154d9"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "play-services-basement-0.3.18.252432-javadoc.jar",
+          "url": "play-services-basement-0.3.18.252432-javadoc.jar",
+          "size": 261,
+          "sha512": "1487e5a20c9e4d74f298e07c42e96a61be11b7a768c3fbc199ee138cd68e1fc2267d1cfe3f11f288acc05df755315344d052cc5f6f751f126ab4fe1caa5125ea",
+          "sha256": "c6deada2fac53b8ea6523dbda77597b128006674616f140f04df23264c6d1aa3",
+          "sha1": "2ad14aed781c4a73ed4dbb421966d408a0a06686",
+          "md5": "f43436d6bec321290f6af228ad602604"
+        }
+      ]
+    }
+  ]
+}

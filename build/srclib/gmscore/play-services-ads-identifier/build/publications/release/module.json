@@ -1,0 +1,116 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.microg.gms",
+    "module": "play-services-ads-identifier",
+    "version": "0.3.18.252432",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.microg.gms",
+          "module": "play-services-basement",
+          "version": {
+            "requires": "0.3.18.252432"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "play-services-ads-identifier-0.3.18.252432.aar",
+          "url": "play-services-ads-identifier-0.3.18.252432.aar",
+          "size": 8916,
+          "sha512": "a35dd6305663a7acd4d77c6424f643b749808e116fd3fa9d987f50ae314dabbbf9d1eb544dd9f87bea211eceee7d233a7ab13afc421ef111dbef47c830952c2f",
+          "sha256": "584fa542346a4a671462b83f57ea459e8fcb97115ec49a3f1f28246617df9429",
+          "sha1": "def7a19a51119d2c6a45b4b35fcce04dc54a4209",
+          "md5": "774da9eafb6d968503cb3781704ded5a"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.microg.gms",
+          "module": "play-services-basement",
+          "version": {
+            "requires": "0.3.18.252432"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "play-services-ads-identifier-0.3.18.252432.aar",
+          "url": "play-services-ads-identifier-0.3.18.252432.aar",
+          "size": 8916,
+          "sha512": "a35dd6305663a7acd4d77c6424f643b749808e116fd3fa9d987f50ae314dabbbf9d1eb544dd9f87bea211eceee7d233a7ab13afc421ef111dbef47c830952c2f",
+          "sha256": "584fa542346a4a671462b83f57ea459e8fcb97115ec49a3f1f28246617df9429",
+          "sha1": "def7a19a51119d2c6a45b4b35fcce04dc54a4209",
+          "md5": "774da9eafb6d968503cb3781704ded5a"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "play-services-ads-identifier-0.3.18.252432-sources.jar",
+          "url": "play-services-ads-identifier-0.3.18.252432-sources.jar",
+          "size": 5846,
+          "sha512": "ded0ee06ea8e1bea4a5436e2a480be03c7b4fd9448150e5b46ef00dda63ef4ba9207040b76e999f430a8217f73aade94c861569aef021d71ecc57c181a30208f",
+          "sha256": "d6b4cabcfef370377e8a742437e50ac1930b2d28565981fd77b0def6407a15d9",
+          "sha1": "e2814c92a31467d1c0b7a12310aa2806b3869225",
+          "md5": "7654412aefa04c28aeb3eb7addeda14c"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "play-services-ads-identifier-0.3.18.252432-javadoc.jar",
+          "url": "play-services-ads-identifier-0.3.18.252432-javadoc.jar",
+          "size": 261,
+          "sha512": "1487e5a20c9e4d74f298e07c42e96a61be11b7a768c3fbc199ee138cd68e1fc2267d1cfe3f11f288acc05df755315344d052cc5f6f751f126ab4fe1caa5125ea",
+          "sha256": "c6deada2fac53b8ea6523dbda77597b128006674616f140f04df23264c6d1aa3",
+          "sha1": "2ad14aed781c4a73ed4dbb421966d408a0a06686",
+          "md5": "f43436d6bec321290f6af228ad602604"
+        }
+      ]
+    }
+  ]
+}

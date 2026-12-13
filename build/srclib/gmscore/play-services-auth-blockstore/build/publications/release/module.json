@@ -1,0 +1,158 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.microg.gms",
+    "module": "play-services-auth-blockstore",
+    "version": "0.3.18.252432",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.microg.gms",
+          "module": "play-services-base",
+          "version": {
+            "requires": "0.3.18.252432"
+          }
+        },
+        {
+          "group": "org.microg.gms",
+          "module": "play-services-basement",
+          "version": {
+            "requires": "0.3.18.252432"
+          }
+        },
+        {
+          "group": "org.microg.gms",
+          "module": "play-services-tasks",
+          "version": {
+            "requires": "0.3.18.252432"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "1.9.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "play-services-auth-blockstore-0.3.18.252432.aar",
+          "url": "play-services-auth-blockstore-0.3.18.252432.aar",
+          "size": 64613,
+          "sha512": "815c2184c3093cc68c56ae8cbaa4cedac6c82d3ccad1456f4954ff7009027e49d92fa4af03a6b77af81e0263f4c7e57ff2680476168ca20e1c86cc89970eeb89",
+          "sha256": "9761b865325917a3fcf351d85bb4966fb9b0aede76399fdb1a6623a54097e81d",
+          "sha1": "1425a0a3b3181f57a134a713229a9912ad53d870",
+          "md5": "d7004a80c87b02608364f89fd68b5124"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.microg.gms",
+          "module": "play-services-base",
+          "version": {
+            "requires": "0.3.18.252432"
+          }
+        },
+        {
+          "group": "org.microg.gms",
+          "module": "play-services-basement",
+          "version": {
+            "requires": "0.3.18.252432"
+          }
+        },
+        {
+          "group": "org.microg.gms",
+          "module": "play-services-tasks",
+          "version": {
+            "requires": "0.3.18.252432"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "1.9.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "play-services-auth-blockstore-0.3.18.252432.aar",
+          "url": "play-services-auth-blockstore-0.3.18.252432.aar",
+          "size": 64613,
+          "sha512": "815c2184c3093cc68c56ae8cbaa4cedac6c82d3ccad1456f4954ff7009027e49d92fa4af03a6b77af81e0263f4c7e57ff2680476168ca20e1c86cc89970eeb89",
+          "sha256": "9761b865325917a3fcf351d85bb4966fb9b0aede76399fdb1a6623a54097e81d",
+          "sha1": "1425a0a3b3181f57a134a713229a9912ad53d870",
+          "md5": "d7004a80c87b02608364f89fd68b5124"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "play-services-auth-blockstore-0.3.18.252432-sources.jar",
+          "url": "play-services-auth-blockstore-0.3.18.252432-sources.jar",
+          "size": 29124,
+          "sha512": "f6144e9b8a3cc98beaf41ea84b4d8dee9e3536ee205e75df6a3233e0f04a8f99c24638bcabdeb275b4684e7a9a6e34386cc600f10f42ac5cff5932a263da4d2e",
+          "sha256": "b4da3fa148195caf5a6f9556efc217b5c7822dda93ae00c233a6f8c72851bcd2",
+          "sha1": "cea37b20dbaf68d163071079371251ddebbf03f0",
+          "md5": "dc580000797cf3a4c926a7598032042b"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "play-services-auth-blockstore-0.3.18.252432-javadoc.jar",
+          "url": "play-services-auth-blockstore-0.3.18.252432-javadoc.jar",
+          "size": 261,
+          "sha512": "1487e5a20c9e4d74f298e07c42e96a61be11b7a768c3fbc199ee138cd68e1fc2267d1cfe3f11f288acc05df755315344d052cc5f6f751f126ab4fe1caa5125ea",
+          "sha256": "c6deada2fac53b8ea6523dbda77597b128006674616f140f04df23264c6d1aa3",
+          "sha1": "2ad14aed781c4a73ed4dbb421966d408a0a06686",
+          "md5": "f43436d6bec321290f6af228ad602604"
+        }
+      ]
+    }
+  ]
+}

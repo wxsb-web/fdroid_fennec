@@ -1,0 +1,89 @@
+buildscript {
+  // Configure Maven repositories
+  repositories {
+    mavenLocal()
+    google() {
+      content {
+        includeGroupAndSubgroups 'androidx'
+        includeGroupAndSubgroups 'com.android'
+        includeGroupAndSubgroups 'com.google'
+      }
+    }
+    mavenCentral() {
+      content {
+        excludeGroupAndSubgroups 'android'
+        excludeGroupAndSubgroups 'androidx'
+        excludeGroupAndSubgroups 'com.android'
+        excludeGroupAndSubgroups 'org.ironfoxoss'
+        excludeGroupAndSubgroups 'org.mozilla'
+      }
+    }
+  }
+
+  // Plug-in classes
+  dependencies {
+    classpath libs.android.gradle.plugin
+  }
+}
+
+plugins {
+  alias(libs.plugins.kotlin.compose) apply false
+  alias(libs.plugins.ksp)
+}
+
+allprojects {
+  // Set versions
+  ext {
+    // Android SDK compile version
+    androidSDKCompileVersion = 37
+
+    // Minimum Android SDK version
+    minAndroidSDKVersion = 26
+
+    // Target Android SDK version
+    targetAndroidSDKVersion = 37
+  }
+
+  // Set Application Services version
+  if (gradle.hasProperty("localProperties.as.version")) {
+    ext.asVersion = gradle."localProperties.as.version"
+  } else {
+    // Dummy value - asVersion should really always be set here
+    ext.asVersion = "0.0.1-+"
+  }
+
+  // Set Firefox (mozilla-central) version
+  if (gradle.hasProperty("localProperties.mozilla.version")) {
+    ext.mozVersion = gradle."localProperties.mozilla.version"
+  } else {
+    // Dummy value - mozVersion should really always be set here
+    ext.mozVersion = "0.0.1-+"
+  }
+
+  // Configure Maven repositories
+  repositories {
+    // We don't want to add Mozilla's maven repo here, because both intended consumers of this library
+    // (IronFox and Fennec F-Droid) build them from source
+    mavenLocal()
+    google() {
+      content {
+        includeGroupAndSubgroups 'androidx'
+        includeGroupAndSubgroups 'com.android'
+        includeGroupAndSubgroups 'com.google'
+      }
+    }
+    mavenCentral() {
+      content {
+        excludeGroupAndSubgroups 'android'
+        excludeGroupAndSubgroups 'androidx'
+        excludeGroupAndSubgroups 'com.android'
+        excludeGroupAndSubgroups 'org.ironfoxoss'
+        excludeGroupAndSubgroups 'org.mozilla'
+      }
+    }
+  }
+}
+
+tasks.register('clean', Delete) {
+  delete rootProject.buildDir
+}

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="up_ac_notification_text">L\'applicazione del servizio push non è più disponibile. Potrebbe essere stata disinstallata. Riattiva UnifiedPush per selezionare un nuovo servizio.</string>
+</resources>

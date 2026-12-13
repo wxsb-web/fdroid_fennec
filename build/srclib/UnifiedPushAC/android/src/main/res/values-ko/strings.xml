@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="up_ac_notification_text">푸시 서비스 앱을 더 이상 사용할 수 없습니다. 제거되었을 수도 있습니다. 새 서비스를 선택하려면 UnifiedPush를 다시 활성화하십시오.</string>
+</resources>

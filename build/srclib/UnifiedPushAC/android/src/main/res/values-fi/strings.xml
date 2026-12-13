@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="up_ac_notification_text">Push-palvelusovellus ei ole enää saatavilla. Se saattaa olla poistettu. Salli UnifiedPush uudelleen valitaksesi uuden palvelun.</string>
+</resources>

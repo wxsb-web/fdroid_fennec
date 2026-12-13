@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="up_ac_notification_text">Push-tjenesteapplikationen er ikke længere tilgængelig. Den er muligvis blevet afinstalleret. Genaktiver UnifiedPush for at vælge en ny tjeneste.</string>
+</resources>

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="up_ac_notification_text">プッシュ通知サービスアプリが利用できなくなりました。アンインストールされた可能性があります。再度 UnifiedPush を有効化して、新しいサービスを選択してください。</string>
+</resources>

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="up_ac_notification_text">訊息推送程式已經無法使用（可能已經被刪除）。請重新啟用 UnifiedPush 以選擇一個新的訊息推送程式。</string>
+</resources>

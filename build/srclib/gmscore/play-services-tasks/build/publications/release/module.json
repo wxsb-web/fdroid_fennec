@@ -1,0 +1,116 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.microg.gms",
+    "module": "play-services-tasks",
+    "version": "0.3.18.252432",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.microg.gms",
+          "module": "play-services-basement",
+          "version": {
+            "requires": "0.3.18.252432"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "play-services-tasks-0.3.18.252432.aar",
+          "url": "play-services-tasks-0.3.18.252432.aar",
+          "size": 28398,
+          "sha512": "6c5b1a899fc979cba64d8752e10a00cd40055cfb678ac342c9cf11dde3287add5b433f816d1ba1a48159aa8a780c1f33348dfb9cd34ba886db5797d780abecf6",
+          "sha256": "485fcd5ad2218381f86bd110ef486779b4a85682ad48e21d750f620b353f007f",
+          "sha1": "fc92428454fcc5441f76f93a2034992f514618b9",
+          "md5": "f98568a4a4c3e33dfca146519020b9e3"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.microg.gms",
+          "module": "play-services-basement",
+          "version": {
+            "requires": "0.3.18.252432"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "play-services-tasks-0.3.18.252432.aar",
+          "url": "play-services-tasks-0.3.18.252432.aar",
+          "size": 28398,
+          "sha512": "6c5b1a899fc979cba64d8752e10a00cd40055cfb678ac342c9cf11dde3287add5b433f816d1ba1a48159aa8a780c1f33348dfb9cd34ba886db5797d780abecf6",
+          "sha256": "485fcd5ad2218381f86bd110ef486779b4a85682ad48e21d750f620b353f007f",
+          "sha1": "fc92428454fcc5441f76f93a2034992f514618b9",
+          "md5": "f98568a4a4c3e33dfca146519020b9e3"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "play-services-tasks-0.3.18.252432-sources.jar",
+          "url": "play-services-tasks-0.3.18.252432-sources.jar",
+          "size": 24727,
+          "sha512": "d3cac83316a91050867797987e6d97412c059719c88fc093ccabe57d07221373d9fc95785c6e7cb005b490f4a57971d1dfa5a75be4cc14aa3f08b81ac760cf1e",
+          "sha256": "c3345c2356bd374dbb333214aa7f8d5c1a2eff760acf3fd1ba45e4a5cfb45356",
+          "sha1": "d44f21b42e3ee3b9f5b6261172e0c0206e62fb23",
+          "md5": "1e4017af4d1d28c899538987b789b5b0"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "play-services-tasks-0.3.18.252432-javadoc.jar",
+          "url": "play-services-tasks-0.3.18.252432-javadoc.jar",
+          "size": 261,
+          "sha512": "1487e5a20c9e4d74f298e07c42e96a61be11b7a768c3fbc199ee138cd68e1fc2267d1cfe3f11f288acc05df755315344d052cc5f6f751f126ab4fe1caa5125ea",
+          "sha256": "c6deada2fac53b8ea6523dbda77597b128006674616f140f04df23264c6d1aa3",
+          "sha1": "2ad14aed781c4a73ed4dbb421966d408a0a06686",
+          "md5": "f43436d6bec321290f6af228ad602604"
+        }
+      ]
+    }
+  ]
+}

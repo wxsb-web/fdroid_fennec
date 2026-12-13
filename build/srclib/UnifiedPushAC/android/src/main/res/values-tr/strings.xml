@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="up_ac_notification_text">Bildirim gönderme hizmeti uygulaması artık ulaşılabilir değil. Kaldırılmış olabilir. Lütfen UnifiedPush\'u yeni bir hizmet seçmek için etkinleştirin.</string>
+</resources>

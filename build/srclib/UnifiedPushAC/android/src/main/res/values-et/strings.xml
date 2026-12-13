@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="up_ac_notification_text">Tõuketeenuse rakendus pole enam saadaval. Ta võib lausa olla nutiseadmest eemaldatud. Selle teenuse kasutamiseks palun paigalda uuesti UnifiedPushi klient.</string>
+</resources>

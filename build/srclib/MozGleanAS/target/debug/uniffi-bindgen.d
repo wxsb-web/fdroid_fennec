@@ -1,0 +1,1 @@
+/root/fdroid/build/srclib/MozGleanAS/target/debug/uniffi-bindgen: /root/fdroid/build/srclib/MozGleanAS/tools/embedded-uniffi-bindgen/src/lib.rs /root/fdroid/build/srclib/MozGleanAS/tools/embedded-uniffi-bindgen/src/main.rs

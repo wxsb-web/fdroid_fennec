@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="up_ac_notification_text">Сервис push-уведомлений больше не доступен. Возможно, он был удалён. Пожалуйста, повторно включите UnifiedPush, чтобы выбрать новый сервис.</string>
+</resources>

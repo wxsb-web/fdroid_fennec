@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="up_ac_notification_text">تطبيق خدمة الدفع لم يُعد متاحًا. ربما قد أُلغِ تثبيته. يُرجي إعادة تفعيل UnifiedPush لاختيار خدمة جديدة.</string>
+</resources>

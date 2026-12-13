@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="up_ac_notification_text">Aplikace doručovací služby již není dostupná. Možná byla odinstalována. Povolte prosím znovu UnifiedPush pro vybrání nové služby.</string>
+</resources>

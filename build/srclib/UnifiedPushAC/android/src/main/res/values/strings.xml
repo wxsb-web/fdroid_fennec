@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<resources>
+  <!-- Name and title of the notification channel used for displaying a warning when the user has uninstalled the UnifiedPush service that was in used.
+  This UnifiedPush service is used to get push notification, and has been selected when the user has enabled the feature.
+  See https://developer.android.com/training/notify-user/channels -->
+  <string name="up_ac_title" translatable="false">UnifiedPush</string>
+
+  <!-- Text shown on the second row of the notification channel used for displaying a warning when the user has uninstalled the UnifiedPush service that was in used.
+  This UnifiedPush service is used to get push notification, and has been selected when the user has enabled the feature. -->
+  <string name="up_ac_notification_text">The push service application is no longer available. It may have been uninstalled. Please re-enable UnifiedPush to select a new service.</string>
+</resources>

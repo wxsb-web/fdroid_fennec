@@ -1,0 +1,142 @@
+plugins {
+  id 'maven-publish'
+}
+
+apply plugin: 'com.android.library'
+
+android {
+  compileSdk {
+    version = release(androidSDKCompileVersion) {
+      minorApiLevel = 0
+    }
+  }
+
+  defaultConfig {
+    minSdk = minAndroidSDKVersion
+    targetSdk = targetAndroidSDKVersion
+
+    testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    consumerProguardFiles "proguard-rules.pro"
+  }
+
+  publishing {
+    singleVariant("release") {
+      withSourcesJar()
+    }
+  }
+
+  // Match mozilla-central: Android Components (incl. support-test) is built for JVM 17,
+  // and its inline functions can't be inlined into JVM 11 bytecode
+  compileOptions {
+    sourceCompatibility JavaVersion.VERSION_17
+    targetCompatibility JavaVersion.VERSION_17
+  }
+
+  testOptions {
+    unitTests.all {
+      // Robolectric reaches into JDK internals for FileDescriptor handling (ApplicationSharedMemory)
+      jvmArgs '--add-opens=java.base/jdk.internal.access=ALL-UNNAMED'
+    }
+  }
+
+  buildTypes {
+    release {
+      minifyEnabled false
+      proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+    }
+  }
+
+  namespace "org.ironfoxoss.unifiedpush"
+}
+
+dependencies {
+  implementation libs.androidx.lifecycle.runtime
+  implementation libs.androidx.work.runtime
+  implementation libs.kotlinx.coroutines
+  implementation (libs.unifiedpush.connector) {
+    // Prevent conflicting with mozilla-central
+    exclude group: "com.google.protobuf", module: "protobuf-java"
+  }
+
+  // Mozilla dependencies
+  /// (compileOnly set for these to avoid conflicts with mozilla-central, as Fenix already builds/packages them)
+  compileOnly "org.mozilla.appservices:push:$asVersion"
+  compileOnly "org.mozilla.components:concept-fetch:$mozVersion"
+  compileOnly "org.mozilla.components:ui-icons:$mozVersion"
+
+  /// Remove when the MessageBus is implemented somewhere else
+  compileOnly "org.mozilla.components:support-base:$mozVersion"
+
+  testImplementation libs.androidx.test.core
+  testImplementation libs.androidx.test.junit
+  testImplementation libs.kotlinx.coroutines.test
+  /// compileOnly dependencies aren't on the test classpath, so they need to be added back here
+  testImplementation "org.mozilla.components:support-base:$mozVersion"
+  testImplementation "org.mozilla.components:support-test:$mozVersion"
+  testImplementation libs.robolectric
+}
+
+def releaseGroupId = 'org.ironfoxoss.unifiedpush'
+def releaseArtifactId = 'unifiedpush'
+// The actual version is after "0.0.1"
+// Since we're not publishing this to a public Maven repo, we can prepend "0.0.1-" and append "-SNAPSHOT"
+// to better support substitution and patching/adding it as a dependency
+def releaseVersion = '0.0.1-1.0.9-SNAPSHOT'
+
+tasks.register('printArtifactId') {
+  group 'Artifact Info'
+  doLast {
+    println("artifact=${releaseGroupId}:${releaseArtifactId}")
+  }
+}
+
+tasks.register("printVersion") {
+  group 'Artifact Info'
+  doLast {
+    println("version=${releaseVersion}")
+  }
+}
+
+afterEvaluate {
+  publishing {
+    repositories {
+      mavenLocal()
+    }
+    publications {
+      // Creates a Maven publication called "release"
+      release(MavenPublication) {
+        pom {
+          name = "${releaseGroupId}:${releaseArtifactId}"
+          description = 'UnifiedPush-AC'
+          url = 'https://gitlab.com/ironfox-oss/unifiedpush-ac'
+          licenses {
+            license {
+              name = 'The Mozilla Public License, v. 2.0'
+              url = 'https://mozilla.org/MPL/2.0/'
+            }
+          }
+          developers {
+            developer {
+              name = 'IronFox OSS'
+              email = 'contact@ironfoxoss.org'
+              organization = 'IronFox OSS'
+              organizationUrl = 'https://ironfoxoss.org/'
+            }
+          }
+          scm {
+            connection = 'scm:git:git://gitlab.com/ironfox-oss/unifiedpush-ac.git'
+            developerConnection = 'scm:git:ssh://gitlab.com:ironfox-oss/unifiedpush-ac.git'
+            url = 'https://gitlab.com/ironfox-oss/unifiedpush-ac'
+          }
+        }
+        // Applies the component for the release build variant.
+        from components.release
+
+        // You can then customize attributes of the publication as shown below.
+        groupId = releaseGroupId
+        artifactId = releaseArtifactId
+        version = releaseVersion
+      }
+    }
+  }
+}

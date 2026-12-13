@@ -1,0 +1,12 @@
+/root/fdroid/build/srclib/MozGleanAS/target/debug/deps/uniffi_meta-fd65e9221e183c60.d: /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uniffi_meta-0.32.2/src/lib.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uniffi_meta-0.32.2/src/ffi_names.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uniffi_meta-0.32.2/src/group.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uniffi_meta-0.32.2/src/reader.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uniffi_meta-0.32.2/src/types.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uniffi_meta-0.32.2/src/metadata.rs
+
+/root/fdroid/build/srclib/MozGleanAS/target/debug/deps/libuniffi_meta-fd65e9221e183c60.rlib: /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uniffi_meta-0.32.2/src/lib.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uniffi_meta-0.32.2/src/ffi_names.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uniffi_meta-0.32.2/src/group.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uniffi_meta-0.32.2/src/reader.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uniffi_meta-0.32.2/src/types.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uniffi_meta-0.32.2/src/metadata.rs
+
+/root/fdroid/build/srclib/MozGleanAS/target/debug/deps/libuniffi_meta-fd65e9221e183c60.rmeta: /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uniffi_meta-0.32.2/src/lib.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uniffi_meta-0.32.2/src/ffi_names.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uniffi_meta-0.32.2/src/group.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uniffi_meta-0.32.2/src/reader.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uniffi_meta-0.32.2/src/types.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uniffi_meta-0.32.2/src/metadata.rs
+
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uniffi_meta-0.32.2/src/lib.rs:
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uniffi_meta-0.32.2/src/ffi_names.rs:
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uniffi_meta-0.32.2/src/group.rs:
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uniffi_meta-0.32.2/src/reader.rs:
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uniffi_meta-0.32.2/src/types.rs:
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uniffi_meta-0.32.2/src/metadata.rs:

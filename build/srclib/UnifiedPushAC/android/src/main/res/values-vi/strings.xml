@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="up_ac_notification_text">Ứng dụng dịch vụ thông báo đẩy hiện không còn khả dụng. Có thể ứng dụng đã bị gỡ cài đặt. Vui lòng kích hoạt lại UnifiedPush để chọn dịch vụ mới.</string>
+</resources>

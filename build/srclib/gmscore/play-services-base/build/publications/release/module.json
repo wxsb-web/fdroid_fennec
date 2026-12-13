@@ -1,0 +1,172 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.microg.gms",
+    "module": "play-services-base",
+    "version": "0.3.18.252432",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.collection",
+          "module": "collection",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "androidx.fragment",
+          "module": "fragment",
+          "version": {
+            "requires": "1.1.0"
+          }
+        },
+        {
+          "group": "org.microg.gms",
+          "module": "play-services-basement",
+          "version": {
+            "requires": "0.3.18.252432"
+          }
+        },
+        {
+          "group": "org.microg.gms",
+          "module": "play-services-tasks",
+          "version": {
+            "requires": "0.3.18.252432"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "play-services-base-0.3.18.252432.aar",
+          "url": "play-services-base-0.3.18.252432.aar",
+          "size": 256631,
+          "sha512": "1116920625b5f1565cc16455ef860a92ecc7444cf8c653e72bb8a66cd56fb015d3f8da6682a3ac30e2b3031a5cbf06cd9f3d7ca399b4ac096e6c48b215b29cd9",
+          "sha256": "47cfa91b359902217d174c3ff329abbd90be4c9318cfcadfd5874bc77db589d1",
+          "sha1": "dabe3fa998553c439c573f1f4bb2412b117fb78a",
+          "md5": "e9d91469f56d18db2d214528615bfc2c"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.collection",
+          "module": "collection",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "androidx.fragment",
+          "module": "fragment",
+          "version": {
+            "requires": "1.1.0"
+          }
+        },
+        {
+          "group": "org.microg.gms",
+          "module": "play-services-basement",
+          "version": {
+            "requires": "0.3.18.252432"
+          }
+        },
+        {
+          "group": "org.microg.gms",
+          "module": "play-services-tasks",
+          "version": {
+            "requires": "0.3.18.252432"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "play-services-base-0.3.18.252432.aar",
+          "url": "play-services-base-0.3.18.252432.aar",
+          "size": 256631,
+          "sha512": "1116920625b5f1565cc16455ef860a92ecc7444cf8c653e72bb8a66cd56fb015d3f8da6682a3ac30e2b3031a5cbf06cd9f3d7ca399b4ac096e6c48b215b29cd9",
+          "sha256": "47cfa91b359902217d174c3ff329abbd90be4c9318cfcadfd5874bc77db589d1",
+          "sha1": "dabe3fa998553c439c573f1f4bb2412b117fb78a",
+          "md5": "e9d91469f56d18db2d214528615bfc2c"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "play-services-base-0.3.18.252432-sources.jar",
+          "url": "play-services-base-0.3.18.252432-sources.jar",
+          "size": 141483,
+          "sha512": "cc6946c0fecced59f22a5cc98c5c98b486e6e3bb983598056f932db71ccbb3eb72de7be8d8136e1e20d93ceced8f13ae0a8ddcecaaf5f54cccf89ab82cea3f97",
+          "sha256": "34acb67fd586780cc628bffd744729590fc355c2a8095d34ce730b9c9938ca7c",
+          "sha1": "456c13f589f516f69bd2444998ed80331ab156e2",
+          "md5": "9431b24b374a349ed4a759dda0788e33"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "play-services-base-0.3.18.252432-javadoc.jar",
+          "url": "play-services-base-0.3.18.252432-javadoc.jar",
+          "size": 261,
+          "sha512": "1487e5a20c9e4d74f298e07c42e96a61be11b7a768c3fbc199ee138cd68e1fc2267d1cfe3f11f288acc05df755315344d052cc5f6f751f126ab4fe1caa5125ea",
+          "sha256": "c6deada2fac53b8ea6523dbda77597b128006674616f140f04df23264c6d1aa3",
+          "sha1": "2ad14aed781c4a73ed4dbb421966d408a0a06686",
+          "md5": "f43436d6bec321290f6af228ad602604"
+        }
+      ]
+    }
+  ]
+}

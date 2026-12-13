@@ -1,0 +1,26 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /root/fdroid/build/srclib/gmscore/play-services-base/src/main/AndroidManifest.xml:7:1-16:12
+INJECTED from /root/fdroid/build/srclib/gmscore/play-services-base/src/main/AndroidManifest.xml:7:1-16:12
+	package
+		INJECTED from /root/fdroid/build/srclib/gmscore/play-services-base/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /root/fdroid/build/srclib/gmscore/play-services-base/src/main/AndroidManifest.xml:7:11-69
+application
+ADDED from /root/fdroid/build/srclib/gmscore/play-services-base/src/main/AndroidManifest.xml:10:5-15:19
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from /root/fdroid/build/srclib/gmscore/play-services-base/src/main/AndroidManifest.xml:11:9-14:74
+	android:exported
+		ADDED from /root/fdroid/build/srclib/gmscore/play-services-base/src/main/AndroidManifest.xml:13:13-37
+	android:theme
+		ADDED from /root/fdroid/build/srclib/gmscore/play-services-base/src/main/AndroidManifest.xml:14:13-72
+	android:name
+		ADDED from /root/fdroid/build/srclib/gmscore/play-services-base/src/main/AndroidManifest.xml:12:13-79
+uses-sdk
+INJECTED from /root/fdroid/build/srclib/gmscore/play-services-base/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /root/fdroid/build/srclib/gmscore/play-services-base/src/main/AndroidManifest.xml
+INJECTED from /root/fdroid/build/srclib/gmscore/play-services-base/src/main/AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from /root/fdroid/build/srclib/gmscore/play-services-base/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /root/fdroid/build/srclib/gmscore/play-services-base/src/main/AndroidManifest.xml

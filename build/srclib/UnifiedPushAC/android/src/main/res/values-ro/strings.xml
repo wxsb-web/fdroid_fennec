@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="up_ac_notification_text">Aplicația de servicii push nu mai este disponibilă. Este posibil să fi fost dezinstalată. Te rog să reactivezi UnifiedPush pentru a selecta un nou serviciu.</string>
+</resources>
