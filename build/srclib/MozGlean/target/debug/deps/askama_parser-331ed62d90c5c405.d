@@ -1,0 +1,12 @@
+/root/fdroid/build/srclib/MozGlean/target/debug/deps/askama_parser-331ed62d90c5c405.d: /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/askama_parser-0.16.0/src/lib.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/askama_parser-0.16.0/src/ascii_str.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/askama_parser-0.16.0/src/expr.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/askama_parser-0.16.0/src/node.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/askama_parser-0.16.0/src/target.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/askama_parser-0.16.0/src/../README.md
+
+/root/fdroid/build/srclib/MozGlean/target/debug/deps/libaskama_parser-331ed62d90c5c405.rlib: /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/askama_parser-0.16.0/src/lib.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/askama_parser-0.16.0/src/ascii_str.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/askama_parser-0.16.0/src/expr.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/askama_parser-0.16.0/src/node.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/askama_parser-0.16.0/src/target.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/askama_parser-0.16.0/src/../README.md
+
+/root/fdroid/build/srclib/MozGlean/target/debug/deps/libaskama_parser-331ed62d90c5c405.rmeta: /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/askama_parser-0.16.0/src/lib.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/askama_parser-0.16.0/src/ascii_str.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/askama_parser-0.16.0/src/expr.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/askama_parser-0.16.0/src/node.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/askama_parser-0.16.0/src/target.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/askama_parser-0.16.0/src/../README.md
+
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/askama_parser-0.16.0/src/lib.rs:
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/askama_parser-0.16.0/src/ascii_str.rs:
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/askama_parser-0.16.0/src/expr.rs:
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/askama_parser-0.16.0/src/node.rs:
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/askama_parser-0.16.0/src/target.rs:
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/askama_parser-0.16.0/src/../README.md:
