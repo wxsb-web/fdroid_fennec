@@ -1,0 +1,7 @@
+[
+    "-gdwarf-4",
+    "-gsimple-template-names",
+    "--start-no-unused-arguments",
+    "-mllvm=-dwarf-linkage-names=Abstract",
+    "--end-no-unused-arguments"
+]

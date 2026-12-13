@@ -1,0 +1,10 @@
+# THIS FILE WAS AUTOMATICALLY GENERATED. DO NOT MODIFY BY HAND.
+DEPTH := ../../..
+topobjdir := /root/fdroid/build/srclib/MozFennec/obj
+topsrcdir := /root/fdroid/build/srclib/MozFennec
+srcdir := /root/fdroid/build/srclib/MozFennec/js/src/xsum
+srcdir_rel := ../../../../js/src/xsum
+relativesrcdir := js/src/xsum
+include $(DEPTH)/config/autoconf.mk
+
+include $(topsrcdir)/config/recurse.mk

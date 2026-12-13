@@ -1,0 +1,300 @@
+{
+  "contexts": [
+    {
+      "defines": {
+        "NDEBUG": 1,
+        "TRIMMED": 1
+      },
+      "install_subdir": "",
+      "jar_sections": [
+        {
+          "base": "localization",
+          "chrome_manifests": [],
+          "entries": [
+            {
+              "is_locale": true,
+              "output": "netwerk",
+              "preprocess": false,
+              "source": "netwerk/**/*.ftl"
+            }
+          ],
+          "name": "@AB_CD@",
+          "relativesrcdir": null
+        }
+      ],
+      "locale_relsrcdir": "netwerk/locales",
+      "localized_files": [],
+      "localized_generated_files": [],
+      "localized_pp_files": [],
+      "relsrcdir": "netwerk/locales"
+    },
+    {
+      "defines": {
+        "NDEBUG": 1,
+        "TRIMMED": 1
+      },
+      "install_subdir": "",
+      "jar_sections": [
+        {
+          "base": "localization",
+          "chrome_manifests": [],
+          "entries": [
+            {
+              "is_locale": true,
+              "output": "dom",
+              "preprocess": false,
+              "source": "dom/**/*.ftl"
+            }
+          ],
+          "name": "@AB_CD@",
+          "relativesrcdir": null
+        }
+      ],
+      "locale_relsrcdir": "dom/locales",
+      "localized_files": [],
+      "localized_generated_files": [],
+      "localized_pp_files": [],
+      "relsrcdir": "dom/locales"
+    },
+    {
+      "defines": {
+        "NDEBUG": 1,
+        "TRIMMED": 1
+      },
+      "install_subdir": "",
+      "jar_sections": [
+        {
+          "base": "localization",
+          "chrome_manifests": [],
+          "entries": [
+            {
+              "is_locale": true,
+              "output": "security",
+              "preprocess": false,
+              "source": "security/**/*.ftl"
+            }
+          ],
+          "name": "@AB_CD@",
+          "relativesrcdir": null
+        }
+      ],
+      "locale_relsrcdir": "security/manager/locales",
+      "localized_files": [],
+      "localized_generated_files": [],
+      "localized_pp_files": [],
+      "relsrcdir": "security/manager/locales"
+    },
+    {
+      "defines": {
+        "NDEBUG": 1,
+        "TRIMMED": 1
+      },
+      "install_subdir": "",
+      "jar_sections": [
+        {
+          "base": "localization",
+          "chrome_manifests": [],
+          "entries": [
+            {
+              "is_locale": true,
+              "output": "crashreporter",
+              "preprocess": false,
+              "source": "crashreporter/**/*.ftl"
+            },
+            {
+              "is_locale": true,
+              "output": "services",
+              "preprocess": false,
+              "source": "services/**/*.ftl"
+            },
+            {
+              "is_locale": true,
+              "output": "toolkit",
+              "preprocess": false,
+              "source": "toolkit/**/*.ftl"
+            }
+          ],
+          "name": "@AB_CD@",
+          "relativesrcdir": null
+        }
+      ],
+      "locale_relsrcdir": "toolkit/locales",
+      "localized_files": [
+        {
+          "sources": [
+            "!default.locale"
+          ],
+          "subpath": ""
+        }
+      ],
+      "localized_generated_files": [
+        {
+          "flags": [],
+          "force": false,
+          "inputs": [],
+          "method": "main",
+          "outputs": [
+            "default.locale"
+          ],
+          "script": "/root/fdroid/build/srclib/MozFennec/toolkit/locales/generate_default_locale.py"
+        }
+      ],
+      "localized_pp_files": [],
+      "relsrcdir": "toolkit/locales"
+    },
+    {
+      "defines": {
+        "NDEBUG": 1,
+        "TRIMMED": 1
+      },
+      "install_subdir": "",
+      "jar_sections": [
+        {
+          "base": "localization",
+          "chrome_manifests": [],
+          "entries": [
+            {
+              "is_locale": true,
+              "output": "devtools/shared",
+              "preprocess": false,
+              "source": "*.ftl"
+            }
+          ],
+          "name": "@AB_CD@",
+          "relativesrcdir": null
+        }
+      ],
+      "locale_relsrcdir": "devtools/shared/locales",
+      "localized_files": [],
+      "localized_generated_files": [],
+      "localized_pp_files": [],
+      "relsrcdir": "devtools/shared/locales"
+    },
+    {
+      "defines": {
+        "NDEBUG": 1,
+        "TRIMMED": 1
+      },
+      "install_subdir": "",
+      "jar_sections": [
+        {
+          "base": "localization",
+          "chrome_manifests": [],
+          "entries": [
+            {
+              "is_locale": false,
+              "output": "branding",
+              "preprocess": false,
+              "source": "en-US/**/*.ftl"
+            }
+          ],
+          "name": "@AB_CD@",
+          "relativesrcdir": null
+        },
+        {
+          "base": "",
+          "chrome_manifests": [
+            "locale branding @AB_CD@ %locale/branding/"
+          ],
+          "entries": [
+            {
+              "is_locale": false,
+              "output": "locale/branding/brand.properties",
+              "preprocess": false,
+              "source": "en-US/brand.properties"
+            }
+          ],
+          "name": "chrome/@AB_CD@",
+          "relativesrcdir": null
+        }
+      ],
+      "locale_relsrcdir": "mobile/android/branding/unofficial/locales",
+      "localized_files": [],
+      "localized_generated_files": [],
+      "localized_pp_files": [],
+      "relsrcdir": "mobile/android/branding/unofficial/locales"
+    },
+    {
+      "defines": {
+        "NDEBUG": 1,
+        "TRIMMED": 1
+      },
+      "install_subdir": "",
+      "jar_sections": [
+        {
+          "base": "localization",
+          "chrome_manifests": [],
+          "entries": [
+            {
+              "is_locale": true,
+              "output": "mobile/android",
+              "preprocess": false,
+              "source": "mobile/android/**/*.ftl"
+            }
+          ],
+          "name": "@AB_CD@",
+          "relativesrcdir": null
+        },
+        {
+          "base": "",
+          "chrome_manifests": [
+            "locale browser @AB_CD@ %locale/@AB_CD@/browser/"
+          ],
+          "entries": [],
+          "name": "chrome/@AB_CD@",
+          "relativesrcdir": null
+        },
+        {
+          "base": "",
+          "chrome_manifests": [],
+          "entries": [
+            {
+              "is_locale": true,
+              "output": "locale/@AB_CD@/browser/overrides/commonDialogs.properties",
+              "preprocess": false,
+              "source": "chrome/global/commonDialogs.properties"
+            },
+            {
+              "is_locale": true,
+              "output": "locale/@AB_CD@/browser/overrides/intl.css",
+              "preprocess": false,
+              "source": "chrome/global/intl.css"
+            }
+          ],
+          "name": "chrome/@AB_CD@",
+          "relativesrcdir": "toolkit/locales"
+        },
+        {
+          "base": "",
+          "chrome_manifests": [],
+          "entries": [
+            {
+              "is_locale": true,
+              "output": "locale/@AB_CD@/browser/overrides/AccessFu.properties",
+              "preprocess": false,
+              "source": "chrome/accessibility/AccessFu.properties"
+            },
+            {
+              "is_locale": true,
+              "output": "locale/@AB_CD@/browser/overrides/dom/dom.properties",
+              "preprocess": false,
+              "source": "chrome/dom/dom.properties"
+            }
+          ],
+          "name": "chrome/@AB_CD@",
+          "relativesrcdir": "dom/locales"
+        }
+      ],
+      "locale_relsrcdir": "mobile/android/locales",
+      "localized_files": [],
+      "localized_generated_files": [],
+      "localized_pp_files": [],
+      "relsrcdir": "mobile/android/locales"
+    }
+  ],
+  "moz_app_displayname": "Fennec",
+  "moz_app_id": "{aa3c5121-dab2-40e2-81ca-7ea25febc110}",
+  "moz_app_version": "162.0",
+  "moz_build_app": "mobile/android",
+  "version": 5
+}

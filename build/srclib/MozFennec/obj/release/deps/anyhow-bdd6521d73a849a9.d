@@ -1,0 +1,17 @@
+/root/fdroid/build/srclib/MozFennec/obj/release/deps/anyhow-bdd6521d73a849a9.d: /root/fdroid/build/srclib/MozFennec/third_party/rust/anyhow/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/anyhow/src/backtrace.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/anyhow/src/chain.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/anyhow/src/context.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/anyhow/src/ensure.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/anyhow/src/error.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/anyhow/src/fmt.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/anyhow/src/kind.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/anyhow/src/macros.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/anyhow/src/ptr.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/anyhow/src/wrapper.rs
+
+/root/fdroid/build/srclib/MozFennec/obj/release/deps/libanyhow-bdd6521d73a849a9.rlib: /root/fdroid/build/srclib/MozFennec/third_party/rust/anyhow/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/anyhow/src/backtrace.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/anyhow/src/chain.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/anyhow/src/context.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/anyhow/src/ensure.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/anyhow/src/error.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/anyhow/src/fmt.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/anyhow/src/kind.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/anyhow/src/macros.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/anyhow/src/ptr.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/anyhow/src/wrapper.rs
+
+/root/fdroid/build/srclib/MozFennec/obj/release/deps/libanyhow-bdd6521d73a849a9.rmeta: /root/fdroid/build/srclib/MozFennec/third_party/rust/anyhow/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/anyhow/src/backtrace.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/anyhow/src/chain.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/anyhow/src/context.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/anyhow/src/ensure.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/anyhow/src/error.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/anyhow/src/fmt.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/anyhow/src/kind.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/anyhow/src/macros.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/anyhow/src/ptr.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/anyhow/src/wrapper.rs
+
+/root/fdroid/build/srclib/MozFennec/third_party/rust/anyhow/src/lib.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/anyhow/src/backtrace.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/anyhow/src/chain.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/anyhow/src/context.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/anyhow/src/ensure.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/anyhow/src/error.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/anyhow/src/fmt.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/anyhow/src/kind.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/anyhow/src/macros.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/anyhow/src/ptr.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/anyhow/src/wrapper.rs:

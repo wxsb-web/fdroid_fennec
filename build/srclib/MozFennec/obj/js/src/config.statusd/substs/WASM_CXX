@@ -1,0 +1,6 @@
+[
+    "/root/fdroid/build/srclib/llvm/build/stage1/clang/bin/clang++",
+    "-std=gnu++20",
+    "--target=wasm32-wasip1",
+    "--sysroot=/root/fdroid/build/srclib/wasi-sdk/build/sysroot/install/share/wasi-sysroot"
+]

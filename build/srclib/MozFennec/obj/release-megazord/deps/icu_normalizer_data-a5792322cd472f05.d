@@ -1,0 +1,16 @@
+/root/fdroid/build/srclib/MozFennec/obj/release-megazord/deps/icu_normalizer_data-a5792322cd472f05.d: third_party/rust/icu_normalizer_data/src/lib.rs third_party/rust/icu_normalizer_data/src/../data/mod.rs third_party/rust/icu_normalizer_data/src/../data/normalizer_nfd_tables_v1.rs.data third_party/rust/icu_normalizer_data/src/../data/normalizer_nfd_supplement_v1.rs.data third_party/rust/icu_normalizer_data/src/../data/normalizer_nfkd_data_v1.rs.data third_party/rust/icu_normalizer_data/src/../data/normalizer_nfkd_tables_v1.rs.data third_party/rust/icu_normalizer_data/src/../data/normalizer_nfc_v1.rs.data third_party/rust/icu_normalizer_data/src/../data/normalizer_nfd_data_v1.rs.data third_party/rust/icu_normalizer_data/src/../data/normalizer_nfc_v2.rs.data third_party/rust/icu_normalizer_data/src/../data/normalizer_uts46_data_v1.rs.data
+
+/root/fdroid/build/srclib/MozFennec/obj/release-megazord/deps/libicu_normalizer_data-a5792322cd472f05.rlib: third_party/rust/icu_normalizer_data/src/lib.rs third_party/rust/icu_normalizer_data/src/../data/mod.rs third_party/rust/icu_normalizer_data/src/../data/normalizer_nfd_tables_v1.rs.data third_party/rust/icu_normalizer_data/src/../data/normalizer_nfd_supplement_v1.rs.data third_party/rust/icu_normalizer_data/src/../data/normalizer_nfkd_data_v1.rs.data third_party/rust/icu_normalizer_data/src/../data/normalizer_nfkd_tables_v1.rs.data third_party/rust/icu_normalizer_data/src/../data/normalizer_nfc_v1.rs.data third_party/rust/icu_normalizer_data/src/../data/normalizer_nfd_data_v1.rs.data third_party/rust/icu_normalizer_data/src/../data/normalizer_nfc_v2.rs.data third_party/rust/icu_normalizer_data/src/../data/normalizer_uts46_data_v1.rs.data
+
+/root/fdroid/build/srclib/MozFennec/obj/release-megazord/deps/libicu_normalizer_data-a5792322cd472f05.rmeta: third_party/rust/icu_normalizer_data/src/lib.rs third_party/rust/icu_normalizer_data/src/../data/mod.rs third_party/rust/icu_normalizer_data/src/../data/normalizer_nfd_tables_v1.rs.data third_party/rust/icu_normalizer_data/src/../data/normalizer_nfd_supplement_v1.rs.data third_party/rust/icu_normalizer_data/src/../data/normalizer_nfkd_data_v1.rs.data third_party/rust/icu_normalizer_data/src/../data/normalizer_nfkd_tables_v1.rs.data third_party/rust/icu_normalizer_data/src/../data/normalizer_nfc_v1.rs.data third_party/rust/icu_normalizer_data/src/../data/normalizer_nfd_data_v1.rs.data third_party/rust/icu_normalizer_data/src/../data/normalizer_nfc_v2.rs.data third_party/rust/icu_normalizer_data/src/../data/normalizer_uts46_data_v1.rs.data
+
+third_party/rust/icu_normalizer_data/src/lib.rs:
+third_party/rust/icu_normalizer_data/src/../data/mod.rs:
+third_party/rust/icu_normalizer_data/src/../data/normalizer_nfd_tables_v1.rs.data:
+third_party/rust/icu_normalizer_data/src/../data/normalizer_nfd_supplement_v1.rs.data:
+third_party/rust/icu_normalizer_data/src/../data/normalizer_nfkd_data_v1.rs.data:
+third_party/rust/icu_normalizer_data/src/../data/normalizer_nfkd_tables_v1.rs.data:
+third_party/rust/icu_normalizer_data/src/../data/normalizer_nfc_v1.rs.data:
+third_party/rust/icu_normalizer_data/src/../data/normalizer_nfd_data_v1.rs.data:
+third_party/rust/icu_normalizer_data/src/../data/normalizer_nfc_v2.rs.data:
+third_party/rust/icu_normalizer_data/src/../data/normalizer_uts46_data_v1.rs.data:

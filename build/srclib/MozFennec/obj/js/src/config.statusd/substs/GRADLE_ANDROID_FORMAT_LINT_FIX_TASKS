@@ -1,0 +1,14 @@
+[
+    "geckoview:spotlessJavaApply",
+    "geckoview:spotlessKotlinApply",
+    "geckoview_example:spotlessJavaApply",
+    "geckoview_example:spotlessKotlinApply",
+    "annotations:spotlessJavaApply",
+    "annotations:spotlessKotlinApply",
+    "messaging_example:spotlessJavaApply",
+    "messaging_example:spotlessKotlinApply",
+    "port_messaging_example:spotlessJavaApply",
+    "port_messaging_example:spotlessKotlinApply",
+    "test_runner:spotlessJavaApply",
+    "test_runner:spotlessKotlinApply"
+]

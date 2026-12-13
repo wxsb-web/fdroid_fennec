@@ -1,0 +1,7 @@
+[
+    "-U_FORTIFY_SOURCE",
+    "-D_FORTIFY_SOURCE=2",
+    "-fstack-protector-strong",
+    "-fstack-clash-protection",
+    "-fstrict-flex-arrays=1"
+]

@@ -1,0 +1,14 @@
+[
+    "--sysroot=/root/fdroid/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot",
+    "--gcc-toolchain=/root/fdroid/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64",
+    "-Wl,--icf=safe",
+    "-Wl,--build-id=sha1",
+    "-Wl,-z,noexecstack",
+    "-Wl,-z,text",
+    "-Wl,-z,relro",
+    "-Wl,-z,now",
+    "-Wl,-z,nocopyreloc",
+    "-fuse-ld=lld",
+    "-Wl,--rpath-link=/root/fdroid/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android",
+    "-Wl,--rpath-link=/root/fdroid/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android/26"
+]

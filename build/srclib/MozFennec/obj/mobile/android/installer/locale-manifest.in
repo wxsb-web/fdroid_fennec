@@ -1,0 +1,7 @@
+
+[multilocale]
+@BINPATH@/res/multilocale.txt
+@BINPATH@/chrome/zh-CN@JAREXT@
+@BINPATH@/chrome/zh-CN.manifest
+@BINPATH@/chrome/en-US@JAREXT@
+@BINPATH@/chrome/en-US.manifest

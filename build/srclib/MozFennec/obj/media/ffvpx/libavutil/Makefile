@@ -1,0 +1,10 @@
+# THIS FILE WAS AUTOMATICALLY GENERATED. DO NOT MODIFY BY HAND.
+DEPTH := ../../..
+topobjdir := /root/fdroid/build/srclib/MozFennec/obj
+topsrcdir := /root/fdroid/build/srclib/MozFennec
+srcdir := /root/fdroid/build/srclib/MozFennec/media/ffvpx/libavutil
+srcdir_rel := ../../../../media/ffvpx/libavutil
+relativesrcdir := media/ffvpx/libavutil
+include $(DEPTH)/config/autoconf.mk
+
+include $(topsrcdir)/config/recurse.mk

@@ -1,0 +1,6 @@
+[
+    "test_runner:assembleRelease",
+    "geckoview_example:assembleRelease",
+    "test_runner:bundleRelease",
+    "geckoview_example:bundleRelease"
+]

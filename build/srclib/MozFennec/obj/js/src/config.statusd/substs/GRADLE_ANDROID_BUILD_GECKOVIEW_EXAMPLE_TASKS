@@ -1,0 +1,7 @@
+[
+    "geckoview_example:assembleRelease",
+    "geckoview_example:bundleRelease",
+    "geckoview:assembleReleaseAndroidTest",
+    "test_runner:assembleRelease",
+    "test_runner:bundleRelease"
+]

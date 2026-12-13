@@ -1,0 +1,12 @@
+[
+    "--sysroot=/root/fdroid/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot",
+    "--gcc-toolchain=/root/fdroid/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64",
+    "-DANDROID",
+    "-D__ANDROID_UNAVAILABLE_SYMBOLS_ARE_WEAK__",
+    "-DANDROID",
+    "-Wa,--noexecstack",
+    "-fPIC",
+    "-DMOZILLA_CLIENT",
+    "-include",
+    "/root/fdroid/build/srclib/MozFennec/obj/mozilla-config.h"
+]

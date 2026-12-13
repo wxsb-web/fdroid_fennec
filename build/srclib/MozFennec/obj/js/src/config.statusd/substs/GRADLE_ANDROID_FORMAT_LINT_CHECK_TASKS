@@ -1,0 +1,14 @@
+[
+    "geckoview:spotlessJavaCheck",
+    "geckoview:spotlessKotlinCheck",
+    "geckoview_example:spotlessJavaCheck",
+    "geckoview_example:spotlessKotlinCheck",
+    "annotations:spotlessJavaCheck",
+    "annotations:spotlessKotlinCheck",
+    "messaging_example:spotlessJavaCheck",
+    "messaging_example:spotlessKotlinCheck",
+    "port_messaging_example:spotlessJavaCheck",
+    "port_messaging_example:spotlessKotlinCheck",
+    "test_runner:spotlessJavaCheck",
+    "test_runner:spotlessKotlinCheck"
+]

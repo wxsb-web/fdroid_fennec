@@ -1,0 +1,14 @@
+/root/fdroid/build/srclib/MozFennec/obj/release/deps/getrandom-cd712b06c0b58e77.d: /root/fdroid/build/srclib/MozFennec/third_party/rust/getrandom/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/getrandom/src/backends.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/getrandom/src/error.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/getrandom/src/util.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/getrandom/src/../README.md /root/fdroid/build/srclib/MozFennec/third_party/rust/getrandom/src/backends/use_file.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/getrandom/src/backends/../util_libc.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/getrandom/src/backends/linux_android_with_fallback.rs
+
+/root/fdroid/build/srclib/MozFennec/obj/release/deps/libgetrandom-cd712b06c0b58e77.rlib: /root/fdroid/build/srclib/MozFennec/third_party/rust/getrandom/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/getrandom/src/backends.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/getrandom/src/error.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/getrandom/src/util.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/getrandom/src/../README.md /root/fdroid/build/srclib/MozFennec/third_party/rust/getrandom/src/backends/use_file.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/getrandom/src/backends/../util_libc.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/getrandom/src/backends/linux_android_with_fallback.rs
+
+/root/fdroid/build/srclib/MozFennec/obj/release/deps/libgetrandom-cd712b06c0b58e77.rmeta: /root/fdroid/build/srclib/MozFennec/third_party/rust/getrandom/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/getrandom/src/backends.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/getrandom/src/error.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/getrandom/src/util.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/getrandom/src/../README.md /root/fdroid/build/srclib/MozFennec/third_party/rust/getrandom/src/backends/use_file.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/getrandom/src/backends/../util_libc.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/getrandom/src/backends/linux_android_with_fallback.rs
+
+/root/fdroid/build/srclib/MozFennec/third_party/rust/getrandom/src/lib.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/getrandom/src/backends.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/getrandom/src/error.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/getrandom/src/util.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/getrandom/src/../README.md:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/getrandom/src/backends/use_file.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/getrandom/src/backends/../util_libc.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/getrandom/src/backends/linux_android_with_fallback.rs:

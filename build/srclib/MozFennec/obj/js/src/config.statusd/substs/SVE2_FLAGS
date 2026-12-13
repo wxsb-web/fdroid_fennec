@@ -1,0 +1,3 @@
+[
+    "-march=armv9-a+sve2"
+]

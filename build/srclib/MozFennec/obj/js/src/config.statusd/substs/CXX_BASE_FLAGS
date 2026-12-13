@@ -1,0 +1,4 @@
+[
+    "-std=gnu++20",
+    "--target=aarch64-linux-android26"
+]

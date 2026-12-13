@@ -1,0 +1,10 @@
+[
+    "-fsanitize=cfi%",
+    "-framework",
+    "Cocoa",
+    "-lobjc",
+    "AudioToolbox",
+    "ExceptionHandling",
+    "-fprofile-%",
+    "-Wl,--build-id=uuid"
+]

@@ -1,0 +1,5 @@
+[
+    "-B",
+    "/root/fdroid/build/srclib/MozFennec/obj/build/unix/elfhack",
+    "-Wl,--real-linker,/root/fdroid/build/srclib/llvm/build/stage1/clang/bin/ld.lld"
+]

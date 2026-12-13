@@ -1,0 +1,1 @@
+cargo:rustc-env=BUILDCONFIG_RS=/root/fdroid/build/srclib/MozFennec/obj/build/rust/mozbuild/buildconfig.rs
