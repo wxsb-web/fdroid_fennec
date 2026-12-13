@@ -323,6 +323,30 @@ stage_prebuild() {
 }
 
 # ============================================================
+# 5b) prebuild-ac：只应用 A-C / Fenix 需要的补丁
+#     跑 mach 才需要 wasi-sdk / llvm / llvm_android / toolchain-utils 源码；
+#     A-C mavenLocal + fenix assembleRelease 完全不需要它们，这里直接跳过。
+# ============================================================
+stage_prebuild_ac() {
+    cd "$PATCHES"
+    # Fenix -> Glean -> GleanAS -> A-C -> UnifiedPush -> Application Services
+    awk '/^# Fenix/{f=1} /^# WASI SDK/{f=0} f' prebuild.sh > prebuild-ac.sh
+    # GeckoView 段：只要补丁，去掉 llvm patch_manager 与最后的 mozconfig
+    awk '/^# GeckoView/{f=1} f' prebuild.sh \
+        | awk '/^# Configure/{exit} {print}' \
+        | grep -v -e 'patch_manager\.py' -e '--svn_version' -e '--patch_metadata_file' \
+                 -e '--src_path' -e '^PYTHONPATH=' >> prebuild-ac.sh
+    echo 'popd || true' >> prebuild-ac.sh
+    chmod +x prebuild-ac.sh
+    ./prebuild-ac.sh "$FN_VERSION" "$FN_VERCODE"
+    grep -q "$FN_ABI" "$SRCLIB/MozFennec/mobile/android/fenix/app/build.gradle" \
+        || { log "fenix build.gradle 未限定 $FN_ABI"; return 1; }
+    echo "$LOCALES_ONLY" > "$PATCHES/locales"
+    touch "$STAMPS/prebuild"
+    log "prebuild-ac 完成（已应用 A-C/Fenix 补丁，未碰 WASI/LLVM）"
+}
+
+# ============================================================
 # 6) build：LLVM -> WASI -> microG/Glean -> Gecko -> A-C/A-S -> Fenix
 # ============================================================
 stage_build() {
@@ -415,16 +439,21 @@ stage_resume() {
     gradle -Dorg.gradle.java.home=/usr/lib/jvm/java-17-openjdk-amd64 publishToMavenLocal
     popd
 
-    log "GeckoView: mach build / package"
-    pushd "$SRCLIB/MozFennec"
-    ./mach build
-    ./mach package
     local locales
     read -ra locales < "$PATCHES/locales"
-    ./mach package-multi-locale --locales "${locales[@]}"
     export MOZ_CHROME_MULTILOCALE="${locales[*]}"
-    gradle -x javadocRelease :geckoview:publishReleasePublicationToMavenLocal
-    popd
+    if [[ "${SKIP_GECKO:-0}" == "1" ]]; then
+        # obj 里已有 libxul / geckoview / obj/gradle/maven 发布物，跳过 mach
+        log "SKIP_GECKO=1：跳过 mach build/package，直接用 obj 里已有的 Gecko 产物"
+    else
+        log "GeckoView: mach build / package"
+        pushd "$SRCLIB/MozFennec"
+        ./mach build
+        ./mach package
+        ./mach package-multi-locale --locales "${locales[@]}"
+        gradle -x javadocRelease :geckoview:publishReleasePublicationToMavenLocal
+        popd
+    fi
 
     log "Android Components: concept-fetch 150.0.3 + 基础组件"
     pushd "$SRCLIB/MozFennec/mobile/android/android-components"
@@ -511,6 +540,7 @@ case "$STAGE" in
     sdk)      stage_sdk ;;
     src)      stage_src ;;
     prebuild) stage_prebuild ;;
+    prebuild-ac) stage_prebuild_ac ;;
     build)    stage_build ;;
     resume)   stage_resume ;;
     fenix)    stage_fenix ;;

@@ -39,3 +39,14 @@
 /build/srclib/MozFennec/obj/dist/geckoview/lib/arm64-v8a/libxul.so
 /build/srclib/MozFennec/obj/gradle/build/mobile/android/test_runner/intermediates/merged_native_libs/release/mergeReleaseNativeLibs/out/lib/arm64-v8a/libxul.so
 /build/srclib/MozFennec/obj/gradle/build/mobile/android/test_runner/outputs/apk/release/test_runner-release-unsigned.apk
+
+# 源码树不重复入库（恢复时用 fennec_cache.py src 重新 clone）；只保留 obj/ 与 target/ 产物
+/build/srclib/MozFennec/*
+!/build/srclib/MozFennec/obj/
+/build/srclib/MozGlean/*
+!/build/srclib/MozGlean/target/
+/build/srclib/MozGleanAS/*
+!/build/srclib/MozGleanAS/target/
+/build/patches/*
+/logs/
+/out/
