@@ -1,0 +1,13 @@
+/root/fdroid/build/srclib/MozGleanAS/target/aarch64-linux-android/debug/deps/url-925f9d05c5062e05.d: /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/url-2.3.1/src/lib.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/url-2.3.1/src/host.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/url-2.3.1/src/origin.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/url-2.3.1/src/parser.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/url-2.3.1/src/path_segments.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/url-2.3.1/src/slicing.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/url-2.3.1/src/quirks.rs
+
+/root/fdroid/build/srclib/MozGleanAS/target/aarch64-linux-android/debug/deps/liburl-925f9d05c5062e05.rlib: /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/url-2.3.1/src/lib.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/url-2.3.1/src/host.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/url-2.3.1/src/origin.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/url-2.3.1/src/parser.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/url-2.3.1/src/path_segments.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/url-2.3.1/src/slicing.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/url-2.3.1/src/quirks.rs
+
+/root/fdroid/build/srclib/MozGleanAS/target/aarch64-linux-android/debug/deps/liburl-925f9d05c5062e05.rmeta: /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/url-2.3.1/src/lib.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/url-2.3.1/src/host.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/url-2.3.1/src/origin.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/url-2.3.1/src/parser.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/url-2.3.1/src/path_segments.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/url-2.3.1/src/slicing.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/url-2.3.1/src/quirks.rs
+
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/url-2.3.1/src/lib.rs:
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/url-2.3.1/src/host.rs:
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/url-2.3.1/src/origin.rs:
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/url-2.3.1/src/parser.rs:
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/url-2.3.1/src/path_segments.rs:
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/url-2.3.1/src/slicing.rs:
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/url-2.3.1/src/quirks.rs:
