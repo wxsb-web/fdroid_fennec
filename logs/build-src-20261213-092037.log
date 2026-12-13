@@ -1,0 +1,15 @@
+[2026-12-13 09:20:37] 阶段: src，日志: /root/fdroid/logs/build-src-20261213-092037.log
+[2026-12-13 09:20:37] 拉取 https://gitlab.com/relan/fennecbuild.git @ b065c1071a5f2c7fa87f102fcba385d82681467f -> /root/fdroid/build/patches
+[2026-12-13 09:20:38] 拉取 https://github.com/mozilla-firefox/firefox.git @ FIREFOX-ANDROID_162_0_RELEASE -> /root/fdroid/build/srclib/MozFennec
+[2026-12-13 09:22:45] 拉取 https://github.com/mozilla/application-services.git @ 1040492f871cf8f4ce7fc36b0d6b8862113a708f -> /root/fdroid/build/srclib/MozAppServices
+[2026-12-13 09:22:46] 拉取 https://github.com/mozilla/glean.git @ v71.2.0 -> /root/fdroid/build/srclib/MozGlean
+[2026-12-13 09:22:47] 拉取 https://github.com/mozilla/glean.git @ v71.0.0 -> /root/fdroid/build/srclib/MozGleanAS
+[2026-12-13 09:22:48] 拉取 https://gitlab.com/ironfox-oss/unifiedpush-ac.git @ 1.0.9 -> /root/fdroid/build/srclib/UnifiedPushAC
+[2026-12-13 09:22:48] 拉取 https://github.com/microg/GmsCore.git @ v0.3.18.252432 -> /root/fdroid/build/srclib/gmscore
+[2026-12-13 09:22:49] 拉取 https://github.com/WebAssembly/wasi-sdk.git @ wasi-sdk-34 -> /root/fdroid/build/srclib/wasi-sdk
+[2026-12-13 09:26:38] 拉取 https://github.com/llvm/llvm-project.git @ ca7933e47d3a3451d81e72ac174dcb5aa28b59d1 -> /root/fdroid/build/srclib/llvm
+[2026-12-13 09:27:16] 拉取 https://android.googlesource.com/toolchain/llvm_android.git @ 387fa4393dd149c6206bbd4528edd44649f74203 -> /root/fdroid/build/srclib/llvm_android
+[2026-12-13 09:27:17] 拉取 https://android.googlesource.com/platform/external/toolchain-utils.git @ 9b4f94761eea83b6edd1b59f485cddff6bd01b38 -> /root/fdroid/build/srclib/toolchain-utils
+[2026-12-13 09:27:18] 初始化 application-services / wasi-sdk 子模块
+[2026-12-13 09:27:20] 全部源码就绪: /root/fdroid/build/srclib
+[2026-12-13 09:27:20] 阶段 src 结束

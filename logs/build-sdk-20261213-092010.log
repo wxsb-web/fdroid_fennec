@@ -1,0 +1,21 @@
+[2026-12-13 09:20:10] 阶段: sdk，日志: /root/fdroid/logs/build-sdk-20261213-092010.log
+[2026-12-13 09:20:10] 引用 buildozer SDK: build-tools
+[2026-12-13 09:20:10] 引用 buildozer SDK: platforms
+[2026-12-13 09:20:10] 引用 buildozer SDK: platform-tools
+[2026-12-13 09:20:10] 引用 buildozer SDK: licenses
+[2026-12-13 09:20:10] 引用 buildozer SDK: cmake
+[2026-12-13 09:20:10] 引用 buildozer SDK: tools
+[2026-12-13 09:20:10] 引用 buildozer NDK: 29.0.14206865
+[2026-12-13 09:20:13] sdkmanager 安装: platform-tools
+Warning: This version only understands SDK XML versions up to 3 but an SDK XML file of version 4 was encountered. This can happen if you use versions of Android Studio and the command-line tools that were released at different times.
+[2026-12-13 09:20:15] sdkmanager 安装: build-tools;37.0.0
+Warning: This version only understands SDK XML versions up to 3 but an SDK XML file of version 4 was encountered. This can happen if you use versions of Android Studio and the command-line tools that were released at different times.
+[2026-12-13 09:20:16] sdkmanager 安装: platforms;android-37.2
+Warning: This version only understands SDK XML versions up to 3 but an SDK XML file of version 4 was encountered. This can happen if you use versions of Android Studio and the command-line tools that were released at different times.
+[2026-12-13 09:20:17] sdkmanager 安装: ndk;30.0.16248370
+Warning: This version only understands SDK XML versions up to 3 but an SDK XML file of version 4 was encountered. This can happen if you use versions of Android Studio and the command-line tools that were released at different times.
+[2026-12-13 09:20:33] sdkmanager 安装: ndk;29.0.14206865
+Warning: This version only understands SDK XML versions up to 3 but an SDK XML file of version 4 was encountered. This can happen if you use versions of Android Studio and the command-line tools that were released at different times.
+[2026-12-13 09:20:37] 警告: cmdline-tools;23.0 安装失败（忽略）
+[2026-12-13 09:20:37] Android SDK/NDK 就绪: /root/fdroid/sdk
+[2026-12-13 09:20:37] 阶段 sdk 结束

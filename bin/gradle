@@ -1,0 +1,9 @@
+#!/bin/sh
+case "$PWD" in
+    */srclib/gmscore*)       exec "/root/fdroid/gradle/gradle-8.13/bin/gradle" "$@" ;;
+    */srclib/MozGlean|*/srclib/MozGleanAS) exec "/root/fdroid/gradle/gradle-9.5.0/bin/gradle" "$@" ;;
+    */srclib/UnifiedPushAC*) exec "/root/fdroid/gradle/gradle-9.9.2/bin/gradle" "$@" ;;
+    # fenix 打包资源需要更大的堆，否则 :app:mergeReleaseResources 会 Java heap space
+    */mobile/android/fenix*) exec "/root/fdroid/gradle/gradle-9.9.1/bin/gradle"         -Dorg.gradle.jvmargs="-Xmx3000m -XX:MaxMetaspaceSize=1600m" "$@" ;;
+    *)                       exec "/root/fdroid/gradle/gradle-9.9.1/bin/gradle" "$@" ;;
+esac

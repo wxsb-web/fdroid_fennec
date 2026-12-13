@@ -1,0 +1,2 @@
+#!/bin/sh
+"/root/fdroid/sdk/cmdline-tools/latest/bin/sdkmanager" "$@" || { echo "警告: sdkmanager $* 失败，已忽略" >&2; exit 0; }
