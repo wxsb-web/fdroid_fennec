@@ -1,0 +1,11 @@
+../../../../security/nss/lib/mozpkix/mozpkix_mozpkix/pkixbuild.o
+../../../../security/nss/lib/mozpkix/mozpkix_mozpkix/pkixc.o
+../../../../security/nss/lib/mozpkix/mozpkix_mozpkix/pkixcert.o
+../../../../security/nss/lib/mozpkix/mozpkix_mozpkix/pkixcheck.o
+../../../../security/nss/lib/mozpkix/mozpkix_mozpkix/pkixder.o
+../../../../security/nss/lib/mozpkix/mozpkix_mozpkix/pkixnames.o
+../../../../security/nss/lib/mozpkix/mozpkix_mozpkix/pkixnss.o
+../../../../security/nss/lib/mozpkix/mozpkix_mozpkix/pkixocsp.o
+../../../../security/nss/lib/mozpkix/mozpkix_mozpkix/pkixresult.o
+../../../../security/nss/lib/mozpkix/mozpkix_mozpkix/pkixtime.o
+../../../../security/nss/lib/mozpkix/mozpkix_mozpkix/pkixverify.o

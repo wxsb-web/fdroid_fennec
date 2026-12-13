@@ -1,0 +1,9 @@
+libxul.so {
+global:
+  XRE_GetBootstrap;
+  uprofiler_get;
+  *ffi*;
+  FT*;
+local:
+  *;
+};

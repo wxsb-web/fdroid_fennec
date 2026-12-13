@@ -1,0 +1,11 @@
+certext.o
+certutil.o
+keystuff.o
+../../lib/lib_sectool/basicutil.o
+../../lib/lib_sectool/derprint.o
+../../lib/lib_sectool/ffs.o
+../../lib/lib_sectool/moreoids.o
+../../lib/lib_sectool/pk11table.o
+../../lib/lib_sectool/pppolicy.o
+../../lib/lib_sectool/secpwd.o
+../../lib/lib_sectool/secutil.o

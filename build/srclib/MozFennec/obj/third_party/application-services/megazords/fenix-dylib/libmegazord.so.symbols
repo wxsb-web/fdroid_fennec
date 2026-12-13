@@ -1,0 +1,9 @@
+libmegazord.so {
+global:
+  ffi_*;
+  uniffi_*;
+  UNIFFI_META_*;
+  full_megazord_get_version;
+local:
+  *;
+};

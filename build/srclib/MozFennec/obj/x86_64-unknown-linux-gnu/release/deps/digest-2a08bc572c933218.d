@@ -1,0 +1,13 @@
+/root/fdroid/build/srclib/MozFennec/obj/x86_64-unknown-linux-gnu/release/deps/digest-2a08bc572c933218.d: /root/fdroid/build/srclib/MozFennec/third_party/rust/digest/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/digest/src/core_api.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/digest/src/core_api/ct_variable.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/digest/src/core_api/rt_variable.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/digest/src/core_api/wrapper.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/digest/src/core_api/xof_reader.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/digest/src/digest.rs
+
+/root/fdroid/build/srclib/MozFennec/obj/x86_64-unknown-linux-gnu/release/deps/libdigest-2a08bc572c933218.rlib: /root/fdroid/build/srclib/MozFennec/third_party/rust/digest/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/digest/src/core_api.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/digest/src/core_api/ct_variable.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/digest/src/core_api/rt_variable.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/digest/src/core_api/wrapper.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/digest/src/core_api/xof_reader.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/digest/src/digest.rs
+
+/root/fdroid/build/srclib/MozFennec/obj/x86_64-unknown-linux-gnu/release/deps/libdigest-2a08bc572c933218.rmeta: /root/fdroid/build/srclib/MozFennec/third_party/rust/digest/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/digest/src/core_api.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/digest/src/core_api/ct_variable.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/digest/src/core_api/rt_variable.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/digest/src/core_api/wrapper.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/digest/src/core_api/xof_reader.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/digest/src/digest.rs
+
+/root/fdroid/build/srclib/MozFennec/third_party/rust/digest/src/lib.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/digest/src/core_api.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/digest/src/core_api/ct_variable.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/digest/src/core_api/rt_variable.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/digest/src/core_api/wrapper.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/digest/src/core_api/xof_reader.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/digest/src/digest.rs:

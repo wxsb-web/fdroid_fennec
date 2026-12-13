@@ -1,0 +1,26 @@
+{
+  "crates": [
+    "authenticator",
+    "crash_helper_common",
+    "crash_helper_server",
+    "crashping",
+    "crashreporter",
+    "dom_fragmentdirectives",
+    "dom_speculationrules",
+    "firefox-on-glean",
+    "gkrust",
+    "l10nregistry",
+    "lockstore_rs",
+    "logins",
+    "malloc_size_of_derive",
+    "megazord",
+    "noise",
+    "qcms",
+    "rc_crypto",
+    "rsclientcerts-util",
+    "selectors",
+    "servo_arc",
+    "style",
+    "stylo_tests"
+  ]
+}

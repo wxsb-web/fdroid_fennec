@@ -1,0 +1,13 @@
+/root/fdroid/build/srclib/MozFennec/obj/x86_64-unknown-linux-gnu/release/deps/generic_array-8582b646a1bc22f6.d: /root/fdroid/build/srclib/MozFennec/third_party/rust/generic-array/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/generic-array/src/hex.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/generic-array/src/impls.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/generic-array/src/arr.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/generic-array/src/functional.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/generic-array/src/iter.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/generic-array/src/sequence.rs
+
+/root/fdroid/build/srclib/MozFennec/obj/x86_64-unknown-linux-gnu/release/deps/libgeneric_array-8582b646a1bc22f6.rlib: /root/fdroid/build/srclib/MozFennec/third_party/rust/generic-array/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/generic-array/src/hex.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/generic-array/src/impls.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/generic-array/src/arr.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/generic-array/src/functional.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/generic-array/src/iter.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/generic-array/src/sequence.rs
+
+/root/fdroid/build/srclib/MozFennec/obj/x86_64-unknown-linux-gnu/release/deps/libgeneric_array-8582b646a1bc22f6.rmeta: /root/fdroid/build/srclib/MozFennec/third_party/rust/generic-array/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/generic-array/src/hex.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/generic-array/src/impls.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/generic-array/src/arr.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/generic-array/src/functional.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/generic-array/src/iter.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/generic-array/src/sequence.rs
+
+/root/fdroid/build/srclib/MozFennec/third_party/rust/generic-array/src/lib.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/generic-array/src/hex.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/generic-array/src/impls.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/generic-array/src/arr.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/generic-array/src/functional.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/generic-array/src/iter.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/generic-array/src/sequence.rs:

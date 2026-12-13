@@ -1,0 +1,4 @@
+# THIS FILE WAS AUTOMATICALLY GENERATED. DO NOT EDIT.
+
+DEFINES += -DNDEBUG=1 -DTRIMMED=1
+DIRS := angle_commit_id_gn angle_common_gn angle_common_shader_state_gn angle_program_version_id_gn angle_translator_headers_gn angle_version_gn angle_version_info_gn includes_gn preprocessor_gn src/common/spirv/angle_spirv_headers_gn translator_gn xxhash_gn angle_frame_capture_mock_gn angle_gpu_info_util_gn angle_image_util_gn angle_image_util_headers_gn cl_includes_gn libANGLE_gn libANGLE_headers_gn libANGLE_no_vulkan_gn libEGL_egl_loader_gn libEGL_gn libGLESv2_gn src/common/linux/angle_dma_buf_gn src/common/vulkan/angle_libvulkan_loader_gn src/common/vulkan/angle_vulkan_headers_gn src/common/vulkan/angle_vulkan_icd_gn src/libANGLE/renderer/gl/angle_gl_backend_gn third_party/vulkan-headers/src/vulkan_headers_gn third_party/zlib/google/compression_utils_portable_gn third_party/zlib/zlib_gn

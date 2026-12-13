@@ -1,0 +1,5 @@
+libmozglue.so
+libnss3.so
+libgkcodecs.so
+liblgpllibs.so
+gtest/libxul.so

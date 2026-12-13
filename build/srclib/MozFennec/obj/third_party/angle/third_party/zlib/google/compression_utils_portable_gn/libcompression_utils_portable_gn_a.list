@@ -1,0 +1,16 @@
+/root/fdroid/build/srclib/MozFennec/obj/third_party/angle/third_party/zlib/google/compression_utils_portable_gn/Unified_cpp_on_utils_portable_gn0.o
+/root/fdroid/build/srclib/MozFennec/obj/modules/zlib/src/adler32.o
+/root/fdroid/build/srclib/MozFennec/obj/modules/zlib/src/compress.o
+/root/fdroid/build/srclib/MozFennec/obj/modules/zlib/src/crc32.o
+/root/fdroid/build/srclib/MozFennec/obj/modules/zlib/src/deflate.o
+/root/fdroid/build/srclib/MozFennec/obj/modules/zlib/src/gzclose.o
+/root/fdroid/build/srclib/MozFennec/obj/modules/zlib/src/gzlib.o
+/root/fdroid/build/srclib/MozFennec/obj/modules/zlib/src/gzread.o
+/root/fdroid/build/srclib/MozFennec/obj/modules/zlib/src/gzwrite.o
+/root/fdroid/build/srclib/MozFennec/obj/modules/zlib/src/infback.o
+/root/fdroid/build/srclib/MozFennec/obj/modules/zlib/src/inffast.o
+/root/fdroid/build/srclib/MozFennec/obj/modules/zlib/src/inflate.o
+/root/fdroid/build/srclib/MozFennec/obj/modules/zlib/src/inftrees.o
+/root/fdroid/build/srclib/MozFennec/obj/modules/zlib/src/trees.o
+/root/fdroid/build/srclib/MozFennec/obj/modules/zlib/src/uncompr.o
+/root/fdroid/build/srclib/MozFennec/obj/modules/zlib/src/zutil.o

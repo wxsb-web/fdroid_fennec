@@ -1,0 +1,10 @@
+#define MOZ_UNIFIED_BUILD
+#include "../../../../../../../third_party/libwebrtc/modules/third_party/g722/g722_decode.c"
+#ifdef PL_ARENA_CONST_ALIGN_MASK
+#error "../../../../../../../third_party/libwebrtc/modules/third_party/g722/g722_decode.c uses PL_ARENA_CONST_ALIGN_MASK, so it cannot be built in unified mode."
+#undef PL_ARENA_CONST_ALIGN_MASK
+#endif
+#ifdef INITGUID
+#error "../../../../../../../third_party/libwebrtc/modules/third_party/g722/g722_decode.c defines INITGUID, so it cannot be built in unified mode."
+#undef INITGUID
+#endif

@@ -1,0 +1,3 @@
+cargo::rerun-if-env-changed=GLEAN_PYTHON_VENV_DIR
+cargo::rerun-if-changed=metrics.yaml
+cargo::rerun-if-changed=pings.yaml

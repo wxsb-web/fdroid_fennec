@@ -1,0 +1,15 @@
+/root/fdroid/build/srclib/MozFennec/obj/x86_64-unknown-linux-gnu/release/deps/yoke-136655f449dd8d71.d: /root/fdroid/build/srclib/MozFennec/third_party/rust/yoke/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/yoke/src/cartable_ptr.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/yoke/src/either.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/yoke/src/erased.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/yoke/src/kinda_sorta_dangling.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/yoke/src/macro_impls.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/yoke/src/yoke.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/yoke/src/yokeable.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/yoke/src/zero_from.rs
+
+/root/fdroid/build/srclib/MozFennec/obj/x86_64-unknown-linux-gnu/release/deps/libyoke-136655f449dd8d71.rlib: /root/fdroid/build/srclib/MozFennec/third_party/rust/yoke/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/yoke/src/cartable_ptr.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/yoke/src/either.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/yoke/src/erased.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/yoke/src/kinda_sorta_dangling.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/yoke/src/macro_impls.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/yoke/src/yoke.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/yoke/src/yokeable.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/yoke/src/zero_from.rs
+
+/root/fdroid/build/srclib/MozFennec/obj/x86_64-unknown-linux-gnu/release/deps/libyoke-136655f449dd8d71.rmeta: /root/fdroid/build/srclib/MozFennec/third_party/rust/yoke/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/yoke/src/cartable_ptr.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/yoke/src/either.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/yoke/src/erased.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/yoke/src/kinda_sorta_dangling.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/yoke/src/macro_impls.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/yoke/src/yoke.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/yoke/src/yokeable.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/yoke/src/zero_from.rs
+
+/root/fdroid/build/srclib/MozFennec/third_party/rust/yoke/src/lib.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/yoke/src/cartable_ptr.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/yoke/src/either.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/yoke/src/erased.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/yoke/src/kinda_sorta_dangling.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/yoke/src/macro_impls.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/yoke/src/yoke.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/yoke/src/yokeable.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/yoke/src/zero_from.rs:

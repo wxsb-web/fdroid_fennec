@@ -1,0 +1,309 @@
+{
+  "config": {
+    "AR": "/root/fdroid/build/srclib/llvm/build/stage1/clang/bin/llvm-ar",
+    "BINDGEN_EXTRA_CLANG_ARGS": [
+      "--target=aarch64-linux-android26"
+    ],
+    "CARGO": "/root/.rustup/toolchains/1.95.0-x86_64-unknown-linux-gnu/bin/cargo",
+    "CARGOFLAGS": [],
+    "CARGO_PROFILE_DEV_OPT_LEVEL": "2",
+    "CARGO_PROFILE_RELEASE_OPT_LEVEL": "2",
+    "DLL_PREFIX": "lib",
+    "DLL_SUFFIX": ".so",
+    "GLEAN_PARSER_VENV": "/root/.mozbuild/srcdirs/MozFennec-4709b01c29d7/_virtualenvs/build",
+    "HOST_AR": "/root/fdroid/build/srclib/llvm/build/stage1/clang/bin/llvm-ar",
+    "MOZ_CARGO_CC": [
+      "/root/fdroid/build/srclib/llvm/build/stage1/clang/bin/clang"
+    ],
+    "MOZ_CARGO_CC_ENV_SUFFIX": "aarch64_linux_android",
+    "MOZ_CARGO_CFLAGS_BASE": [
+      "--target=aarch64-linux-android26"
+    ],
+    "MOZ_CARGO_CFLAGS_FILTER": [
+      "%"
+    ],
+    "MOZ_CARGO_CLIPPY_WRAPPER": "/root/fdroid/build/srclib/MozFennec/build/cargo-clippy-wrapper",
+    "MOZ_CARGO_CXX": [
+      "/root/fdroid/build/srclib/llvm/build/stage1/clang/bin/clang++"
+    ],
+    "MOZ_CARGO_CXXFLAGS_BASE": [
+      "-std=gnu++20",
+      "--target=aarch64-linux-android26"
+    ],
+    "MOZ_CARGO_CXXFLAGS_FILTER": [
+      "%"
+    ],
+    "MOZ_CARGO_DEFAULT_PROFILE_ARGS": [
+      "--release"
+    ],
+    "MOZ_CARGO_DEFAULT_PROFILE_DIR": "release",
+    "MOZ_CARGO_FROZEN_ARGS": [
+      "--frozen"
+    ],
+    "MOZ_CARGO_HOST_CC": [
+      "/root/fdroid/build/srclib/llvm/build/stage1/clang/bin/clang"
+    ],
+    "MOZ_CARGO_HOST_CC_ENV_SUFFIX": "x86_64_unknown_linux_gnu",
+    "MOZ_CARGO_HOST_CFLAGS_BASE": [],
+    "MOZ_CARGO_HOST_CFLAGS_FILTER": [
+      "%"
+    ],
+    "MOZ_CARGO_HOST_CXX": [
+      "/root/fdroid/build/srclib/llvm/build/stage1/clang/bin/clang++"
+    ],
+    "MOZ_CARGO_HOST_CXXFLAGS_BASE": [
+      "-std=gnu++20"
+    ],
+    "MOZ_CARGO_HOST_CXXFLAGS_FILTER": [
+      "%"
+    ],
+    "MOZ_CARGO_HOST_LD": [
+      "/root/fdroid/build/srclib/llvm/build/stage1/clang/bin/clang"
+    ],
+    "MOZ_CARGO_HOST_LDFLAGS": [
+      "-fuse-ld=lld"
+    ],
+    "MOZ_CARGO_HOST_LD_CXX": [
+      "/root/fdroid/build/srclib/llvm/build/stage1/clang/bin/clang++",
+      "-std=gnu++20"
+    ],
+    "MOZ_CARGO_HOST_LINKER": "/root/fdroid/build/srclib/MozFennec/build/cargo-host-linker",
+    "MOZ_CARGO_HOST_LINKER_ENV_VAR": "CARGO_TARGET_X86_64_UNKNOWN_LINUX_GNU_LINKER",
+    "MOZ_CARGO_HOST_TARGET_ARGS": [
+      "--target=x86_64-unknown-linux-gnu"
+    ],
+    "MOZ_CARGO_LD": [
+      "/root/fdroid/build/srclib/llvm/build/stage1/clang/bin/clang",
+      "--target=aarch64-linux-android26"
+    ],
+    "MOZ_CARGO_LDFLAGS_FILTER_OUT": [
+      "-fsanitize=cfi%",
+      "-framework",
+      "Cocoa",
+      "-lobjc",
+      "AudioToolbox",
+      "ExceptionHandling",
+      "-fprofile-%",
+      "-Wl,--build-id=uuid"
+    ],
+    "MOZ_CARGO_LD_CXX": [
+      "/root/fdroid/build/srclib/llvm/build/stage1/clang/bin/clang++",
+      "-std=gnu++20",
+      "--target=aarch64-linux-android26"
+    ],
+    "MOZ_CARGO_LINKER": "/root/fdroid/build/srclib/MozFennec/build/cargo-linker",
+    "MOZ_CARGO_LINKER_ENV_VAR": "CARGO_TARGET_AARCH64_LINUX_ANDROID_LINKER",
+    "MOZ_CARGO_PROFILE_PREFIX": "release",
+    "MOZ_CARGO_PROGRAM_LDFLAGS_FILTER_OUT": [],
+    "MOZ_CARGO_TARGET_ARGS": [
+      "--target=aarch64-linux-android"
+    ],
+    "MOZ_CLANG_NEWER_THAN_RUSTC_LLVM": "",
+    "MOZ_CLANG_PATH": "/root/fdroid/build/srclib/llvm/build/stage1/clang/bin/clang++",
+    "MOZ_FOLD_LIBS": "1",
+    "MOZ_LIBCLANG_PATH": "/root/fdroid/build/srclib/llvm/build/stage1/clang/lib",
+    "MOZ_RUSTC_BOOTSTRAP_DEFAULT": "mozglue_static,qcms",
+    "MOZ_RUSTFLAGS_CODEGEN": [
+      "-C",
+      "codegen-units=1"
+    ],
+    "MOZ_RUSTFLAGS_TARGET_COMMON": [
+      "-Cembed-bitcode=yes"
+    ],
+    "MOZ_RUSTFLAGS_TARGET_LTOABLE": [],
+    "MOZ_RUST_DEFAULT_FLAGS": [
+      "-C",
+      "debuginfo=2",
+      "-C",
+      "strip=none",
+      "--cap-lints",
+      "warn"
+    ],
+    "MOZ_RUST_SANITIZER_OPTION_VARS": [],
+    "OS_ARCH": "Linux",
+    "PYTHON3": "/root/.mozbuild/srcdirs/MozFennec-4709b01c29d7/_virtualenvs/build/bin/python",
+    "RUSTC": "/root/.rustup/toolchains/1.95.0-x86_64-unknown-linux-gnu/bin/rustc",
+    "RUSTDOC": "/usr/bin/rustdoc",
+    "RUSTFLAGS": [],
+    "RUSTFMT": "/usr/bin/rustfmt",
+    "RUST_LTO_CFLAGS": [],
+    "RUST_LTO_ELIGIBLE": "1",
+    "RUST_PGO_CFLAGS": [],
+    "RUST_PGO_LDFLAGS": [],
+    "RUST_SANCOV_FLAGS": [],
+    "RUST_TARGET": "aarch64-linux-android"
+  },
+  "edge": {
+    "cargo_crate_type": "",
+    "cargo_profile_suffix": "",
+    "computed_cflags": [
+      "-I/root/fdroid/build/srclib/MozFennec/obj/dist/system_wrappers",
+      "-include",
+      "/root/fdroid/build/srclib/MozFennec/config/gcc_hidden.h",
+      "-U_FORTIFY_SOURCE",
+      "-D_FORTIFY_SOURCE=2",
+      "-fstack-protector-strong",
+      "-fstack-clash-protection",
+      "-fstrict-flex-arrays=1",
+      "-DNDEBUG=1",
+      "-DTRIMMED=1",
+      "-I/root/fdroid/build/srclib/MozFennec/obj/dist/include",
+      "-I/root/fdroid/build/srclib/MozFennec/obj/dist/include/nspr",
+      "-I/root/fdroid/build/srclib/MozFennec/obj/dist/include/nss",
+      "-DMOZILLA_CLIENT",
+      "-include",
+      "/root/fdroid/build/srclib/MozFennec/obj/mozilla-config.h",
+      "--sysroot=/root/fdroid/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot",
+      "--gcc-toolchain=/root/fdroid/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64",
+      "-fno-short-enums",
+      "-D__ANDROID_UNAVAILABLE_SYMBOLS_ARE_WEAK__",
+      "-Werror=unguarded-availability",
+      "-pthread",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-math-errno",
+      "-fdiagnostics-absolute-paths",
+      "-faddrsig",
+      "-fPIC",
+      "-gdwarf-4",
+      "-gsimple-template-names",
+      "--start-no-unused-arguments",
+      "-mllvm=-dwarf-linkage-names=Abstract",
+      "--end-no-unused-arguments",
+      "-O2",
+      "-fomit-frame-pointer",
+      "-funwind-tables",
+      "-Wno-error=tautological-type-limit-compare",
+      "-Wno-range-loop-analysis",
+      "-Wno-error=deprecated-declarations",
+      "-Wno-error=array-bounds",
+      "-Wno-error=free-nonheap-object",
+      "-Wno-error=atomic-alignment",
+      "-Wno-error=deprecated-builtins",
+      "-Wno-psabi",
+      "-Wno-error=builtin-macro-redefined",
+      "-Wno-unknown-warning-option",
+      "-Wno-character-conversion",
+      "-fno-strict-aliasing",
+      "-ffp-contract=off"
+    ],
+    "computed_cxxflags": [
+      "-I/root/fdroid/build/srclib/MozFennec/obj/dist/stl_wrappers",
+      "-I/root/fdroid/build/srclib/MozFennec/obj/dist/system_wrappers",
+      "-include",
+      "/root/fdroid/build/srclib/MozFennec/config/gcc_hidden.h",
+      "-U_FORTIFY_SOURCE",
+      "-D_FORTIFY_SOURCE=2",
+      "-fstack-protector-strong",
+      "-fstack-clash-protection",
+      "-fstrict-flex-arrays=1",
+      "-DNDEBUG=1",
+      "-DTRIMMED=1",
+      "-I/root/fdroid/build/srclib/MozFennec/obj/dist/include",
+      "-I/root/fdroid/build/srclib/MozFennec/obj/dist/include/nspr",
+      "-I/root/fdroid/build/srclib/MozFennec/obj/dist/include/nss",
+      "-DMOZILLA_CLIENT",
+      "-include",
+      "/root/fdroid/build/srclib/MozFennec/obj/mozilla-config.h",
+      "--sysroot=/root/fdroid/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot",
+      "--gcc-toolchain=/root/fdroid/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64",
+      "-fno-short-enums",
+      "-D__ANDROID_UNAVAILABLE_SYMBOLS_ARE_WEAK__",
+      "-Werror=unguarded-availability",
+      "-fno-rtti",
+      "-pthread",
+      "-fno-sized-deallocation",
+      "-fno-aligned-new",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-math-errno",
+      "-fno-exceptions",
+      "-fdiagnostics-absolute-paths",
+      "-faddrsig",
+      "-fPIC",
+      "-gdwarf-4",
+      "-gsimple-template-names",
+      "--start-no-unused-arguments",
+      "-mllvm=-dwarf-linkage-names=Abstract",
+      "--end-no-unused-arguments",
+      "-O2",
+      "-fomit-frame-pointer",
+      "-funwind-tables",
+      "-Wno-error=tautological-type-limit-compare",
+      "-Wno-invalid-offsetof",
+      "-Wno-range-loop-analysis",
+      "-Wno-deprecated-anon-enum-enum-conversion",
+      "-Wno-deprecated-enum-enum-conversion",
+      "-Wno-inline-new-delete",
+      "-Wno-error=deprecated-declarations",
+      "-Wno-error=array-bounds",
+      "-Wno-error=free-nonheap-object",
+      "-Wno-error=atomic-alignment",
+      "-Wno-error=deprecated-builtins",
+      "-Wno-psabi",
+      "-Wno-error=builtin-macro-redefined",
+      "-Wno-vla-cxx-extension",
+      "-Wno-unknown-warning-option",
+      "-Wno-character-conversion",
+      "-fno-strict-aliasing",
+      "-ffp-contract=off"
+    ],
+    "computed_host_cflags": [
+      "-O3",
+      "-DNDEBUG=1",
+      "-DTRIMMED=1",
+      "-I/root/fdroid/build/srclib/MozFennec/obj/dist/include"
+    ],
+    "computed_host_cxxflags": [
+      "-O3",
+      "-DNDEBUG=1",
+      "-DTRIMMED=1",
+      "-I/root/fdroid/build/srclib/MozFennec/obj/dist/include"
+    ],
+    "features": [
+      "gkrust-shared/for_xul",
+      "gkrust-shared/cubeb-remoting",
+      "gkrust-shared/moz_memory",
+      "gkrust-shared/gecko_profiler_parse_elf",
+      "gkrust-shared/webrtc",
+      "gkrust-shared/glean_with_gecko",
+      "gkrust-shared/glean_disable_upload",
+      "gkrust-shared/icu4x",
+      "gkrust-shared/libz-rs-sys",
+      "gkrust-shared/jxl_decoder",
+      "gkrust-shared/noise_xpcom"
+    ],
+    "inputs": [],
+    "kind": "library",
+    "link_flags": [
+      "--sysroot=/root/fdroid/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot",
+      "--gcc-toolchain=/root/fdroid/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64",
+      "-Wl,--icf=safe",
+      "-Wl,--build-id=sha1",
+      "-Wl,-z,noexecstack",
+      "-Wl,-z,text",
+      "-Wl,-z,relro",
+      "-Wl,-z,now",
+      "-Wl,-z,nocopyreloc",
+      "-fuse-ld=lld",
+      "-Wl,--rpath-link=/root/fdroid/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android",
+      "-Wl,--rpath-link=/root/fdroid/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android/26",
+      "-fstack-protector-strong",
+      "-fstack-clash-protection",
+      "-Wl,-rpath-link,/root/fdroid/build/srclib/MozFennec/obj/dist/bin"
+    ],
+    "lto": true,
+    "manifest_path": "/root/fdroid/build/srclib/MozFennec/toolkit/library/rust/Cargo.toml",
+    "names": [
+      "libgkrust.a"
+    ],
+    "outputs": [
+      "aarch64-linux-android/release/libgkrust.a"
+    ],
+    "rustc_flags": [],
+    "rustflags": [],
+    "working_directory": "/root/fdroid/build/srclib/MozFennec/obj/toolkit/library/rust"
+  },
+  "topobjdir": "/root/fdroid/build/srclib/MozFennec/obj",
+  "topsrcdir": "/root/fdroid/build/srclib/MozFennec"
+}

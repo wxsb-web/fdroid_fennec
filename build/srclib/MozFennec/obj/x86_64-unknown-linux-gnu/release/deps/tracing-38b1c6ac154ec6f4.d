@@ -1,0 +1,15 @@
+/root/fdroid/build/srclib/MozFennec/obj/x86_64-unknown-linux-gnu/release/deps/tracing-38b1c6ac154ec6f4.d: /root/fdroid/build/srclib/MozFennec/third_party/rust/tracing/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/tracing/src/macros.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/tracing/src/dispatcher.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/tracing/src/field.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/tracing/src/instrument.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/tracing/src/level_filters.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/tracing/src/span.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/tracing/src/stdlib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/tracing/src/subscriber.rs
+
+/root/fdroid/build/srclib/MozFennec/obj/x86_64-unknown-linux-gnu/release/deps/libtracing-38b1c6ac154ec6f4.rlib: /root/fdroid/build/srclib/MozFennec/third_party/rust/tracing/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/tracing/src/macros.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/tracing/src/dispatcher.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/tracing/src/field.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/tracing/src/instrument.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/tracing/src/level_filters.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/tracing/src/span.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/tracing/src/stdlib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/tracing/src/subscriber.rs
+
+/root/fdroid/build/srclib/MozFennec/obj/x86_64-unknown-linux-gnu/release/deps/libtracing-38b1c6ac154ec6f4.rmeta: /root/fdroid/build/srclib/MozFennec/third_party/rust/tracing/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/tracing/src/macros.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/tracing/src/dispatcher.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/tracing/src/field.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/tracing/src/instrument.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/tracing/src/level_filters.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/tracing/src/span.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/tracing/src/stdlib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/tracing/src/subscriber.rs
+
+/root/fdroid/build/srclib/MozFennec/third_party/rust/tracing/src/lib.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/tracing/src/macros.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/tracing/src/dispatcher.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/tracing/src/field.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/tracing/src/instrument.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/tracing/src/level_filters.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/tracing/src/span.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/tracing/src/stdlib.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/tracing/src/subscriber.rs:
