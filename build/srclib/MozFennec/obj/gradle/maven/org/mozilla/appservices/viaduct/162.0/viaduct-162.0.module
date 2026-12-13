@@ -1,0 +1,152 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.mozilla.appservices",
+    "module": "viaduct",
+    "version": "162.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.mozilla.components",
+          "module": "concept-fetch",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "viaduct-162.0.aar",
+          "url": "viaduct-162.0.aar",
+          "size": 170725,
+          "sha512": "44d4598c70fabad54de4701b67542f23396264ddb72d1ff3a878073fa1c5bc2ebec8da3e22d4a485482c614b9f74c5118fa1626cbb320942ee78c3670ca2de33",
+          "sha256": "db337eabe49d7f759b88d35559139356c13e915c5a5ae5bb9988ed840f9f294e",
+          "sha1": "dba136a1a636b784b0f3135adeacd42c7da9fecc",
+          "md5": "031fd79fae451fa27327e8ba888cba75"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "net.java.dev.jna",
+          "module": "jna",
+          "version": {
+            "requires": "5.19.1"
+          },
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "jna",
+              "type": "aar",
+              "extension": "aar"
+            }
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.mozilla.components",
+          "module": "concept-fetch",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "viaduct-162.0.aar",
+          "url": "viaduct-162.0.aar",
+          "size": 170725,
+          "sha512": "44d4598c70fabad54de4701b67542f23396264ddb72d1ff3a878073fa1c5bc2ebec8da3e22d4a485482c614b9f74c5118fa1626cbb320942ee78c3670ca2de33",
+          "sha256": "db337eabe49d7f759b88d35559139356c13e915c5a5ae5bb9988ed840f9f294e",
+          "sha1": "dba136a1a636b784b0f3135adeacd42c7da9fecc",
+          "md5": "031fd79fae451fa27327e8ba888cba75"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "viaduct-162.0-sources.jar",
+          "url": "viaduct-162.0-sources.jar",
+          "size": 22907,
+          "sha512": "998d7e2a411fac7172a2066a624aaa9b5bddf0d90642d43385877a058b4def220d0eaac5d8602831ba6fd9237b5a1a52149c4b43f443393fdfa23600ef8eedbb",
+          "sha256": "e793c54d53a5e0d5236c5597d626b4aec3a742feaed30944405dedd2246e2179",
+          "sha1": "8df5455de1f17b9f450fcf577aa4709b67ffcb19",
+          "md5": "500005083a237cfb916949c1f99716d9"
+        }
+      ]
+    }
+  ]
+}

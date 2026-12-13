@@ -1,0 +1,96 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.mozilla.appservices",
+    "module": "full-megazord",
+    "version": "162.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "full-megazord-162.0.aar",
+          "url": "full-megazord-162.0.aar",
+          "size": 10840568,
+          "sha512": "0c9d1e3fbc3f6217085b7729a8d119f31cddd311302d08c3c52acc30c7f640c4cce604059f21c394d31a0da50a51cf339b7c8bec6d86061a4279a44727c71f64",
+          "sha256": "de09ff6181ced3228f729d574a92bdcd149b462151e78bb091da752a89d98a18",
+          "sha1": "45fdf1b92ae75ab518def17f31439bb676da2002",
+          "md5": "b16fb27c5cb1b43b497deda3cdfe9fad"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "full-megazord-162.0.aar",
+          "url": "full-megazord-162.0.aar",
+          "size": 10840568,
+          "sha512": "0c9d1e3fbc3f6217085b7729a8d119f31cddd311302d08c3c52acc30c7f640c4cce604059f21c394d31a0da50a51cf339b7c8bec6d86061a4279a44727c71f64",
+          "sha256": "de09ff6181ced3228f729d574a92bdcd149b462151e78bb091da752a89d98a18",
+          "sha1": "45fdf1b92ae75ab518def17f31439bb676da2002",
+          "md5": "b16fb27c5cb1b43b497deda3cdfe9fad"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "full-megazord-162.0-sources.jar",
+          "url": "full-megazord-162.0-sources.jar",
+          "size": 261,
+          "sha512": "1487e5a20c9e4d74f298e07c42e96a61be11b7a768c3fbc199ee138cd68e1fc2267d1cfe3f11f288acc05df755315344d052cc5f6f751f126ab4fe1caa5125ea",
+          "sha256": "c6deada2fac53b8ea6523dbda77597b128006674616f140f04df23264c6d1aa3",
+          "sha1": "2ad14aed781c4a73ed4dbb421966d408a0a06686",
+          "md5": "f43436d6bec321290f6af228ad602604"
+        }
+      ]
+    }
+  ]
+}

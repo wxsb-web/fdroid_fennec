@@ -1,0 +1,131 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.mozilla.appservices",
+    "module": "merino",
+    "version": "162.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "merino-162.0.aar",
+          "url": "merino-162.0.aar",
+          "size": 237218,
+          "sha512": "45fce87aad5da40ff88b08b5b9cf304eacd1cf0519d2a5581efb5ea3fddb466846427d1921841af7f78e3a34261f91f0247e50a6f59553c82868da4e034dc55d",
+          "sha256": "7bc4895ac2185a31be8eec2edb53f9c89b0f25fb31600bfcc11c5d6013a73577",
+          "sha1": "ce9eb7cc6c299a2225a6e42ed0ef1f8b07d1fcfe",
+          "md5": "4a0c4f02e19639f95772b4926c0cc051"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.java.dev.jna",
+          "module": "jna",
+          "version": {
+            "requires": "5.19.1"
+          },
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "jna",
+              "type": "aar",
+              "extension": "aar"
+            }
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "merino-162.0.aar",
+          "url": "merino-162.0.aar",
+          "size": 237218,
+          "sha512": "45fce87aad5da40ff88b08b5b9cf304eacd1cf0519d2a5581efb5ea3fddb466846427d1921841af7f78e3a34261f91f0247e50a6f59553c82868da4e034dc55d",
+          "sha256": "7bc4895ac2185a31be8eec2edb53f9c89b0f25fb31600bfcc11c5d6013a73577",
+          "sha1": "ce9eb7cc6c299a2225a6e42ed0ef1f8b07d1fcfe",
+          "md5": "4a0c4f02e19639f95772b4926c0cc051"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "merino-162.0-sources.jar",
+          "url": "merino-162.0-sources.jar",
+          "size": 21940,
+          "sha512": "aeab83804e0542d53abb78732f5596f2f92d6e1deed0bfd716c9404b403b0e440227dd95c1f008b9839e6dad280955adc18ed172891b016677d615fd3e159fac",
+          "sha256": "3042aef292b3a4a86b348a2e491816b8456f4459f43d72528db1d2c0d3d3d68e",
+          "sha1": "6d0b1e55d72040d539a92cc0a59f377e73fe26ca",
+          "md5": "5fda87c859b6f67655ca8e4ca907de77"
+        }
+      ]
+    }
+  ]
+}

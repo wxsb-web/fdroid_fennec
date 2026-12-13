@@ -1,0 +1,145 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.mozilla.appservices",
+    "module": "relay",
+    "version": "162.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.mozilla.appservices",
+          "module": "remotesettings",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "relay-162.0.aar",
+          "url": "relay-162.0.aar",
+          "size": 130446,
+          "sha512": "1837a99c1460e0570711c5f58baa393f3a4d04998bd99806a19c54313d5d0161d90882cd2d11373eedd67e713750c005b2d6a05a1820f1cfe278d43cab28e129",
+          "sha256": "11c72745cb989fe3b28b61e3d4d1675384f3a57058b5c60b2bf5785a33a9ce9b",
+          "sha1": "2ea68334bf5142a0533164ae2ccf0305ce0abc75",
+          "md5": "17ef499aa7a51ad108732c9b2011fda4"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.java.dev.jna",
+          "module": "jna",
+          "version": {
+            "requires": "5.19.1"
+          },
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "jna",
+              "type": "aar",
+              "extension": "aar"
+            }
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "remotesettings",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "relay-162.0.aar",
+          "url": "relay-162.0.aar",
+          "size": 130446,
+          "sha512": "1837a99c1460e0570711c5f58baa393f3a4d04998bd99806a19c54313d5d0161d90882cd2d11373eedd67e713750c005b2d6a05a1820f1cfe278d43cab28e129",
+          "sha256": "11c72745cb989fe3b28b61e3d4d1675384f3a57058b5c60b2bf5785a33a9ce9b",
+          "sha1": "2ea68334bf5142a0533164ae2ccf0305ce0abc75",
+          "md5": "17ef499aa7a51ad108732c9b2011fda4"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "relay-162.0-sources.jar",
+          "url": "relay-162.0-sources.jar",
+          "size": 19306,
+          "sha512": "8a24eb2808e2ea7fcc8bbe844ff03b5ebbd3c9400102db79ac11505c64f5d2bf1f7b17f670efd3c3a4a031464afd57d39043a2922fee7c7732cc13a6685d5ffc",
+          "sha256": "c015f9594d8d920856e8b50648db2db8248b65cfe76e1d7700ea47fd818a2e81",
+          "sha1": "3de0e509563805c28b60b7640ef5adbc10d72a66",
+          "md5": "5ba67e49e5be1a8e081b9e72cf7f6fe1"
+        }
+      ]
+    }
+  ]
+}

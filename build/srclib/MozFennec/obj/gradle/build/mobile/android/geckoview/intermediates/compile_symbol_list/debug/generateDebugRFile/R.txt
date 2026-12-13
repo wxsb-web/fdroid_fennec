@@ -1,0 +1,1 @@
+int drawable ic_generic_file 0x0

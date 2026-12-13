@@ -1,0 +1,145 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.mozilla.appservices",
+    "module": "rust-log-forwarder",
+    "version": "162.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.mozilla.appservices",
+          "module": "tracing",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "rust-log-forwarder-162.0.aar",
+          "url": "rust-log-forwarder-162.0.aar",
+          "size": 89727,
+          "sha512": "000cd5bb96c6045a4499a4bd96e3b5951fd8885677a21c94b6be923ffc4eae0e0fbe065e47d534f6bb99fc2dbde57eecd351ece457fc8582dc04dfa9c2752663",
+          "sha256": "3fe44b17820595f526534babcd83a64743b925302f20c7e6c55d977b4b9da27d",
+          "sha1": "a029c88a9b88103918b3e17fc6c85be14de7afae",
+          "md5": "fcb0e209845b09690e327ef3cb64fc2e"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.java.dev.jna",
+          "module": "jna",
+          "version": {
+            "requires": "5.19.1"
+          },
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "jna",
+              "type": "aar",
+              "extension": "aar"
+            }
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "tracing",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "rust-log-forwarder-162.0.aar",
+          "url": "rust-log-forwarder-162.0.aar",
+          "size": 89727,
+          "sha512": "000cd5bb96c6045a4499a4bd96e3b5951fd8885677a21c94b6be923ffc4eae0e0fbe065e47d534f6bb99fc2dbde57eecd351ece457fc8582dc04dfa9c2752663",
+          "sha256": "3fe44b17820595f526534babcd83a64743b925302f20c7e6c55d977b4b9da27d",
+          "sha1": "a029c88a9b88103918b3e17fc6c85be14de7afae",
+          "md5": "fcb0e209845b09690e327ef3cb64fc2e"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "rust-log-forwarder-162.0-sources.jar",
+          "url": "rust-log-forwarder-162.0-sources.jar",
+          "size": 11443,
+          "sha512": "68352e6fdd06f6fb8b1a180ba722cef6036494f5c54355b177d4fb78e6103d02cb957b284a335f78309d5231d528213d69ba4cc9c1ab9c09d540c4135350aa1d",
+          "sha256": "0665c92b77ef0d25f76f2cde5890965536a96c1617af4b6d974a89ab85acd03e",
+          "sha1": "fb5240345fe82640d4c902d170c250fa481aab6a",
+          "md5": "5eb03db94c7960a8aafaead1e197fae4"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.mozilla.appservices",
+    "module": "sync15",
+    "version": "162.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "sync15-162.0.aar",
+          "url": "sync15-162.0.aar",
+          "size": 122617,
+          "sha512": "4b7819b80b1e5aa52926e16010ab114ecab188411160addfa1c29fdd3b716998940997d1fe21c8322cd06b37483efd67e5b797b3417f6a222cbd5c9d1d941a77",
+          "sha256": "f304c541fb30dfe9f9b82b2042bd72e3652531f319e6e198eb2d19e4500eaa03",
+          "sha1": "64b38f26398699d45e76f2f8ad1750769874f1ab",
+          "md5": "813274124800a173057bcdc477b52793"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.java.dev.jna",
+          "module": "jna",
+          "version": {
+            "requires": "5.19.1"
+          },
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "jna",
+              "type": "aar",
+              "extension": "aar"
+            }
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "sync15-162.0.aar",
+          "url": "sync15-162.0.aar",
+          "size": 122617,
+          "sha512": "4b7819b80b1e5aa52926e16010ab114ecab188411160addfa1c29fdd3b716998940997d1fe21c8322cd06b37483efd67e5b797b3417f6a222cbd5c9d1d941a77",
+          "sha256": "f304c541fb30dfe9f9b82b2042bd72e3652531f319e6e198eb2d19e4500eaa03",
+          "sha1": "64b38f26398699d45e76f2f8ad1750769874f1ab",
+          "md5": "813274124800a173057bcdc477b52793"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "sync15-162.0-sources.jar",
+          "url": "sync15-162.0-sources.jar",
+          "size": 14644,
+          "sha512": "4898ab3d2a970680f849cb3a713098d2e723b929d753582be588b7f5684b335b2a0b21a07f7edf8734b147ebda11de1094bfa87d0be690227e21078061a932f1",
+          "sha256": "1a3d2db838f2abb77ef31ada03ec6e36fb13f0b8d367e2bc7ba43dff1aa31522",
+          "sha1": "62ce43e2572adbdb7cc80b77f8d6a1940c3b5f54",
+          "md5": "f83bc377a745eade11c4bfa804efd787"
+        }
+      ]
+    }
+  ]
+}

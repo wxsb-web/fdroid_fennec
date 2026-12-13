@@ -1,0 +1,159 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.mozilla.appservices",
+    "module": "autofill",
+    "version": "162.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.mozilla.appservices",
+          "module": "db-crypto",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "sync15",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "autofill-162.0.aar",
+          "url": "autofill-162.0.aar",
+          "size": 274664,
+          "sha512": "860316f27fb468e385ed12944cb8e55e81e44de70f197b0529446e506d90b6031fbf3a6232475d3c621d485d6472e0d224cc78b70b935aab1b380aae7b436110",
+          "sha256": "26cd9ef0ef5268fc14a381696f82691f9526850fed3d90293d44f5da5c677382",
+          "sha1": "66b6b307bf943128fe55749ac033a6781f89355f",
+          "md5": "4db38fcbe49bc266021401f002a53e1f"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.java.dev.jna",
+          "module": "jna",
+          "version": {
+            "requires": "5.19.1"
+          },
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "jna",
+              "type": "aar",
+              "extension": "aar"
+            }
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "db-crypto",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "sync15",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "autofill-162.0.aar",
+          "url": "autofill-162.0.aar",
+          "size": 274664,
+          "sha512": "860316f27fb468e385ed12944cb8e55e81e44de70f197b0529446e506d90b6031fbf3a6232475d3c621d485d6472e0d224cc78b70b935aab1b380aae7b436110",
+          "sha256": "26cd9ef0ef5268fc14a381696f82691f9526850fed3d90293d44f5da5c677382",
+          "sha1": "66b6b307bf943128fe55749ac033a6781f89355f",
+          "md5": "4db38fcbe49bc266021401f002a53e1f"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "autofill-162.0-sources.jar",
+          "url": "autofill-162.0-sources.jar",
+          "size": 23807,
+          "sha512": "9c0606682a5b59735f2ab85f84beaa6474287b1e3a875d2aa943c853ce0b6dbd7fcc85580646af1b1d2c99a84e5c16cc84fe8b58a9f5eaba38bbcf5d09f78568",
+          "sha256": "3046b0035657cff0708d6e1932672d853d757f5fa9ac63a994302b9cab4b7e43",
+          "sha1": "450ca2c62b012a61d93cc5f634aa83165cdadd7d",
+          "md5": "f0419c9fd6ecfddc7b2393ecf487e5c8"
+        }
+      ]
+    }
+  ]
+}

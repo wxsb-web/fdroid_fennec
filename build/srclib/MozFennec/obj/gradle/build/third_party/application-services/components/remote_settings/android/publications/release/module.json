@@ -1,0 +1,138 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.mozilla.appservices",
+    "module": "remotesettings",
+    "version": "162.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "remotesettings-162.0.aar",
+          "url": "remotesettings-162.0.aar",
+          "size": 197916,
+          "sha512": "6d104609e7d56207a11fe5fc1933f88965a8a557ece8500142eced0f4248f54f0a6942cbb38bfc72a5dbe3d47f9c79dceeb52e89b5151d568dfa9396cf9c5d31",
+          "sha256": "99d699a414cc7df31fdade4ec91a1b5130cafa02f8849aa9f277b2a2e5645301",
+          "sha1": "a74f1abfd77c84916f5f34467b039867d57d8b8d",
+          "md5": "425a1a27bc6a44b991d108935bac482f"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.mozilla.telemetry",
+          "module": "glean",
+          "version": {
+            "requires": "71.2.0"
+          }
+        },
+        {
+          "group": "net.java.dev.jna",
+          "module": "jna",
+          "version": {
+            "requires": "5.19.1"
+          },
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "jna",
+              "type": "aar",
+              "extension": "aar"
+            }
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "remotesettings-162.0.aar",
+          "url": "remotesettings-162.0.aar",
+          "size": 197916,
+          "sha512": "6d104609e7d56207a11fe5fc1933f88965a8a557ece8500142eced0f4248f54f0a6942cbb38bfc72a5dbe3d47f9c79dceeb52e89b5151d568dfa9396cf9c5d31",
+          "sha256": "99d699a414cc7df31fdade4ec91a1b5130cafa02f8849aa9f277b2a2e5645301",
+          "sha1": "a74f1abfd77c84916f5f34467b039867d57d8b8d",
+          "md5": "425a1a27bc6a44b991d108935bac482f"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "remotesettings-162.0-sources.jar",
+          "url": "remotesettings-162.0-sources.jar",
+          "size": 24849,
+          "sha512": "4d03b2c42826fcb2e82332180180312a75d87515afb5ec4a38d2ae64fefd9440ccd0e0a3f1762fb7df43b60f1722d6f0d5672d9b9ddcba63fcec4231f759414e",
+          "sha256": "7c8971523a073058e97f5bb831f73825e13521c2ef2fc36d2d4eae4679a7087d",
+          "sha1": "f2c6fe7c58135b2234d623890962bb49ef955b84",
+          "md5": "db08ba4966690be6a78ec7acd32b8b03"
+        }
+      ]
+    }
+  ]
+}

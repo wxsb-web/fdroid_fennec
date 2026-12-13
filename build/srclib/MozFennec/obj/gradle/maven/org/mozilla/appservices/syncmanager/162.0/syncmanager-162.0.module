@@ -1,0 +1,159 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.mozilla.appservices",
+    "module": "syncmanager",
+    "version": "162.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.mozilla.appservices",
+          "module": "sync15",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "syncmanager-162.0.aar",
+          "url": "syncmanager-162.0.aar",
+          "size": 188306,
+          "sha512": "03e53c6cc9904d1e8fadffe1deef3b1b785ddcde50e3d75568deaef7ab2b22d56dde33ee5221ab487ef71830588a4cf4103328db727e505173fccb09903ac34f",
+          "sha256": "5820a29f9402c3a7f3ca050662e58075aba3096dea801ab90d38d2827dc73056",
+          "sha1": "1e63ad6bb7568f4bb74ab208bf63030e30a88ed8",
+          "md5": "c95cc3d1fdfba1d96ac777da401e4bf0"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.19.1"
+          }
+        },
+        {
+          "group": "org.mozilla.telemetry",
+          "module": "glean",
+          "version": {
+            "requires": "71.2.0"
+          }
+        },
+        {
+          "group": "net.java.dev.jna",
+          "module": "jna",
+          "version": {
+            "requires": "5.19.1"
+          },
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "jna",
+              "type": "aar",
+              "extension": "aar"
+            }
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "sync15",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "syncmanager-162.0.aar",
+          "url": "syncmanager-162.0.aar",
+          "size": 188306,
+          "sha512": "03e53c6cc9904d1e8fadffe1deef3b1b785ddcde50e3d75568deaef7ab2b22d56dde33ee5221ab487ef71830588a4cf4103328db727e505173fccb09903ac34f",
+          "sha256": "5820a29f9402c3a7f3ca050662e58075aba3096dea801ab90d38d2827dc73056",
+          "sha1": "1e63ad6bb7568f4bb74ab208bf63030e30a88ed8",
+          "md5": "c95cc3d1fdfba1d96ac777da401e4bf0"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "syncmanager-162.0-sources.jar",
+          "url": "syncmanager-162.0-sources.jar",
+          "size": 38319,
+          "sha512": "3f6d442f66e5aba5a0f4e78043f2787644497fb8047024c8669c98d2f613dee2a462b8ac7aabe95c9aa301862d616cc7ca2fcd7313c3e69a408e97c0cbb1c9b7",
+          "sha256": "ab3ab7e9de0e6398828a91e640831baea3ebb03b25ceeca4fba921f67277ee2a",
+          "sha1": "5900293988d377f8b344129ce46f343be3792c70",
+          "md5": "f83507775560f5f02e0637b781305847"
+        }
+      ]
+    }
+  ]
+}

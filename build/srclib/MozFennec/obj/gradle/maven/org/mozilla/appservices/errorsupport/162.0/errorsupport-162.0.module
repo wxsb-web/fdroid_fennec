@@ -1,0 +1,152 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.mozilla.appservices",
+    "module": "errorsupport",
+    "version": "162.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "errorsupport-162.0.aar",
+          "url": "errorsupport-162.0.aar",
+          "size": 78643,
+          "sha512": "7d822770af382af491b51af007e2a20909debee3b1807622cf7ea2f7d604804e5877a29e3cd955217b5ccef3948660b00d08b1c9be188f97f27ce0f844e0c34e",
+          "sha256": "a61cbfb3da1530e692b98db8f72b8befc23a5d3af220136e57e10e6de6c03d6c",
+          "sha1": "28659130f290cf292d799ce8e68fc206f16afde2",
+          "md5": "189dab07416c6be878639e37714518cb"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.mozilla.telemetry",
+          "module": "glean",
+          "version": {
+            "requires": "71.2.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "tracing",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "net.java.dev.jna",
+          "module": "jna",
+          "version": {
+            "requires": "5.19.1"
+          },
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "jna",
+              "type": "aar",
+              "extension": "aar"
+            }
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "errorsupport-162.0.aar",
+          "url": "errorsupport-162.0.aar",
+          "size": 78643,
+          "sha512": "7d822770af382af491b51af007e2a20909debee3b1807622cf7ea2f7d604804e5877a29e3cd955217b5ccef3948660b00d08b1c9be188f97f27ce0f844e0c34e",
+          "sha256": "a61cbfb3da1530e692b98db8f72b8befc23a5d3af220136e57e10e6de6c03d6c",
+          "sha1": "28659130f290cf292d799ce8e68fc206f16afde2",
+          "md5": "189dab07416c6be878639e37714518cb"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "errorsupport-162.0-sources.jar",
+          "url": "errorsupport-162.0-sources.jar",
+          "size": 13207,
+          "sha512": "d5e98197f562c5a67d5b676caaea716311ee6795f51f69fc246d15fc6fa8a95a7c929e55a557007df10a26fe5da5d569997e92381a07e37cf0d6758eb5de5dde",
+          "sha256": "5c438c6c99156ddb19ed50e4a765ae7dff85e713091278912fd4863303eef5f0",
+          "sha1": "d0e1b03623fb27c79eb9a4727a528dc4200e8973",
+          "md5": "be25ed81a28b7b3e5392b4ccb12d6ab3"
+        }
+      ]
+    }
+  ]
+}

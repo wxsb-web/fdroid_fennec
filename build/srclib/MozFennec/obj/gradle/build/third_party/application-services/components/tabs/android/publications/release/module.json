@@ -1,0 +1,145 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.mozilla.appservices",
+    "module": "tabs",
+    "version": "162.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.mozilla.appservices",
+          "module": "sync15",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "tabs-162.0.aar",
+          "url": "tabs-162.0.aar",
+          "size": 180195,
+          "sha512": "cb34e93c9d872019a6ae179edbd5be5b1179e3dfab150304f2a74744788857d2da23099b4861f01630fe86ee72d00de128e99f5ea8fda3cf45ba50d2955c36d3",
+          "sha256": "514dce54b76a258c2d5e263bb4ca55f2404811c0635658e1c2c0c3546a84f19f",
+          "sha1": "5dff2231b3f15ed268b3ae70afa1e3840b398dcc",
+          "md5": "a2cf7c6fd5a475f5ff40d4ee097d35b2"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.java.dev.jna",
+          "module": "jna",
+          "version": {
+            "requires": "5.19.1"
+          },
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "jna",
+              "type": "aar",
+              "extension": "aar"
+            }
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "sync15",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "tabs-162.0.aar",
+          "url": "tabs-162.0.aar",
+          "size": 180195,
+          "sha512": "cb34e93c9d872019a6ae179edbd5be5b1179e3dfab150304f2a74744788857d2da23099b4861f01630fe86ee72d00de128e99f5ea8fda3cf45ba50d2955c36d3",
+          "sha256": "514dce54b76a258c2d5e263bb4ca55f2404811c0635658e1c2c0c3546a84f19f",
+          "sha1": "5dff2231b3f15ed268b3ae70afa1e3840b398dcc",
+          "md5": "a2cf7c6fd5a475f5ff40d4ee097d35b2"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "tabs-162.0-sources.jar",
+          "url": "tabs-162.0-sources.jar",
+          "size": 20111,
+          "sha512": "9687cb86803663cdd1d9974c16b11888ea27cb668dcbd26e7d6d3ac8081d77a95a45fd6dd4814cc30729f2d6f84c6bfac163562f95601ed3d6fecdca3e3b7639",
+          "sha256": "a098c2df6fd1f75b5720681dee8ddd3b8df0f189a84cff071f175ea6f634d46f",
+          "sha1": "d9a98b8abb2125172d99e1aa56bc3a20ae96c778",
+          "md5": "f31a1d37ce08adec81ddf9333eb8f282"
+        }
+      ]
+    }
+  ]
+}

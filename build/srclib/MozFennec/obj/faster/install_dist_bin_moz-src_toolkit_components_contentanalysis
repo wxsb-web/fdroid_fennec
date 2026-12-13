@@ -1,0 +1,6 @@
+5
+1ContentAnalysisUtils.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/contentanalysis/ContentAnalysisUtils.sys.mjs
+1ContentAnalysisWasmChild.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/contentanalysis/ContentAnalysisWasmChild.sys.mjs
+1ContentAnalysisWasmParent.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/contentanalysis/ContentAnalysisWasmParent.sys.mjs
+1ContentAnalysisWasmRunner.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/contentanalysis/ContentAnalysisWasmRunner.sys.mjs
+1content-analysis-wasm-sandbox.js/root/fdroid/build/srclib/MozFennec/toolkit/components/contentanalysis/content-analysis-wasm-sandbox.js

@@ -1,0 +1,7 @@
+#Sun Dec 13 11:35:16 CET 2026
+base.0=/root/fdroid/build/srclib/MozFennec/obj/gradle/build/mobile/android/test_runner/intermediates/dex/release/mergeDexRelease/classes.dex
+base.1=/root/fdroid/build/srclib/MozFennec/obj/gradle/build/mobile/android/test_runner/intermediates/dex/release/mergeDexRelease/classes2.dex
+path.0=classes.dex
+path.1=classes2.dex
+renamed.0=classes.dex
+renamed.1=classes2.dex

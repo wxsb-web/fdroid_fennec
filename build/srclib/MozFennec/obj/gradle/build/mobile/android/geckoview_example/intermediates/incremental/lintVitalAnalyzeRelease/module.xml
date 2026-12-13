@@ -1,0 +1,20 @@
+<lint-module
+    format="1"
+    dir="/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview_example"
+    name=":geckoview_example"
+    type="APP"
+    maven="MozFennec:geckoview_example:unspecified"
+    agpVersion="9.5.1"
+    buildFolder="/root/fdroid/build/srclib/MozFennec/obj/gradle/build/mobile/android/geckoview_example"
+    bootClassPath="/root/fdroid/sdk/platforms/android-37.2/android.jar:/root/fdroid/sdk/build-tools/37.0.0/core-lambda-stubs.jar"
+    javaSourceLevel="17"
+    compileTarget="android-37.2"
+    neverShrinking="true"
+    highlightGradualR8Api="false">
+  <lintOptions
+      abortOnError="true"
+      absolutePaths="true"
+      checkReleaseBuilds="true"
+      explainIssues="true"/>
+  <variant name="release"/>
+</lint-module>

@@ -1,0 +1,173 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.mozilla.appservices",
+    "module": "nimbus",
+    "version": "162.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.mozilla.appservices",
+          "module": "remotesettings",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "nimbus-162.0.aar",
+          "url": "nimbus-162.0.aar",
+          "size": 622480,
+          "sha512": "13010c4de74c1d30a7ea96eab37827f679fa0063a3c0a03e88d48b16953fbc87e59b200c57fd7756e4859b728cd524ffbfab4bb7fdef36e7ddcb6fe92fe0a3ca",
+          "sha256": "2c3a448b043aa646193eb1d77b2ca8b035de874ad999e858b983ba7d61f8bd5e",
+          "sha1": "fc0f21c0c0305297aa87cc9a586c727ae3440e21",
+          "md5": "979c9d75c52cb6294948fc609587782a"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.19.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.mozilla.telemetry",
+          "module": "glean",
+          "version": {
+            "requires": "71.2.0"
+          }
+        },
+        {
+          "group": "net.java.dev.jna",
+          "module": "jna",
+          "version": {
+            "requires": "5.19.1"
+          },
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "jna",
+              "type": "aar",
+              "extension": "aar"
+            }
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "remotesettings",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "nimbus-162.0.aar",
+          "url": "nimbus-162.0.aar",
+          "size": 622480,
+          "sha512": "13010c4de74c1d30a7ea96eab37827f679fa0063a3c0a03e88d48b16953fbc87e59b200c57fd7756e4859b728cd524ffbfab4bb7fdef36e7ddcb6fe92fe0a3ca",
+          "sha256": "2c3a448b043aa646193eb1d77b2ca8b035de874ad999e858b983ba7d61f8bd5e",
+          "sha1": "fc0f21c0c0305297aa87cc9a586c727ae3440e21",
+          "md5": "979c9d75c52cb6294948fc609587782a"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "nimbus-162.0-sources.jar",
+          "url": "nimbus-162.0-sources.jar",
+          "size": 70348,
+          "sha512": "00b554bc0bc27a3cbb871d3a62b67f4643783459ebbe570a6644d2fe0e90307ff7baec614042983da4bc765c5f797d5bffc572f4f17813e8b88a5cc06ed9bf4a",
+          "sha256": "064006dbe4d3509bd7aaea47409b087a385824b17737f6b2c4a4e9625195bd21",
+          "sha1": "608b78cc0990fb327209a0f33400ca9806de00c9",
+          "md5": "72a235a6bc362f784db411ada2eced88"
+        }
+      ]
+    }
+  ]
+}

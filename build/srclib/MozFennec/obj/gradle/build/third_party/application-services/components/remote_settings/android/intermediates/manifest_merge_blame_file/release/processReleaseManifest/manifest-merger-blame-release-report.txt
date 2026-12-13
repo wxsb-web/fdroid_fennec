@@ -1,0 +1,14 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<!--
+3 This Source Code Form is subject to the terms of the Mozilla Public
+4   - License, v. 2.0. If a copy of the MPL was not distributed with this
+5   - file, You can obtain one at https://mozilla.org/MPL/2.0/.
+6-->
+7<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+8    package="org.mozilla.appservices.remotesettings" >
+9
+10    <uses-sdk android:minSdkVersion="26" />
+10-->INJECTED
+10-->INJECTED
+11
+12</manifest>

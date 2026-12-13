@@ -1,0 +1,10 @@
+5
+1ColorPickerPanel.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/modules/ColorPickerPanel.sys.mjs
+1DateTimePickerPanel.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/modules/DateTimePickerPanel.sys.mjs
+1EyeDropper.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/modules/EyeDropper.sys.mjs
+1EyeDropperMagnifier.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/modules/EyeDropperMagnifier.sys.mjs
+1FaviconUtils.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/modules/FaviconUtils.sys.mjs
+1InputPickerPanelCommon.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/modules/InputPickerPanelCommon.sys.mjs
+1PrefUtils.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/modules/PrefUtils.sys.mjs
+1RegionLocaleMap.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/modules/RegionLocaleMap.sys.mjs
+1WebAuthnPromptHelper.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/modules/WebAuthnPromptHelper.sys.mjs

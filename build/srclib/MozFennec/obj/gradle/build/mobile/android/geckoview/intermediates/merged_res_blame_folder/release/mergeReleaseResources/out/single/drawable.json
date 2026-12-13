@@ -1,0 +1,50 @@
+[
+    {
+        "merged": "org.mozilla.geckoview-release-19:/drawable/ic_call_answer_video_low.xml",
+        "source": "org.mozilla.geckoview-core-1.19.1-8:/drawable/ic_call_answer_video_low.xml"
+    },
+    {
+        "merged": "org.mozilla.geckoview-release-19:/drawable/ic_generic_file.xml",
+        "source": "org.mozilla.geckoview-main-15:/drawable/ic_generic_file.xml"
+    },
+    {
+        "merged": "org.mozilla.geckoview-release-19:/drawable/ic_call_decline.xml",
+        "source": "org.mozilla.geckoview-core-1.19.1-8:/drawable/ic_call_decline.xml"
+    },
+    {
+        "merged": "org.mozilla.geckoview-release-19:/drawable/notification_icon_background.xml",
+        "source": "org.mozilla.geckoview-core-1.19.1-8:/drawable/notification_icon_background.xml"
+    },
+    {
+        "merged": "org.mozilla.geckoview-release-19:/drawable/ic_call_decline_low.xml",
+        "source": "org.mozilla.geckoview-core-1.19.1-8:/drawable/ic_call_decline_low.xml"
+    },
+    {
+        "merged": "org.mozilla.geckoview-release-19:/drawable/ic_call_answer.xml",
+        "source": "org.mozilla.geckoview-core-1.19.1-8:/drawable/ic_call_answer.xml"
+    },
+    {
+        "merged": "org.mozilla.geckoview-release-19:/drawable/notification_bg_low.xml",
+        "source": "org.mozilla.geckoview-core-1.19.1-8:/drawable/notification_bg_low.xml"
+    },
+    {
+        "merged": "org.mozilla.geckoview-release-19:/drawable/notification_bg.xml",
+        "source": "org.mozilla.geckoview-core-1.19.1-8:/drawable/notification_bg.xml"
+    },
+    {
+        "merged": "org.mozilla.geckoview-release-19:/drawable/ic_call_answer_video.xml",
+        "source": "org.mozilla.geckoview-core-1.19.1-8:/drawable/ic_call_answer_video.xml"
+    },
+    {
+        "merged": "org.mozilla.geckoview-release-19:/drawable/notification_action_background.xml",
+        "source": "org.mozilla.geckoview-core-1.19.1-8:/drawable/notification_action_background.xml"
+    },
+    {
+        "merged": "org.mozilla.geckoview-release-19:/drawable/ic_call_answer_low.xml",
+        "source": "org.mozilla.geckoview-core-1.19.1-8:/drawable/ic_call_answer_low.xml"
+    },
+    {
+        "merged": "org.mozilla.geckoview-release-19:/drawable/notification_tile_bg.xml",
+        "source": "org.mozilla.geckoview-core-1.19.1-8:/drawable/notification_tile_bg.xml"
+    }
+]

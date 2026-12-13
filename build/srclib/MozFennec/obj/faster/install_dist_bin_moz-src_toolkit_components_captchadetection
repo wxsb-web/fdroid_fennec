@@ -1,0 +1,6 @@
+5
+1CaptchaDetectionChild.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/captchadetection/CaptchaDetectionChild.sys.mjs
+1CaptchaDetectionCommunicationChild.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/captchadetection/CaptchaDetectionCommunicationChild.sys.mjs
+1CaptchaDetectionParent.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/captchadetection/CaptchaDetectionParent.sys.mjs
+1CaptchaDetectionPingUtils.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/captchadetection/CaptchaDetectionPingUtils.sys.mjs
+1CaptchaResponseObserver.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/captchadetection/CaptchaResponseObserver.sys.mjs

@@ -1,0 +1,131 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.mozilla.appservices",
+    "module": "fxcontainers",
+    "version": "162.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "fxcontainers-162.0.aar",
+          "url": "fxcontainers-162.0.aar",
+          "size": 2022,
+          "sha512": "71d564bc508825196f4b6950f6c10aae0d501cb3ef80e7892db9a4ba2bce14a438be7121cff51090b32fa99952dfca8520ff94e2e3b9f0d142968aed6b4f4c98",
+          "sha256": "2323787ba66f33feda94ee2937917fefc3e68977db749c5daf1d32b08b942b1b",
+          "sha1": "8b66ba08b5d499151611928e4381ebf12ce49fdb",
+          "md5": "3aa0471a17df415fd9bc97c61d03e9a0"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.java.dev.jna",
+          "module": "jna",
+          "version": {
+            "requires": "5.19.1"
+          },
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "jna",
+              "type": "aar",
+              "extension": "aar"
+            }
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "fxcontainers-162.0.aar",
+          "url": "fxcontainers-162.0.aar",
+          "size": 2022,
+          "sha512": "71d564bc508825196f4b6950f6c10aae0d501cb3ef80e7892db9a4ba2bce14a438be7121cff51090b32fa99952dfca8520ff94e2e3b9f0d142968aed6b4f4c98",
+          "sha256": "2323787ba66f33feda94ee2937917fefc3e68977db749c5daf1d32b08b942b1b",
+          "sha1": "8b66ba08b5d499151611928e4381ebf12ce49fdb",
+          "md5": "3aa0471a17df415fd9bc97c61d03e9a0"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "fxcontainers-162.0-sources.jar",
+          "url": "fxcontainers-162.0-sources.jar",
+          "size": 1150,
+          "sha512": "a4c0cdb0856371ef691be1e3fc4740ea1ddd32f89fb76fe4f2ccaf86bb1f7f07973a31c852c0af03692d91a62d6c91159748fd52461739ec80c5a078b9a7672b",
+          "sha256": "b239b1d815974243c1513d3094739baf9e4035c2e870d7290e8fd23eab719d9e",
+          "sha1": "bb22aff98365a8cbd72148c4b6f532010df46fb8",
+          "md5": "06cd94ff573a4e4f8688787f40e748e8"
+        }
+      ]
+    }
+  ]
+}

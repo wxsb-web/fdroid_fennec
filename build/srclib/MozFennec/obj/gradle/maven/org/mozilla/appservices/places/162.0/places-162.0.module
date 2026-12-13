@@ -1,0 +1,152 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.mozilla.appservices",
+    "module": "places",
+    "version": "162.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.mozilla.appservices",
+          "module": "sync15",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "places-162.0.aar",
+          "url": "places-162.0.aar",
+          "size": 362519,
+          "sha512": "20970bb75ffbd36d6a1d9ff018724abb5f90b6c487b538187c5d9a5cc8bb0251c2615a600a4281a1d05269248ece1aade4f6002b730c5ab401c440e62f2ebf75",
+          "sha256": "3fd6481751c494a62b9e25f9241039c745a71e772d03b1acaf6965ca5acd42f0",
+          "sha1": "7a2eb8eb6538a9169354cd7bb0b0b8f743ce44ee",
+          "md5": "d9b7c9703873a6ecbc68d505a2ca9f7f"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.mozilla.telemetry",
+          "module": "glean",
+          "version": {
+            "requires": "71.2.0"
+          }
+        },
+        {
+          "group": "net.java.dev.jna",
+          "module": "jna",
+          "version": {
+            "requires": "5.19.1"
+          },
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "jna",
+              "type": "aar",
+              "extension": "aar"
+            }
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "sync15",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "places-162.0.aar",
+          "url": "places-162.0.aar",
+          "size": 362519,
+          "sha512": "20970bb75ffbd36d6a1d9ff018724abb5f90b6c487b538187c5d9a5cc8bb0251c2615a600a4281a1d05269248ece1aade4f6002b730c5ab401c440e62f2ebf75",
+          "sha256": "3fd6481751c494a62b9e25f9241039c745a71e772d03b1acaf6965ca5acd42f0",
+          "sha1": "7a2eb8eb6538a9169354cd7bb0b0b8f743ce44ee",
+          "md5": "d9b7c9703873a6ecbc68d505a2ca9f7f"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "places-162.0-sources.jar",
+          "url": "places-162.0-sources.jar",
+          "size": 38083,
+          "sha512": "c6170c8054a957bad1aa1eec6e8e1dc7c0a0b4a3f7b95241d68cf3812580b7906e237122844ad2dd34ecebea10c4f7c289029791193933f67d0ca0b9b66e4238",
+          "sha256": "ef37d0d95623ce6b9ff5bce1fa52ec085929af199bff6d583663553fd696e097",
+          "sha1": "818e369217564d9720bd244f8994e02060df0f11",
+          "md5": "875cff61c6d952d7340ac0040304f94f"
+        }
+      ]
+    }
+  ]
+}

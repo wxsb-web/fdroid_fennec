@@ -1,0 +1,9 @@
+org.mozilla.geckoview-main-0 /root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/res
+org.mozilla.geckoview-release-1 /root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/release/res
+org.mozilla.geckoview-pngs-2 /root/fdroid/build/srclib/MozFennec/obj/gradle/build/mobile/android/geckoview/generated/res/pngs/release
+org.mozilla.geckoview-updated_navigation_xml-3 /root/fdroid/build/srclib/MozFennec/obj/gradle/build/mobile/android/geckoview/generated/updated_navigation_xml/release
+org.mozilla.geckoview-mergeReleaseResources-4 /root/fdroid/build/srclib/MozFennec/obj/gradle/build/mobile/android/geckoview/intermediates/incremental/release/mergeReleaseResources/merged.dir
+org.mozilla.geckoview-mergeReleaseResources-5 /root/fdroid/build/srclib/MozFennec/obj/gradle/build/mobile/android/geckoview/intermediates/incremental/release/mergeReleaseResources/stripped.dir
+org.mozilla.geckoview-release-6 /root/fdroid/build/srclib/MozFennec/obj/gradle/build/mobile/android/geckoview/intermediates/merged_res/release/mergeReleaseResources
+org.mozilla.geckoview-release-7 /root/fdroid/build/srclib/MozFennec/obj/gradle/build/mobile/android/geckoview/intermediates/packaged_res/release/packageReleaseResources
+gradleHome-0 /root/.gradle

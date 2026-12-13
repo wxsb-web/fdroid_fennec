@@ -1,0 +1,138 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.mozilla.appservices",
+    "module": "init_rust_components",
+    "version": "162.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "init_rust_components-162.0.aar",
+          "url": "init_rust_components-162.0.aar",
+          "size": 68720,
+          "sha512": "c7e8de78d1378f96369b267c6e59d941ad88a06ba16093a37cb92a24d53283db51fe416eea8568be331ac8fbdce54e2565a4841c90baf96415f7eda44d19331c",
+          "sha256": "0e9f9027bdf5758c721c992283daf8c63553280c4f1a3c2cef8a904ba52ced41",
+          "sha1": "b952a25a96ba3a43f46ebb606ab4618cb6401a1c",
+          "md5": "950805e8dd658ce1d072ec657400f69f"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.mozilla.appservices",
+          "module": "errorsupport",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "net.java.dev.jna",
+          "module": "jna",
+          "version": {
+            "requires": "5.19.1"
+          },
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "jna",
+              "type": "aar",
+              "extension": "aar"
+            }
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "init_rust_components-162.0.aar",
+          "url": "init_rust_components-162.0.aar",
+          "size": 68720,
+          "sha512": "c7e8de78d1378f96369b267c6e59d941ad88a06ba16093a37cb92a24d53283db51fe416eea8568be331ac8fbdce54e2565a4841c90baf96415f7eda44d19331c",
+          "sha256": "0e9f9027bdf5758c721c992283daf8c63553280c4f1a3c2cef8a904ba52ced41",
+          "sha1": "b952a25a96ba3a43f46ebb606ab4618cb6401a1c",
+          "md5": "950805e8dd658ce1d072ec657400f69f"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "init_rust_components-162.0-sources.jar",
+          "url": "init_rust_components-162.0-sources.jar",
+          "size": 11088,
+          "sha512": "6ff4c041b105a2aaccce2331f7306332e34b3d4b755771bdc81478c4cd23f50893d7eda4f775c28333e5c7e49dd284a9b84effec607197ebd321359250441be5",
+          "sha256": "0a0ee4d8725bd92932d9f4dd19288629e1fda4c41846445afffeead6397ab6ff",
+          "sha1": "ae9d6e658dad61c7e338a88fee64c8d9aaab6824",
+          "md5": "7f40b4ca5610f64faa94a283c6903bde"
+        }
+      ]
+    }
+  ]
+}

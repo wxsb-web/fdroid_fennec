@@ -1,0 +1,15 @@
+org.mozilla.geckoview.test_runner
+color colorAccent
+color colorPrimary
+color colorPrimaryDark
+drawable colors
+drawable colors_br
+drawable colors_br_scaled
+drawable colors_tl
+drawable colors_tl_scaled
+drawable ic_launcher_background
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style AppTheme
+xml network_security_config

@@ -1,0 +1,7 @@
+5
+1ContentBlockingAllowList.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/antitracking/ContentBlockingAllowList.sys.mjs
+1PartitioningExceptionListService.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/antitracking/PartitioningExceptionListService.sys.mjs
+1PurgeTrackerService.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/antitracking/PurgeTrackerService.sys.mjs
+1TrackingDBService.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/antitracking/TrackingDBService.sys.mjs
+1URLDecorationAnnotationsService.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/antitracking/URLDecorationAnnotationsService.sys.mjs
+1URLQueryStrippingListService.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/antitracking/URLQueryStrippingListService.sys.mjs

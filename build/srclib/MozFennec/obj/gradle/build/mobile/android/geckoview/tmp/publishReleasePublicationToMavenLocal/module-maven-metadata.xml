@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata>
+  <groupId>org.mozilla.geckoview</groupId>
+  <artifactId>geckoview-omni</artifactId>
+  <versioning>
+    <latest>162.0.20261213102506-SNAPSHOT</latest>
+    <versions>
+      <version>162.0.20261213102506-SNAPSHOT</version>
+    </versions>
+    <lastUpdated>20261213103545</lastUpdated>
+  </versioning>
+</metadata>

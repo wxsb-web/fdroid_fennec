@@ -1,0 +1,180 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.mozilla.appservices",
+    "module": "logins",
+    "version": "162.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.mozilla.appservices",
+          "module": "init_rust_components",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "sync15",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "db-crypto",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "logins-162.0.aar",
+          "url": "logins-162.0.aar",
+          "size": 208734,
+          "sha512": "b067fe0afccd1b1f49cbeaa8b7903da6cccc4b162f7bd96d582a50ea5a9cc62ca3fe5a3ab63b72547a9dd254ff6183ce5e50f58b669268e53101029b7af616ae",
+          "sha256": "0e46132ffb663a6476cb080af2d52a8d6feabc0f4de90571481b77d88c5d1927",
+          "sha1": "113c0c4f2c07f4b849871b7fa8657b2b8e37ead5",
+          "md5": "d33fddf5a79922fd4d5f15c5b6866b89"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.mozilla.appservices",
+          "module": "init_rust_components",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.mozilla.telemetry",
+          "module": "glean",
+          "version": {
+            "requires": "71.2.0"
+          }
+        },
+        {
+          "group": "net.java.dev.jna",
+          "module": "jna",
+          "version": {
+            "requires": "5.19.1"
+          },
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "jna",
+              "type": "aar",
+              "extension": "aar"
+            }
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "sync15",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "db-crypto",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "logins-162.0.aar",
+          "url": "logins-162.0.aar",
+          "size": 208734,
+          "sha512": "b067fe0afccd1b1f49cbeaa8b7903da6cccc4b162f7bd96d582a50ea5a9cc62ca3fe5a3ab63b72547a9dd254ff6183ce5e50f58b669268e53101029b7af616ae",
+          "sha256": "0e46132ffb663a6476cb080af2d52a8d6feabc0f4de90571481b77d88c5d1927",
+          "sha1": "113c0c4f2c07f4b849871b7fa8657b2b8e37ead5",
+          "md5": "d33fddf5a79922fd4d5f15c5b6866b89"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "logins-162.0-sources.jar",
+          "url": "logins-162.0-sources.jar",
+          "size": 27643,
+          "sha512": "a84c5ca11a506d3ce4ab2dd3d58d5b710e2a47ccf3326f8688930971785e3a57d5c914c605a2abbf0fa894287fc401028b9ac003ae43ca0b0997817a44fe8ce1",
+          "sha256": "16021c16ecc20578a0e5109dc964c31e4d88a3020b989e9b876370c109b8c6b0",
+          "sha1": "7951a180a7e05b7e54832b0bc587e19bfc1267a8",
+          "md5": "d3aef71449f29d4d1c28b59597cd3295"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+<variant
+    name="release"
+    package="org.mozilla.geckoview"
+    minSdkVersion="26"
+    targetSdkVersion="37.0"
+    mergedManifest="/root/fdroid/build/srclib/MozFennec/obj/gradle/build/mobile/android/geckoview/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml"
+    manifestMergeReport="/root/fdroid/build/srclib/MozFennec/obj/gradle/build/mobile/android/geckoview/outputs/logs/manifest-merger-release-report.txt"
+    proguardFiles="/root/fdroid/build/srclib/MozFennec/obj/gradle/build/mobile/android/geckoview/intermediates/default_proguard_files/global/proguard-android-optimize.txt-9.5.1"
+    consumerProguardFiles="proguard-rules.txt"
+    partialResultsDir="/root/fdroid/build/srclib/MozFennec/obj/gradle/build/mobile/android/geckoview/intermediates/lint_vital_partial_results/release/lintVitalAnalyzeRelease/out">
+  <buildFeatures/>
+  <sourceProviders>
+    <sourceProvider
+        manifests="src/main/AndroidManifest.xml:/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml"
+        javaDirectories="src/main/java:/root/fdroid/build/srclib/MozFennec/dom/media/systemservices/android_video_capture/java/src:/root/fdroid/build/srclib/MozFennec/third_party/libwebrtc/sdk/android/api:/root/fdroid/build/srclib/MozFennec/third_party/libwebrtc/sdk/android/src:/root/fdroid/build/srclib/MozFennec/third_party/libwebrtc/rtc_base/java:/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/java:src/release/java:src/main/kotlin:src/release/kotlin"
+        resDirectories="src/main/res:src/release/res"
+        assetsDirectories="src/main/assets:/root/fdroid/build/srclib/MozFennec/obj/dist/geckoview/assets:src/release/assets"
+        keepRulesDirectories="src/main/keepRules:src/release/keepRules"
+        aarKeepRulesDirectories="src/main/aarKeepRules:src/release/aarKeepRules"/>
+  </sourceProviders>
+  <testSourceProviders>
+  </testSourceProviders>
+  <testFixturesSourceProviders>
+  </testFixturesSourceProviders>
+  <artifact
+      classOutputs="/root/fdroid/build/srclib/MozFennec/obj/gradle/build/mobile/android/geckoview/intermediates/javac/release/compileReleaseJavaWithJavac/classes:/root/fdroid/build/srclib/MozFennec/obj/gradle/build/mobile/android/geckoview/intermediates/built_in_kotlinc/release/compileReleaseKotlin/classes:/root/fdroid/build/srclib/MozFennec/obj/gradle/build/mobile/android/geckoview/intermediates/compile_r_class_jar/release/generateReleaseRFile/R.jar"
+      type="MAIN"
+      applicationId="org.mozilla.geckoview"
+      generatedSourceFolders="/root/fdroid/build/srclib/MozFennec/obj/gradle/build/mobile/android/geckoview/generated/ap_generated_sources/release/out:/root/fdroid/build/srclib/MozFennec/obj/gradle/build/mobile/android/geckoview/generated/aidl_source_output_dir/release/out:/root/fdroid/build/srclib/MozFennec/obj/gradle/build/mobile/android/geckoview/generated/source/buildConfig/release"
+      desugaredMethodsFiles="/root/.gradle/caches/9.9.1/transforms/6df4cbbda2ccd3ed071d552da0b2d36f/transformed/D8BackportedDesugaredMethods.txt">
+  </artifact>
+</variant>

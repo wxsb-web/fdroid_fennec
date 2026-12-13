@@ -1,0 +1,131 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.mozilla.appservices",
+    "module": "tracing",
+    "version": "162.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "tracing-162.0.aar",
+          "url": "tracing-162.0.aar",
+          "size": 101620,
+          "sha512": "69f7798b3fb5548ed9e3b959ac0817cd283e527f4605a27ab2b284466423321f421a714dca2d649dd7cca6a61b52e1b92c93a50cc65078f80f7c83035daf001b",
+          "sha256": "faa4afddaa9cbd56bc77ecd46af990c49bdb260c71533531ea697cf82eff76d3",
+          "sha1": "955d41023e7910b53e39f6ec5ec62096907bc132",
+          "md5": "3c839adb808408a1491e8aaa7e50525d"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.java.dev.jna",
+          "module": "jna",
+          "version": {
+            "requires": "5.19.1"
+          },
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "jna",
+              "type": "aar",
+              "extension": "aar"
+            }
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "tracing-162.0.aar",
+          "url": "tracing-162.0.aar",
+          "size": 101620,
+          "sha512": "69f7798b3fb5548ed9e3b959ac0817cd283e527f4605a27ab2b284466423321f421a714dca2d649dd7cca6a61b52e1b92c93a50cc65078f80f7c83035daf001b",
+          "sha256": "faa4afddaa9cbd56bc77ecd46af990c49bdb260c71533531ea697cf82eff76d3",
+          "sha1": "955d41023e7910b53e39f6ec5ec62096907bc132",
+          "md5": "3c839adb808408a1491e8aaa7e50525d"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "tracing-162.0-sources.jar",
+          "url": "tracing-162.0-sources.jar",
+          "size": 11680,
+          "sha512": "299e6b35b0550442e2348b8b983da134a44aee4336e67b1891c6e3bd64df9c2abee4c75e0143f66961025a82d732a5b4c4b2704efe26cfa62622e0f5855d7f3f",
+          "sha256": "e7bb4bdfe966d4c788189b3f355722cbfc4c8ab4d496a60bb8d56d17ecc782f1",
+          "sha1": "0bba261fd004fd1d9e6ebfc4a4aa9b29edd2e578",
+          "md5": "4796192ac6dc61e8ccf95d84c2de3061"
+        }
+      ]
+    }
+  ]
+}

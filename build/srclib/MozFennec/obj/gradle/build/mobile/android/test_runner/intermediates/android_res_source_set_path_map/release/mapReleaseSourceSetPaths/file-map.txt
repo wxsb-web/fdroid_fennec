@@ -1,0 +1,8 @@
+org.mozilla.geckoview.test_runner-main-0 /root/fdroid/build/srclib/MozFennec/mobile/android/test_runner/src/main/res
+org.mozilla.geckoview.test_runner-release-1 /root/fdroid/build/srclib/MozFennec/mobile/android/test_runner/src/release/res
+org.mozilla.geckoview.test_runner-pngs-2 /root/fdroid/build/srclib/MozFennec/obj/gradle/build/mobile/android/test_runner/generated/res/pngs/release
+org.mozilla.geckoview.test_runner-updated_navigation_xml-3 /root/fdroid/build/srclib/MozFennec/obj/gradle/build/mobile/android/test_runner/generated/updated_navigation_xml/release
+org.mozilla.geckoview.test_runner-packageReleaseResources-4 /root/fdroid/build/srclib/MozFennec/obj/gradle/build/mobile/android/test_runner/intermediates/incremental/release/packageReleaseResources/merged.dir
+org.mozilla.geckoview.test_runner-packageReleaseResources-5 /root/fdroid/build/srclib/MozFennec/obj/gradle/build/mobile/android/test_runner/intermediates/incremental/release/packageReleaseResources/stripped.dir
+org.mozilla.geckoview.test_runner-release-6 /root/fdroid/build/srclib/MozFennec/obj/gradle/build/mobile/android/test_runner/intermediates/merged_res/release/mergeReleaseResources
+gradleHome-0 /root/.gradle

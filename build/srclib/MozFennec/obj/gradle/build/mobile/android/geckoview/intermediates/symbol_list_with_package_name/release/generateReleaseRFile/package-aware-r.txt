@@ -1,0 +1,2 @@
+org.mozilla.geckoview
+drawable ic_generic_file

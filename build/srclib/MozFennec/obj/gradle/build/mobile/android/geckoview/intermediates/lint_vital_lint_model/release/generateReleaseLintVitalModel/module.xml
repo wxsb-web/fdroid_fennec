@@ -1,0 +1,21 @@
+<lint-module
+    format="1"
+    dir="/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview"
+    name=":geckoview"
+    type="LIBRARY"
+    maven="org.mozilla.geckoview:geckoview:162.0.20261213102506-SNAPSHOT"
+    agpVersion="9.5.1"
+    buildFolder="/root/fdroid/build/srclib/MozFennec/obj/gradle/build/mobile/android/geckoview"
+    bootClassPath="/root/fdroid/sdk/platforms/android-37.2/android.jar:/root/fdroid/sdk/platforms/android-37.2/optional/android.test.mock.jar:/root/fdroid/sdk/platforms/android-37.2/optional/android.test.base.jar:/root/fdroid/sdk/platforms/android-37.2/optional/android.test.runner.jar:/root/fdroid/sdk/build-tools/37.0.0/core-lambda-stubs.jar"
+    javaSourceLevel="17"
+    compileTarget="android-37.2"
+    neverShrinking="true"
+    highlightGradualR8Api="false">
+  <lintOptions
+      lintConfig="lint.xml"
+      absolutePaths="true"
+      warningsAsErrors="true"
+      checkReleaseBuilds="true"
+      explainIssues="true"/>
+  <variant name="release"/>
+</lint-module>

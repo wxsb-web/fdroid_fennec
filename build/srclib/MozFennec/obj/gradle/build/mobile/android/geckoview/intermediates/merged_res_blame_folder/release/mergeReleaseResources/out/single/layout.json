@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "org.mozilla.geckoview-release-19:/layout/notification_template_part_time.xml",
+        "source": "org.mozilla.geckoview-core-1.19.1-8:/layout/notification_template_part_time.xml"
+    },
+    {
+        "merged": "org.mozilla.geckoview-release-19:/layout/custom_dialog.xml",
+        "source": "org.mozilla.geckoview-core-1.19.1-8:/layout/custom_dialog.xml"
+    },
+    {
+        "merged": "org.mozilla.geckoview-release-19:/layout/notification_template_custom_big.xml",
+        "source": "org.mozilla.geckoview-core-1.19.1-8:/layout/notification_template_custom_big.xml"
+    },
+    {
+        "merged": "org.mozilla.geckoview-release-19:/layout/ime_base_split_test_activity.xml",
+        "source": "org.mozilla.geckoview-core-1.19.1-8:/layout/ime_base_split_test_activity.xml"
+    },
+    {
+        "merged": "org.mozilla.geckoview-release-19:/layout/notification_template_icon_group.xml",
+        "source": "org.mozilla.geckoview-core-1.19.1-8:/layout/notification_template_icon_group.xml"
+    },
+    {
+        "merged": "org.mozilla.geckoview-release-19:/layout/notification_action.xml",
+        "source": "org.mozilla.geckoview-core-1.19.1-8:/layout/notification_action.xml"
+    },
+    {
+        "merged": "org.mozilla.geckoview-release-19:/layout/ime_secondary_split_test_activity.xml",
+        "source": "org.mozilla.geckoview-core-1.19.1-8:/layout/ime_secondary_split_test_activity.xml"
+    },
+    {
+        "merged": "org.mozilla.geckoview-release-19:/layout/notification_action_tombstone.xml",
+        "source": "org.mozilla.geckoview-core-1.19.1-8:/layout/notification_action_tombstone.xml"
+    },
+    {
+        "merged": "org.mozilla.geckoview-release-19:/layout/notification_template_part_chronometer.xml",
+        "source": "org.mozilla.geckoview-core-1.19.1-8:/layout/notification_template_part_chronometer.xml"
+    }
+]

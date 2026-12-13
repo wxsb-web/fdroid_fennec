@@ -1,0 +1,16 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /root/fdroid/build/srclib/MozFennec/third_party/application-services/components/autofill/android/src/main/AndroidManifest.xml:5:1-71
+INJECTED from /root/fdroid/build/srclib/MozFennec/third_party/application-services/components/autofill/android/src/main/AndroidManifest.xml:5:1-71
+	package
+		INJECTED from /root/fdroid/build/srclib/MozFennec/third_party/application-services/components/autofill/android/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /root/fdroid/build/srclib/MozFennec/third_party/application-services/components/autofill/android/src/main/AndroidManifest.xml:5:11-69
+uses-sdk
+INJECTED from /root/fdroid/build/srclib/MozFennec/third_party/application-services/components/autofill/android/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /root/fdroid/build/srclib/MozFennec/third_party/application-services/components/autofill/android/src/main/AndroidManifest.xml
+INJECTED from /root/fdroid/build/srclib/MozFennec/third_party/application-services/components/autofill/android/src/main/AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from /root/fdroid/build/srclib/MozFennec/third_party/application-services/components/autofill/android/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /root/fdroid/build/srclib/MozFennec/third_party/application-services/components/autofill/android/src/main/AndroidManifest.xml

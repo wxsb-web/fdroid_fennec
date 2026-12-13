@@ -1,0 +1,1289 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<!--
+3 This Source Code Form is subject to the terms of the Mozilla Public
+4   - License, v. 2.0. If a copy of the MPL was not distributed with this
+5   - file, You can obtain one at http://mozilla.org/MPL/2.0/.
+6-->
+7<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+8    xmlns:tools="http://schemas.android.com/tools"
+9    package="org.mozilla.geckoview" >
+10
+11    <uses-sdk android:minSdkVersion="26" />
+11-->INJECTED
+11-->INJECTED
+12
+13    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+13-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:9:5-78
+13-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:9:22-76
+14    <uses-permission android:name="android.permission.INTERNET" />
+14-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:10:5-66
+14-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:10:22-64
+15    <uses-permission android:name="android.permission.WAKE_LOCK" />
+15-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:11:5-67
+15-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:11:22-65
+16    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+16-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:12:5-80
+16-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:12:22-77
+17
+18    <uses-feature
+18-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:14:5-16:39
+19        android:name="android.hardware.location"
+19-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:15:13-53
+20        android:required="false" />
+20-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:16:13-37
+21    <uses-feature
+21-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:17:5-19:39
+22        android:name="android.hardware.location.gps"
+22-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:18:13-57
+23        android:required="false" />
+23-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:19:13-37
+24    <uses-feature
+24-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:20:5-22:39
+25        android:name="android.hardware.touchscreen"
+25-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:21:13-56
+26        android:required="false" />
+26-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:22:13-37
+27    <uses-feature
+27-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:23:5-25:39
+28        android:name="android.hardware.camera"
+28-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:24:13-51
+29        android:required="false" />
+29-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:25:13-37
+30    <uses-feature
+30-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:26:5-28:39
+31        android:name="android.hardware.camera.autofocus"
+31-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:27:13-61
+32        android:required="false" />
+32-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:28:13-37
+33    <uses-feature
+33-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:30:5-32:39
+34        android:name="android.hardware.audio.low_latency"
+34-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:31:13-62
+35        android:required="false" />
+35-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:32:13-37
+36    <uses-feature
+36-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:33:5-35:39
+37        android:name="android.hardware.microphone"
+37-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:34:13-55
+38        android:required="false" />
+38-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:35:13-37
+39    <uses-feature
+39-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:36:5-38:39
+40        android:name="android.hardware.camera.any"
+40-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:37:13-55
+41        android:required="false" /> <!-- GeckoView requires OpenGL ES 2.0 -->
+41-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:38:13-37
+42    <uses-feature
+42-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:41:5-43:38
+43        android:glEsVersion="0x00020000"
+43-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:42:13-45
+44        android:required="true" /> <!-- Needed for PackageManager.queryIntentActivities(Intent.ACTION_VIEW, ...) -->
+44-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:43:13-36
+45    <queries>
+45-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:46:5-52:15
+46        <intent>
+46-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:47:9-51:18
+47            <action android:name="android.intent.action.VIEW" />
+47-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:48:13-65
+47-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:48:21-62
+48
+49            <category android:name="android.intent.category.DEFAULT" />
+49-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:49:13-72
+49-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:49:23-69
+50
+51            <data android:mimeType="*/*" />
+51-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:50:13-44
+51-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:50:19-41
+52        </intent>
+53    </queries>
+54
+55    <application
+55-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:54:5-67:19
+56        android:zygotePreloadName="org.mozilla.gecko.process.ZygotePreload"
+56-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:15:13-80
+57        tools:targetApi="q" >
+57-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:16:13-32
+58        <service
+58-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:17:9-24:19
+59            android:name="org.mozilla.gecko.crashhelper.CrashHelper"
+59-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:18:17-73
+60            android:enabled="true"
+60-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:19:17-39
+61            android:exported="false"
+61-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:20:17-41
+62            android:isolatedProcess="false"
+62-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:21:17-48
+63            android:process=":crashhelper_disable_art_image_"
+63-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:22:17-66
+64            android:stopWithTask="true" >
+64-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:23:17-44
+65        </service>
+66        <service
+66-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:25:9-31:19
+67            android:name="org.mozilla.gecko.media.MediaManager"
+67-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:26:17-68
+68            android:enabled="true"
+68-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:27:17-39
+69            android:exported="false"
+69-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:28:17-41
+70            android:isolatedProcess="false"
+70-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:29:17-48
+71            android:process=":media" >
+71-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:30:17-41
+72        </service>
+73        <service
+73-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:32:9-38:19
+74            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$gmplugin"
+74-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:33:17-92
+75            android:enabled="true"
+75-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:34:17-39
+76            android:exported="false"
+76-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:35:17-41
+77            android:isolatedProcess="false"
+77-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:36:17-48
+78            android:process=":gmplugin_disable_art_image_" >
+78-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:37:17-63
+79        </service>
+80        <service
+80-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:39:9-45:19
+81            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$isolatedGmplugin"
+81-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:40:17-100
+82            android:enabled="true"
+82-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:41:17-39
+83            android:exported="false"
+83-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:42:17-41
+84            android:isolatedProcess="true"
+84-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:43:17-47
+85            android:process=":isolatedGmplugin_disable_art_image_" >
+85-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:44:17-71
+86        </service>
+87        <service
+87-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:46:9-52:19
+88            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$gpu"
+88-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:47:17-87
+89            android:enabled="true"
+89-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:48:17-39
+90            android:exported="false"
+90-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:49:17-41
+91            android:isolatedProcess="false"
+91-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:50:17-48
+92            android:process=":gpu_disable_art_image_" >
+92-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:51:17-58
+93        </service>
+94        <service
+94-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:53:9-59:19
+95            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$rdd"
+95-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:54:17-87
+96            android:enabled="true"
+96-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:55:17-39
+97            android:exported="false"
+97-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:56:17-41
+98            android:isolatedProcess="false"
+98-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:57:17-48
+99            android:process=":rdd_disable_art_image_" >
+99-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:58:17-58
+100        </service>
+101        <service
+101-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:60:9-66:19
+102            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$utility"
+102-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:61:17-91
+103            android:enabled="true"
+103-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:62:17-39
+104            android:exported="false"
+104-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:63:17-41
+105            android:isolatedProcess="false"
+105-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:64:17-48
+106            android:process=":utility_disable_art_image_" >
+106-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:65:17-62
+107        </service>
+108        <service
+108-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:67:9-73:19
+109            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$ipdlunittest"
+109-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:68:17-96
+110            android:enabled="true"
+110-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:69:17-39
+111            android:exported="false"
+111-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:70:17-41
+112            android:isolatedProcess="false"
+112-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:71:17-48
+113            android:process=":ipdlunittest_disable_art_image_" >
+113-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:72:17-67
+114        </service>
+115        <service
+115-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:75:9-81:19
+116            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$tab0"
+116-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:76:17-88
+117            android:enabled="true"
+117-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:77:17-39
+118            android:exported="false"
+118-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:78:17-41
+119            android:isolatedProcess="false"
+119-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:79:17-48
+120            android:process=":sandboxed_tab_disable_art_image_0" >
+120-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:80:17-69
+121        </service>
+122        <service
+122-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:82:9-88:19
+123            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$isolatedTab0"
+123-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:83:17-96
+124            android:enabled="true"
+124-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:84:17-39
+125            android:exported="false"
+125-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:85:17-41
+126            android:isolatedProcess="true"
+126-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:86:17-47
+127            android:process=":isolatedTab_disable_art_image_0" >
+127-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:87:17-67
+128        </service>
+129        <service
+129-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:90:9-96:19
+130            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$tab1"
+130-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:91:17-88
+131            android:enabled="true"
+131-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:92:17-39
+132            android:exported="false"
+132-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:93:17-41
+133            android:isolatedProcess="false"
+133-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:94:17-48
+134            android:process=":sandboxed_tab_disable_art_image_1" >
+134-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:95:17-69
+135        </service>
+136        <service
+136-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:97:9-103:19
+137            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$isolatedTab1"
+137-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:98:17-96
+138            android:enabled="true"
+138-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:99:17-39
+139            android:exported="false"
+139-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:100:17-41
+140            android:isolatedProcess="true"
+140-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:101:17-47
+141            android:process=":isolatedTab_disable_art_image_1" >
+141-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:102:17-67
+142        </service>
+143        <service
+143-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:105:9-111:19
+144            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$tab2"
+144-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:106:17-88
+145            android:enabled="true"
+145-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:107:17-39
+146            android:exported="false"
+146-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:108:17-41
+147            android:isolatedProcess="false"
+147-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:109:17-48
+148            android:process=":sandboxed_tab_disable_art_image_2" >
+148-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:110:17-69
+149        </service>
+150        <service
+150-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:112:9-118:19
+151            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$isolatedTab2"
+151-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:113:17-96
+152            android:enabled="true"
+152-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:114:17-39
+153            android:exported="false"
+153-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:115:17-41
+154            android:isolatedProcess="true"
+154-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:116:17-47
+155            android:process=":isolatedTab_disable_art_image_2" >
+155-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:117:17-67
+156        </service>
+157        <service
+157-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:120:9-126:19
+158            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$tab3"
+158-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:121:17-88
+159            android:enabled="true"
+159-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:122:17-39
+160            android:exported="false"
+160-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:123:17-41
+161            android:isolatedProcess="false"
+161-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:124:17-48
+162            android:process=":sandboxed_tab_disable_art_image_3" >
+162-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:125:17-69
+163        </service>
+164        <service
+164-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:127:9-133:19
+165            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$isolatedTab3"
+165-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:128:17-96
+166            android:enabled="true"
+166-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:129:17-39
+167            android:exported="false"
+167-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:130:17-41
+168            android:isolatedProcess="true"
+168-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:131:17-47
+169            android:process=":isolatedTab_disable_art_image_3" >
+169-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:132:17-67
+170        </service>
+171        <service
+171-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:135:9-141:19
+172            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$tab4"
+172-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:136:17-88
+173            android:enabled="true"
+173-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:137:17-39
+174            android:exported="false"
+174-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:138:17-41
+175            android:isolatedProcess="false"
+175-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:139:17-48
+176            android:process=":sandboxed_tab_disable_art_image_4" >
+176-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:140:17-69
+177        </service>
+178        <service
+178-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:142:9-148:19
+179            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$isolatedTab4"
+179-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:143:17-96
+180            android:enabled="true"
+180-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:144:17-39
+181            android:exported="false"
+181-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:145:17-41
+182            android:isolatedProcess="true"
+182-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:146:17-47
+183            android:process=":isolatedTab_disable_art_image_4" >
+183-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:147:17-67
+184        </service>
+185        <service
+185-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:150:9-156:19
+186            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$tab5"
+186-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:151:17-88
+187            android:enabled="true"
+187-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:152:17-39
+188            android:exported="false"
+188-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:153:17-41
+189            android:isolatedProcess="false"
+189-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:154:17-48
+190            android:process=":sandboxed_tab_disable_art_image_5" >
+190-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:155:17-69
+191        </service>
+192        <service
+192-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:157:9-163:19
+193            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$isolatedTab5"
+193-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:158:17-96
+194            android:enabled="true"
+194-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:159:17-39
+195            android:exported="false"
+195-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:160:17-41
+196            android:isolatedProcess="true"
+196-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:161:17-47
+197            android:process=":isolatedTab_disable_art_image_5" >
+197-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:162:17-67
+198        </service>
+199        <service
+199-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:165:9-171:19
+200            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$tab6"
+200-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:166:17-88
+201            android:enabled="true"
+201-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:167:17-39
+202            android:exported="false"
+202-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:168:17-41
+203            android:isolatedProcess="false"
+203-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:169:17-48
+204            android:process=":sandboxed_tab_disable_art_image_6" >
+204-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:170:17-69
+205        </service>
+206        <service
+206-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:172:9-178:19
+207            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$isolatedTab6"
+207-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:173:17-96
+208            android:enabled="true"
+208-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:174:17-39
+209            android:exported="false"
+209-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:175:17-41
+210            android:isolatedProcess="true"
+210-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:176:17-47
+211            android:process=":isolatedTab_disable_art_image_6" >
+211-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:177:17-67
+212        </service>
+213        <service
+213-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:180:9-186:19
+214            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$tab7"
+214-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:181:17-88
+215            android:enabled="true"
+215-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:182:17-39
+216            android:exported="false"
+216-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:183:17-41
+217            android:isolatedProcess="false"
+217-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:184:17-48
+218            android:process=":sandboxed_tab_disable_art_image_7" >
+218-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:185:17-69
+219        </service>
+220        <service
+220-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:187:9-193:19
+221            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$isolatedTab7"
+221-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:188:17-96
+222            android:enabled="true"
+222-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:189:17-39
+223            android:exported="false"
+223-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:190:17-41
+224            android:isolatedProcess="true"
+224-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:191:17-47
+225            android:process=":isolatedTab_disable_art_image_7" >
+225-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:192:17-67
+226        </service>
+227        <service
+227-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:195:9-201:19
+228            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$tab8"
+228-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:196:17-88
+229            android:enabled="true"
+229-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:197:17-39
+230            android:exported="false"
+230-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:198:17-41
+231            android:isolatedProcess="false"
+231-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:199:17-48
+232            android:process=":sandboxed_tab_disable_art_image_8" >
+232-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:200:17-69
+233        </service>
+234        <service
+234-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:202:9-208:19
+235            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$isolatedTab8"
+235-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:203:17-96
+236            android:enabled="true"
+236-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:204:17-39
+237            android:exported="false"
+237-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:205:17-41
+238            android:isolatedProcess="true"
+238-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:206:17-47
+239            android:process=":isolatedTab_disable_art_image_8" >
+239-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:207:17-67
+240        </service>
+241        <service
+241-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:210:9-216:19
+242            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$tab9"
+242-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:211:17-88
+243            android:enabled="true"
+243-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:212:17-39
+244            android:exported="false"
+244-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:213:17-41
+245            android:isolatedProcess="false"
+245-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:214:17-48
+246            android:process=":sandboxed_tab_disable_art_image_9" >
+246-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:215:17-69
+247        </service>
+248        <service
+248-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:217:9-223:19
+249            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$isolatedTab9"
+249-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:218:17-96
+250            android:enabled="true"
+250-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:219:17-39
+251            android:exported="false"
+251-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:220:17-41
+252            android:isolatedProcess="true"
+252-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:221:17-47
+253            android:process=":isolatedTab_disable_art_image_9" >
+253-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:222:17-67
+254        </service>
+255        <service
+255-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:225:9-231:19
+256            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$tab10"
+256-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:226:17-89
+257            android:enabled="true"
+257-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:227:17-39
+258            android:exported="false"
+258-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:228:17-41
+259            android:isolatedProcess="false"
+259-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:229:17-48
+260            android:process=":sandboxed_tab_disable_art_image_10" >
+260-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:230:17-70
+261        </service>
+262        <service
+262-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:232:9-238:19
+263            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$isolatedTab10"
+263-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:233:17-97
+264            android:enabled="true"
+264-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:234:17-39
+265            android:exported="false"
+265-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:235:17-41
+266            android:isolatedProcess="true"
+266-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:236:17-47
+267            android:process=":isolatedTab_disable_art_image_10" >
+267-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:237:17-68
+268        </service>
+269        <service
+269-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:240:9-246:19
+270            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$tab11"
+270-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:241:17-89
+271            android:enabled="true"
+271-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:242:17-39
+272            android:exported="false"
+272-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:243:17-41
+273            android:isolatedProcess="false"
+273-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:244:17-48
+274            android:process=":sandboxed_tab_disable_art_image_11" >
+274-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:245:17-70
+275        </service>
+276        <service
+276-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:247:9-253:19
+277            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$isolatedTab11"
+277-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:248:17-97
+278            android:enabled="true"
+278-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:249:17-39
+279            android:exported="false"
+279-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:250:17-41
+280            android:isolatedProcess="true"
+280-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:251:17-47
+281            android:process=":isolatedTab_disable_art_image_11" >
+281-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:252:17-68
+282        </service>
+283        <service
+283-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:255:9-261:19
+284            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$tab12"
+284-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:256:17-89
+285            android:enabled="true"
+285-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:257:17-39
+286            android:exported="false"
+286-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:258:17-41
+287            android:isolatedProcess="false"
+287-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:259:17-48
+288            android:process=":sandboxed_tab_disable_art_image_12" >
+288-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:260:17-70
+289        </service>
+290        <service
+290-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:262:9-268:19
+291            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$isolatedTab12"
+291-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:263:17-97
+292            android:enabled="true"
+292-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:264:17-39
+293            android:exported="false"
+293-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:265:17-41
+294            android:isolatedProcess="true"
+294-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:266:17-47
+295            android:process=":isolatedTab_disable_art_image_12" >
+295-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:267:17-68
+296        </service>
+297        <service
+297-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:270:9-276:19
+298            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$tab13"
+298-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:271:17-89
+299            android:enabled="true"
+299-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:272:17-39
+300            android:exported="false"
+300-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:273:17-41
+301            android:isolatedProcess="false"
+301-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:274:17-48
+302            android:process=":sandboxed_tab_disable_art_image_13" >
+302-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:275:17-70
+303        </service>
+304        <service
+304-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:277:9-283:19
+305            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$isolatedTab13"
+305-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:278:17-97
+306            android:enabled="true"
+306-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:279:17-39
+307            android:exported="false"
+307-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:280:17-41
+308            android:isolatedProcess="true"
+308-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:281:17-47
+309            android:process=":isolatedTab_disable_art_image_13" >
+309-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:282:17-68
+310        </service>
+311        <service
+311-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:285:9-291:19
+312            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$tab14"
+312-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:286:17-89
+313            android:enabled="true"
+313-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:287:17-39
+314            android:exported="false"
+314-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:288:17-41
+315            android:isolatedProcess="false"
+315-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:289:17-48
+316            android:process=":sandboxed_tab_disable_art_image_14" >
+316-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:290:17-70
+317        </service>
+318        <service
+318-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:292:9-298:19
+319            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$isolatedTab14"
+319-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:293:17-97
+320            android:enabled="true"
+320-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:294:17-39
+321            android:exported="false"
+321-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:295:17-41
+322            android:isolatedProcess="true"
+322-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:296:17-47
+323            android:process=":isolatedTab_disable_art_image_14" >
+323-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:297:17-68
+324        </service>
+325        <service
+325-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:300:9-306:19
+326            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$tab15"
+326-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:301:17-89
+327            android:enabled="true"
+327-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:302:17-39
+328            android:exported="false"
+328-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:303:17-41
+329            android:isolatedProcess="false"
+329-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:304:17-48
+330            android:process=":sandboxed_tab_disable_art_image_15" >
+330-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:305:17-70
+331        </service>
+332        <service
+332-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:307:9-313:19
+333            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$isolatedTab15"
+333-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:308:17-97
+334            android:enabled="true"
+334-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:309:17-39
+335            android:exported="false"
+335-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:310:17-41
+336            android:isolatedProcess="true"
+336-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:311:17-47
+337            android:process=":isolatedTab_disable_art_image_15" >
+337-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:312:17-68
+338        </service>
+339        <service
+339-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:315:9-321:19
+340            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$tab16"
+340-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:316:17-89
+341            android:enabled="true"
+341-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:317:17-39
+342            android:exported="false"
+342-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:318:17-41
+343            android:isolatedProcess="false"
+343-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:319:17-48
+344            android:process=":sandboxed_tab_disable_art_image_16" >
+344-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:320:17-70
+345        </service>
+346        <service
+346-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:322:9-328:19
+347            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$isolatedTab16"
+347-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:323:17-97
+348            android:enabled="true"
+348-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:324:17-39
+349            android:exported="false"
+349-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:325:17-41
+350            android:isolatedProcess="true"
+350-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:326:17-47
+351            android:process=":isolatedTab_disable_art_image_16" >
+351-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:327:17-68
+352        </service>
+353        <service
+353-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:330:9-336:19
+354            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$tab17"
+354-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:331:17-89
+355            android:enabled="true"
+355-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:332:17-39
+356            android:exported="false"
+356-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:333:17-41
+357            android:isolatedProcess="false"
+357-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:334:17-48
+358            android:process=":sandboxed_tab_disable_art_image_17" >
+358-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:335:17-70
+359        </service>
+360        <service
+360-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:337:9-343:19
+361            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$isolatedTab17"
+361-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:338:17-97
+362            android:enabled="true"
+362-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:339:17-39
+363            android:exported="false"
+363-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:340:17-41
+364            android:isolatedProcess="true"
+364-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:341:17-47
+365            android:process=":isolatedTab_disable_art_image_17" >
+365-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:342:17-68
+366        </service>
+367        <service
+367-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:345:9-351:19
+368            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$tab18"
+368-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:346:17-89
+369            android:enabled="true"
+369-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:347:17-39
+370            android:exported="false"
+370-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:348:17-41
+371            android:isolatedProcess="false"
+371-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:349:17-48
+372            android:process=":sandboxed_tab_disable_art_image_18" >
+372-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:350:17-70
+373        </service>
+374        <service
+374-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:352:9-358:19
+375            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$isolatedTab18"
+375-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:353:17-97
+376            android:enabled="true"
+376-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:354:17-39
+377            android:exported="false"
+377-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:355:17-41
+378            android:isolatedProcess="true"
+378-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:356:17-47
+379            android:process=":isolatedTab_disable_art_image_18" >
+379-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:357:17-68
+380        </service>
+381        <service
+381-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:360:9-366:19
+382            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$tab19"
+382-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:361:17-89
+383            android:enabled="true"
+383-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:362:17-39
+384            android:exported="false"
+384-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:363:17-41
+385            android:isolatedProcess="false"
+385-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:364:17-48
+386            android:process=":sandboxed_tab_disable_art_image_19" >
+386-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:365:17-70
+387        </service>
+388        <service
+388-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:367:9-373:19
+389            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$isolatedTab19"
+389-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:368:17-97
+390            android:enabled="true"
+390-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:369:17-39
+391            android:exported="false"
+391-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:370:17-41
+392            android:isolatedProcess="true"
+392-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:371:17-47
+393            android:process=":isolatedTab_disable_art_image_19" >
+393-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:372:17-68
+394        </service>
+395        <service
+395-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:375:9-381:19
+396            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$tab20"
+396-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:376:17-89
+397            android:enabled="true"
+397-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:377:17-39
+398            android:exported="false"
+398-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:378:17-41
+399            android:isolatedProcess="false"
+399-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:379:17-48
+400            android:process=":sandboxed_tab_disable_art_image_20" >
+400-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:380:17-70
+401        </service>
+402        <service
+402-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:382:9-388:19
+403            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$isolatedTab20"
+403-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:383:17-97
+404            android:enabled="true"
+404-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:384:17-39
+405            android:exported="false"
+405-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:385:17-41
+406            android:isolatedProcess="true"
+406-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:386:17-47
+407            android:process=":isolatedTab_disable_art_image_20" >
+407-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:387:17-68
+408        </service>
+409        <service
+409-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:390:9-396:19
+410            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$tab21"
+410-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:391:17-89
+411            android:enabled="true"
+411-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:392:17-39
+412            android:exported="false"
+412-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:393:17-41
+413            android:isolatedProcess="false"
+413-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:394:17-48
+414            android:process=":sandboxed_tab_disable_art_image_21" >
+414-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:395:17-70
+415        </service>
+416        <service
+416-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:397:9-403:19
+417            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$isolatedTab21"
+417-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:398:17-97
+418            android:enabled="true"
+418-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:399:17-39
+419            android:exported="false"
+419-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:400:17-41
+420            android:isolatedProcess="true"
+420-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:401:17-47
+421            android:process=":isolatedTab_disable_art_image_21" >
+421-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:402:17-68
+422        </service>
+423        <service
+423-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:405:9-411:19
+424            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$tab22"
+424-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:406:17-89
+425            android:enabled="true"
+425-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:407:17-39
+426            android:exported="false"
+426-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:408:17-41
+427            android:isolatedProcess="false"
+427-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:409:17-48
+428            android:process=":sandboxed_tab_disable_art_image_22" >
+428-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:410:17-70
+429        </service>
+430        <service
+430-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:412:9-418:19
+431            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$isolatedTab22"
+431-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:413:17-97
+432            android:enabled="true"
+432-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:414:17-39
+433            android:exported="false"
+433-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:415:17-41
+434            android:isolatedProcess="true"
+434-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:416:17-47
+435            android:process=":isolatedTab_disable_art_image_22" >
+435-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:417:17-68
+436        </service>
+437        <service
+437-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:420:9-426:19
+438            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$tab23"
+438-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:421:17-89
+439            android:enabled="true"
+439-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:422:17-39
+440            android:exported="false"
+440-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:423:17-41
+441            android:isolatedProcess="false"
+441-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:424:17-48
+442            android:process=":sandboxed_tab_disable_art_image_23" >
+442-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:425:17-70
+443        </service>
+444        <service
+444-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:427:9-433:19
+445            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$isolatedTab23"
+445-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:428:17-97
+446            android:enabled="true"
+446-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:429:17-39
+447            android:exported="false"
+447-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:430:17-41
+448            android:isolatedProcess="true"
+448-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:431:17-47
+449            android:process=":isolatedTab_disable_art_image_23" >
+449-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:432:17-68
+450        </service>
+451        <service
+451-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:435:9-441:19
+452            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$tab24"
+452-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:436:17-89
+453            android:enabled="true"
+453-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:437:17-39
+454            android:exported="false"
+454-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:438:17-41
+455            android:isolatedProcess="false"
+455-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:439:17-48
+456            android:process=":sandboxed_tab_disable_art_image_24" >
+456-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:440:17-70
+457        </service>
+458        <service
+458-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:442:9-448:19
+459            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$isolatedTab24"
+459-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:443:17-97
+460            android:enabled="true"
+460-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:444:17-39
+461            android:exported="false"
+461-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:445:17-41
+462            android:isolatedProcess="true"
+462-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:446:17-47
+463            android:process=":isolatedTab_disable_art_image_24" >
+463-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:447:17-68
+464        </service>
+465        <service
+465-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:450:9-456:19
+466            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$tab25"
+466-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:451:17-89
+467            android:enabled="true"
+467-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:452:17-39
+468            android:exported="false"
+468-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:453:17-41
+469            android:isolatedProcess="false"
+469-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:454:17-48
+470            android:process=":sandboxed_tab_disable_art_image_25" >
+470-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:455:17-70
+471        </service>
+472        <service
+472-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:457:9-463:19
+473            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$isolatedTab25"
+473-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:458:17-97
+474            android:enabled="true"
+474-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:459:17-39
+475            android:exported="false"
+475-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:460:17-41
+476            android:isolatedProcess="true"
+476-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:461:17-47
+477            android:process=":isolatedTab_disable_art_image_25" >
+477-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:462:17-68
+478        </service>
+479        <service
+479-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:465:9-471:19
+480            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$tab26"
+480-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:466:17-89
+481            android:enabled="true"
+481-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:467:17-39
+482            android:exported="false"
+482-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:468:17-41
+483            android:isolatedProcess="false"
+483-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:469:17-48
+484            android:process=":sandboxed_tab_disable_art_image_26" >
+484-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:470:17-70
+485        </service>
+486        <service
+486-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:472:9-478:19
+487            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$isolatedTab26"
+487-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:473:17-97
+488            android:enabled="true"
+488-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:474:17-39
+489            android:exported="false"
+489-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:475:17-41
+490            android:isolatedProcess="true"
+490-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:476:17-47
+491            android:process=":isolatedTab_disable_art_image_26" >
+491-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:477:17-68
+492        </service>
+493        <service
+493-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:480:9-486:19
+494            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$tab27"
+494-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:481:17-89
+495            android:enabled="true"
+495-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:482:17-39
+496            android:exported="false"
+496-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:483:17-41
+497            android:isolatedProcess="false"
+497-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:484:17-48
+498            android:process=":sandboxed_tab_disable_art_image_27" >
+498-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:485:17-70
+499        </service>
+500        <service
+500-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:487:9-493:19
+501            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$isolatedTab27"
+501-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:488:17-97
+502            android:enabled="true"
+502-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:489:17-39
+503            android:exported="false"
+503-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:490:17-41
+504            android:isolatedProcess="true"
+504-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:491:17-47
+505            android:process=":isolatedTab_disable_art_image_27" >
+505-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:492:17-68
+506        </service>
+507        <service
+507-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:495:9-501:19
+508            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$tab28"
+508-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:496:17-89
+509            android:enabled="true"
+509-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:497:17-39
+510            android:exported="false"
+510-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:498:17-41
+511            android:isolatedProcess="false"
+511-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:499:17-48
+512            android:process=":sandboxed_tab_disable_art_image_28" >
+512-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:500:17-70
+513        </service>
+514        <service
+514-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:502:9-508:19
+515            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$isolatedTab28"
+515-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:503:17-97
+516            android:enabled="true"
+516-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:504:17-39
+517            android:exported="false"
+517-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:505:17-41
+518            android:isolatedProcess="true"
+518-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:506:17-47
+519            android:process=":isolatedTab_disable_art_image_28" >
+519-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:507:17-68
+520        </service>
+521        <service
+521-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:510:9-516:19
+522            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$tab29"
+522-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:511:17-89
+523            android:enabled="true"
+523-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:512:17-39
+524            android:exported="false"
+524-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:513:17-41
+525            android:isolatedProcess="false"
+525-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:514:17-48
+526            android:process=":sandboxed_tab_disable_art_image_29" >
+526-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:515:17-70
+527        </service>
+528        <service
+528-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:517:9-523:19
+529            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$isolatedTab29"
+529-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:518:17-97
+530            android:enabled="true"
+530-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:519:17-39
+531            android:exported="false"
+531-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:520:17-41
+532            android:isolatedProcess="true"
+532-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:521:17-47
+533            android:process=":isolatedTab_disable_art_image_29" >
+533-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:522:17-68
+534        </service>
+535        <service
+535-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:525:9-531:19
+536            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$tab30"
+536-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:526:17-89
+537            android:enabled="true"
+537-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:527:17-39
+538            android:exported="false"
+538-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:528:17-41
+539            android:isolatedProcess="false"
+539-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:529:17-48
+540            android:process=":sandboxed_tab_disable_art_image_30" >
+540-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:530:17-70
+541        </service>
+542        <service
+542-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:532:9-538:19
+543            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$isolatedTab30"
+543-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:533:17-97
+544            android:enabled="true"
+544-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:534:17-39
+545            android:exported="false"
+545-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:535:17-41
+546            android:isolatedProcess="true"
+546-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:536:17-47
+547            android:process=":isolatedTab_disable_art_image_30" >
+547-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:537:17-68
+548        </service>
+549        <service
+549-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:540:9-546:19
+550            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$tab31"
+550-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:541:17-89
+551            android:enabled="true"
+551-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:542:17-39
+552            android:exported="false"
+552-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:543:17-41
+553            android:isolatedProcess="false"
+553-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:544:17-48
+554            android:process=":sandboxed_tab_disable_art_image_31" >
+554-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:545:17-70
+555        </service>
+556        <service
+556-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:547:9-553:19
+557            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$isolatedTab31"
+557-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:548:17-97
+558            android:enabled="true"
+558-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:549:17-39
+559            android:exported="false"
+559-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:550:17-41
+560            android:isolatedProcess="true"
+560-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:551:17-47
+561            android:process=":isolatedTab_disable_art_image_31" >
+561-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:552:17-68
+562        </service>
+563        <service
+563-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:555:9-561:19
+564            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$tab32"
+564-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:556:17-89
+565            android:enabled="true"
+565-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:557:17-39
+566            android:exported="false"
+566-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:558:17-41
+567            android:isolatedProcess="false"
+567-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:559:17-48
+568            android:process=":sandboxed_tab_disable_art_image_32" >
+568-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:560:17-70
+569        </service>
+570        <service
+570-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:562:9-568:19
+571            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$isolatedTab32"
+571-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:563:17-97
+572            android:enabled="true"
+572-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:564:17-39
+573            android:exported="false"
+573-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:565:17-41
+574            android:isolatedProcess="true"
+574-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:566:17-47
+575            android:process=":isolatedTab_disable_art_image_32" >
+575-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:567:17-68
+576        </service>
+577        <service
+577-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:570:9-576:19
+578            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$tab33"
+578-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:571:17-89
+579            android:enabled="true"
+579-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:572:17-39
+580            android:exported="false"
+580-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:573:17-41
+581            android:isolatedProcess="false"
+581-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:574:17-48
+582            android:process=":sandboxed_tab_disable_art_image_33" >
+582-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:575:17-70
+583        </service>
+584        <service
+584-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:577:9-583:19
+585            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$isolatedTab33"
+585-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:578:17-97
+586            android:enabled="true"
+586-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:579:17-39
+587            android:exported="false"
+587-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:580:17-41
+588            android:isolatedProcess="true"
+588-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:581:17-47
+589            android:process=":isolatedTab_disable_art_image_33" >
+589-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:582:17-68
+590        </service>
+591        <service
+591-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:585:9-591:19
+592            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$tab34"
+592-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:586:17-89
+593            android:enabled="true"
+593-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:587:17-39
+594            android:exported="false"
+594-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:588:17-41
+595            android:isolatedProcess="false"
+595-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:589:17-48
+596            android:process=":sandboxed_tab_disable_art_image_34" >
+596-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:590:17-70
+597        </service>
+598        <service
+598-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:592:9-598:19
+599            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$isolatedTab34"
+599-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:593:17-97
+600            android:enabled="true"
+600-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:594:17-39
+601            android:exported="false"
+601-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:595:17-41
+602            android:isolatedProcess="true"
+602-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:596:17-47
+603            android:process=":isolatedTab_disable_art_image_34" >
+603-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:597:17-68
+604        </service>
+605        <service
+605-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:600:9-606:19
+606            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$tab35"
+606-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:601:17-89
+607            android:enabled="true"
+607-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:602:17-39
+608            android:exported="false"
+608-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:603:17-41
+609            android:isolatedProcess="false"
+609-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:604:17-48
+610            android:process=":sandboxed_tab_disable_art_image_35" >
+610-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:605:17-70
+611        </service>
+612        <service
+612-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:607:9-613:19
+613            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$isolatedTab35"
+613-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:608:17-97
+614            android:enabled="true"
+614-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:609:17-39
+615            android:exported="false"
+615-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:610:17-41
+616            android:isolatedProcess="true"
+616-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:611:17-47
+617            android:process=":isolatedTab_disable_art_image_35" >
+617-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:612:17-68
+618        </service>
+619        <service
+619-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:615:9-621:19
+620            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$tab36"
+620-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:616:17-89
+621            android:enabled="true"
+621-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:617:17-39
+622            android:exported="false"
+622-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:618:17-41
+623            android:isolatedProcess="false"
+623-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:619:17-48
+624            android:process=":sandboxed_tab_disable_art_image_36" >
+624-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:620:17-70
+625        </service>
+626        <service
+626-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:622:9-628:19
+627            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$isolatedTab36"
+627-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:623:17-97
+628            android:enabled="true"
+628-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:624:17-39
+629            android:exported="false"
+629-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:625:17-41
+630            android:isolatedProcess="true"
+630-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:626:17-47
+631            android:process=":isolatedTab_disable_art_image_36" >
+631-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:627:17-68
+632        </service>
+633        <service
+633-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:630:9-636:19
+634            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$tab37"
+634-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:631:17-89
+635            android:enabled="true"
+635-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:632:17-39
+636            android:exported="false"
+636-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:633:17-41
+637            android:isolatedProcess="false"
+637-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:634:17-48
+638            android:process=":sandboxed_tab_disable_art_image_37" >
+638-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:635:17-70
+639        </service>
+640        <service
+640-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:637:9-643:19
+641            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$isolatedTab37"
+641-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:638:17-97
+642            android:enabled="true"
+642-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:639:17-39
+643            android:exported="false"
+643-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:640:17-41
+644            android:isolatedProcess="true"
+644-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:641:17-47
+645            android:process=":isolatedTab_disable_art_image_37" >
+645-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:642:17-68
+646        </service>
+647        <service
+647-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:645:9-651:19
+648            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$tab38"
+648-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:646:17-89
+649            android:enabled="true"
+649-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:647:17-39
+650            android:exported="false"
+650-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:648:17-41
+651            android:isolatedProcess="false"
+651-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:649:17-48
+652            android:process=":sandboxed_tab_disable_art_image_38" >
+652-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:650:17-70
+653        </service>
+654        <service
+654-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:652:9-658:19
+655            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$isolatedTab38"
+655-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:653:17-97
+656            android:enabled="true"
+656-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:654:17-39
+657            android:exported="false"
+657-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:655:17-41
+658            android:isolatedProcess="true"
+658-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:656:17-47
+659            android:process=":isolatedTab_disable_art_image_38" >
+659-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:657:17-68
+660        </service>
+661        <service
+661-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:660:9-666:19
+662            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$tab39"
+662-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:661:17-89
+663            android:enabled="true"
+663-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:662:17-39
+664            android:exported="false"
+664-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:663:17-41
+665            android:isolatedProcess="false"
+665-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:664:17-48
+666            android:process=":sandboxed_tab_disable_art_image_39" >
+666-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:665:17-70
+667        </service>
+668        <service
+668-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:667:9-673:19
+669            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$isolatedTab39"
+669-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:668:17-97
+670            android:enabled="true"
+670-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:669:17-39
+671            android:exported="false"
+671-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:670:17-41
+672            android:isolatedProcess="true"
+672-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:671:17-47
+673            android:process=":isolatedTab_disable_art_image_39" >
+673-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:672:17-68
+674        </service>
+675        <service
+675-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:675:9-682:19
+676            android:name="org.mozilla.gecko.process.GeckoChildProcessServices$zygoteTab"
+676-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:676:17-93
+677            android:enabled="true"
+677-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:677:17-39
+678            android:exported="false"
+678-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:678:17-41
+679            android:isolatedProcess="true"
+679-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:679:17-47
+680            android:process=":zygoteTab_disable_art_image_"
+680-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:681:17-64
+681            android:useAppZygote="true" >
+681-->/root/fdroid/build/srclib/MozFennec/obj/mobile/android/geckoview/src/main/AndroidManifest_overlay.xml:680:17-44
+682        </service>
+683        <!--
+684         Serves the bytes Firefox put on the system clipboard via URI-
+685             backed ClipData items. Its primary consumer is the W3C Async
+686             Clipboard API web custom format protocol, but the provider
+687             itself is MIME-agnostic. Exported so other Android apps
+688             (Chrome, etc.) can read the data Firefox copied.
+689        -->
+690        <provider
+690-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:60:9-66:20
+691            android:name="org.mozilla.gecko.GeckoClipboardContentProvider"
+691-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:61:17-79
+692            android:authorities="${applicationId}.clipboard"
+692-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:62:17-65
+693            android:exported="false"
+693-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:63:17-41
+694            android:grantUriPermissions="true"
+694-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:64:17-51
+695            tools:ignore="ExportedContentProvider" >
+695-->/root/fdroid/build/srclib/MozFennec/mobile/android/geckoview/src/main/AndroidManifest.xml:65:17-55
+696        </provider>
+697    </application>
+698
+699</manifest>

@@ -1,0 +1,70 @@
+[
+    {
+        "merged": "org.mozilla.geckoview.test_runner-release-39:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "org.mozilla.geckoview.test_runner-main-33:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "org.mozilla.geckoview.test_runner-release-39:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "org.mozilla.geckoview.test_runner-main-33:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "org.mozilla.geckoview.test_runner-release-39:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "org.mozilla.geckoview.test_runner-main-33:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "org.mozilla.geckoview.test_runner-release-39:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "org.mozilla.geckoview.test_runner-main-33:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "org.mozilla.geckoview.test_runner-release-39:/drawable-nodpi_colors_br_scaled.png.flat",
+        "source": "org.mozilla.geckoview.test_runner-main-33:/drawable-nodpi/colors_br_scaled.png"
+    },
+    {
+        "merged": "org.mozilla.geckoview.test_runner-release-39:/drawable-nodpi_colors.png.flat",
+        "source": "org.mozilla.geckoview.test_runner-main-33:/drawable-nodpi/colors.png"
+    },
+    {
+        "merged": "org.mozilla.geckoview.test_runner-release-39:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "org.mozilla.geckoview.test_runner-main-33:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "org.mozilla.geckoview.test_runner-release-39:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "org.mozilla.geckoview.test_runner-main-33:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "org.mozilla.geckoview.test_runner-release-39:/drawable-nodpi_colors_tl.png.flat",
+        "source": "org.mozilla.geckoview.test_runner-main-33:/drawable-nodpi/colors_tl.png"
+    },
+    {
+        "merged": "org.mozilla.geckoview.test_runner-release-39:/drawable-nodpi_colors_br.png.flat",
+        "source": "org.mozilla.geckoview.test_runner-main-33:/drawable-nodpi/colors_br.png"
+    },
+    {
+        "merged": "org.mozilla.geckoview.test_runner-release-39:/drawable-nodpi_colors_tl_scaled.png.flat",
+        "source": "org.mozilla.geckoview.test_runner-main-33:/drawable-nodpi/colors_tl_scaled.png"
+    },
+    {
+        "merged": "org.mozilla.geckoview.test_runner-release-39:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "org.mozilla.geckoview.test_runner-main-33:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "org.mozilla.geckoview.test_runner-release-39:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "org.mozilla.geckoview.test_runner-main-33:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "org.mozilla.geckoview.test_runner-release-39:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "org.mozilla.geckoview.test_runner-main-33:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "org.mozilla.geckoview.test_runner-release-39:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "org.mozilla.geckoview.test_runner-main-33:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "org.mozilla.geckoview.test_runner-release-39:/drawable_ic_launcher_background.xml.flat",
+        "source": "org.mozilla.geckoview.test_runner-main-33:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "org.mozilla.geckoview.test_runner-release-39:/xml_network_security_config.xml.flat",
+        "source": "org.mozilla.geckoview.test_runner-main-33:/xml/network_security_config.xml"
+    }
+]

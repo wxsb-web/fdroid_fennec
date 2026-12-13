@@ -1,0 +1,12 @@
+5
+5en-US/branding/**/*.ftl/root/fdroid/build/srclib/MozFennec/mobile/android/branding/unofficial/locales/en-US**/*.ftlen-US/branding
+5en-US/crashreporter/**/*.ftl/root/fdroid/build/srclib/MozFennec/toolkit/locales/en-US/crashreporter**/*.ftlen-US/crashreporter
+1en-US/devtools/server/actors/webconsole/commands/experimental-commands.ftl/root/fdroid/build/srclib/MozFennec/devtools/server/actors/webconsole/commands/experimental-commands.ftl
+5en-US/devtools/shared/*.ftl/root/fdroid/build/srclib/MozFennec/devtools/shared/locales/en-US*.ftlen-US/devtools/shared
+5en-US/dom/**/*.ftl/root/fdroid/build/srclib/MozFennec/dom/locales/en-US/dom**/*.ftlen-US/dom
+1en-US/locales-preview/aboutRestricted.ftl/root/fdroid/build/srclib/MozFennec/toolkit/locales-preview/aboutRestricted.ftl
+5en-US/mobile/android/**/*.ftl/root/fdroid/build/srclib/MozFennec/mobile/android/locales/en-US/mobile/android**/*.ftlen-US/mobile/android
+5en-US/netwerk/**/*.ftl/root/fdroid/build/srclib/MozFennec/netwerk/locales/en-US/netwerk**/*.ftlen-US/netwerk
+5en-US/security/**/*.ftl/root/fdroid/build/srclib/MozFennec/security/manager/locales/en-US/security**/*.ftlen-US/security
+5en-US/services/**/*.ftl/root/fdroid/build/srclib/MozFennec/toolkit/locales/en-US/services**/*.ftlen-US/services
+5en-US/toolkit/**/*.ftl/root/fdroid/build/srclib/MozFennec/toolkit/locales/en-US/toolkit**/*.ftlen-US/toolkit

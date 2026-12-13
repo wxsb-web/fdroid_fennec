@@ -1,0 +1,8 @@
+5
+1ImageObjectProcessor.sys.mjs/root/fdroid/build/srclib/MozFennec/dom/manifest/ImageObjectProcessor.sys.mjs
+1Manifest.sys.mjs/root/fdroid/build/srclib/MozFennec/dom/manifest/Manifest.sys.mjs
+1ManifestFinder.sys.mjs/root/fdroid/build/srclib/MozFennec/dom/manifest/ManifestFinder.sys.mjs
+1ManifestIcons.sys.mjs/root/fdroid/build/srclib/MozFennec/dom/manifest/ManifestIcons.sys.mjs
+1ManifestObtainer.sys.mjs/root/fdroid/build/srclib/MozFennec/dom/manifest/ManifestObtainer.sys.mjs
+1ManifestProcessor.sys.mjs/root/fdroid/build/srclib/MozFennec/dom/manifest/ManifestProcessor.sys.mjs
+1ValueExtractor.sys.mjs/root/fdroid/build/srclib/MozFennec/dom/manifest/ValueExtractor.sys.mjs

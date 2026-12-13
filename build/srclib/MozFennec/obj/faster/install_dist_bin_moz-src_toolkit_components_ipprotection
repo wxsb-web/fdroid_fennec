@@ -1,0 +1,24 @@
+5
+1GuardianTypes.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/ipprotection/GuardianTypes.sys.mjs
+1IPPAuthProvider.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/ipprotection/IPPAuthProvider.sys.mjs
+1IPPAutoActivation.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/ipprotection/IPPAutoActivation.sys.mjs
+1IPPChannelFilter.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/ipprotection/IPPChannelFilter.sys.mjs
+1IPPLifecycleHelper.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/ipprotection/IPPLifecycleHelper.sys.mjs
+1IPPNetworkErrorObserver.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/ipprotection/IPPNetworkErrorObserver.sys.mjs
+1IPPNetworkUtils.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/ipprotection/IPPNetworkUtils.sys.mjs
+1IPPNimbusHelper.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/ipprotection/IPPNimbusHelper.sys.mjs
+1IPPProxyManager.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/ipprotection/IPPProxyManager.sys.mjs
+1IPPSessionPrefManager.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/ipprotection/IPPSessionPrefManager.sys.mjs
+1IPPSiteRuleManager.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/ipprotection/IPPSiteRuleManager.sys.mjs
+1IPPSiteRuleProviders.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/ipprotection/IPPSiteRuleProviders.sys.mjs
+1IPPStartupCache.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/ipprotection/IPPStartupCache.sys.mjs
+1IPProtectionActivator.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/ipprotection/IPProtectionActivator.sys.mjs
+1IPProtectionServerlist.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/ipprotection/IPProtectionServerlist.sys.mjs
+1IPProtectionService.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/ipprotection/IPProtectionService.sys.mjs
+1fxa/GuardianClient.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/ipprotection/fxa/GuardianClient.sys.mjs
+1fxa/IPPAndroidAuthProvider.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/ipprotection/fxa/IPPAndroidAuthProvider.sys.mjs
+1fxa/IPPAndroidSignInWatcher.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/ipprotection/fxa/IPPAndroidSignInWatcher.sys.mjs
+1fxa/IPPFxaActivateAuthProvider.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/ipprotection/fxa/IPPFxaActivateAuthProvider.sys.mjs
+1fxa/IPPSignInWatcher.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/ipprotection/fxa/IPPSignInWatcher.sys.mjs
+1gpi/IPPGpiAuthProvider.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/ipprotection/gpi/IPPGpiAuthProvider.sys.mjs
+1tests/IPPDummyAuthProvider.sys.mjs/root/fdroid/build/srclib/MozFennec/toolkit/components/ipprotection/tests/IPPDummyAuthProvider.sys.mjs

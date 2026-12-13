@@ -1,0 +1,131 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.mozilla.appservices",
+    "module": "db-crypto",
+    "version": "162.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "db-crypto-162.0.aar",
+          "url": "db-crypto-162.0.aar",
+          "size": 148190,
+          "sha512": "efe108f14ecc83cc977ee777199a63cfc099d419bb16241359c598a98c25f049a07e502b180564f8300f18345514f6782622d3feadd1705e39818fff9ce7d9d1",
+          "sha256": "ed4eb2def26dbc316458f1f1ad6f7ddaff7bab80782a23fb2a71f2f6d77a78ed",
+          "sha1": "b89a4730793b39ceec9319b617c7c5e208fadf40",
+          "md5": "dde773a0aa816ad4f28f9bea48007b8c"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.java.dev.jna",
+          "module": "jna",
+          "version": {
+            "requires": "5.19.1"
+          },
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "jna",
+              "type": "aar",
+              "extension": "aar"
+            }
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.mozilla.appservices",
+          "module": "full-megazord",
+          "version": {
+            "requires": "162.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "db-crypto-162.0.aar",
+          "url": "db-crypto-162.0.aar",
+          "size": 148190,
+          "sha512": "efe108f14ecc83cc977ee777199a63cfc099d419bb16241359c598a98c25f049a07e502b180564f8300f18345514f6782622d3feadd1705e39818fff9ce7d9d1",
+          "sha256": "ed4eb2def26dbc316458f1f1ad6f7ddaff7bab80782a23fb2a71f2f6d77a78ed",
+          "sha1": "b89a4730793b39ceec9319b617c7c5e208fadf40",
+          "md5": "dde773a0aa816ad4f28f9bea48007b8c"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "db-crypto-162.0-sources.jar",
+          "url": "db-crypto-162.0-sources.jar",
+          "size": 17698,
+          "sha512": "b403ad6dd6588605f5d0e4e666839657744cb482b7ceaef4d316a0edb60416aa595b729b8765d873e4cbfdaf642f8ca16d96977151a1f76a150d86208ebf81cf",
+          "sha256": "745089315db97be9ebbaf1feec92b0682d5a780bb213301da2e2b7fee8711eef",
+          "sha1": "038cf404897c809e0b8c45e7502660cb97ba63ba",
+          "md5": "aa8ffecb75527b7cdcdf4805eb8315b3"
+        }
+      ]
+    }
+  ]
+}

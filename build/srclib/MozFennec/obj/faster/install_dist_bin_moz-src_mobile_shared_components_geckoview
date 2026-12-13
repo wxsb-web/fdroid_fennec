@@ -1,0 +1,14 @@
+5
+1ColorPickerDelegate.sys.mjs/root/fdroid/build/srclib/MozFennec/mobile/shared/components/geckoview/ColorPickerDelegate.sys.mjs
+1FilePickerDelegate.sys.mjs/root/fdroid/build/srclib/MozFennec/mobile/shared/components/geckoview/FilePickerDelegate.sys.mjs
+1GeckoViewPermission.sys.mjs/root/fdroid/build/srclib/MozFennec/mobile/shared/components/geckoview/GeckoViewPermission.sys.mjs
+1GeckoViewPreferences.sys.mjs/root/fdroid/build/srclib/MozFennec/mobile/shared/components/geckoview/GeckoViewPreferences.sys.mjs
+1GeckoViewPrompt.sys.mjs/root/fdroid/build/srclib/MozFennec/mobile/shared/components/geckoview/GeckoViewPrompt.sys.mjs
+1GeckoViewPrompter.sys.mjs/root/fdroid/build/srclib/MozFennec/mobile/shared/components/geckoview/GeckoViewPrompter.sys.mjs
+1GeckoViewPush.sys.mjs/root/fdroid/build/srclib/MozFennec/mobile/shared/components/geckoview/GeckoViewPush.sys.mjs
+1GeckoViewServiceWorker.sys.mjs/root/fdroid/build/srclib/MozFennec/mobile/shared/components/geckoview/GeckoViewServiceWorker.sys.mjs
+1GeckoViewStartup.sys.mjs/root/fdroid/build/srclib/MozFennec/mobile/shared/components/geckoview/GeckoViewStartup.sys.mjs
+1LoginStorageDelegate.sys.mjs/root/fdroid/build/srclib/MozFennec/mobile/shared/components/geckoview/LoginStorageDelegate.sys.mjs
+1PromptCollection.sys.mjs/root/fdroid/build/srclib/MozFennec/mobile/shared/components/geckoview/PromptCollection.sys.mjs
+1SessionStoreFunctions.sys.mjs/root/fdroid/build/srclib/MozFennec/mobile/shared/components/geckoview/SessionStoreFunctions.sys.mjs
+1ShareDelegate.sys.mjs/root/fdroid/build/srclib/MozFennec/mobile/shared/components/geckoview/ShareDelegate.sys.mjs
