@@ -1,0 +1,5 @@
+[
+    "geckoview:assembleRelease",
+    "geckoview:publishReleasePublicationToMavenRepository",
+    ":publishAppServicesAndroid"
+]

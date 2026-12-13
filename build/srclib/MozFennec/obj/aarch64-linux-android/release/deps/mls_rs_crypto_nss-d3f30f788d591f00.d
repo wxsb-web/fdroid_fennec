@@ -1,0 +1,13 @@
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/deps/mls_rs_crypto_nss-d3f30f788d591f00.d: /root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-crypto-nss/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-crypto-nss/src/aead.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-crypto-nss/src/ec.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-crypto-nss/src/ec_signer.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-crypto-nss/src/ecdh.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-crypto-nss/src/kdf.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-crypto-nss/src/mac.rs
+
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/deps/libmls_rs_crypto_nss-d3f30f788d591f00.rlib: /root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-crypto-nss/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-crypto-nss/src/aead.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-crypto-nss/src/ec.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-crypto-nss/src/ec_signer.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-crypto-nss/src/ecdh.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-crypto-nss/src/kdf.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-crypto-nss/src/mac.rs
+
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/deps/libmls_rs_crypto_nss-d3f30f788d591f00.rmeta: /root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-crypto-nss/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-crypto-nss/src/aead.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-crypto-nss/src/ec.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-crypto-nss/src/ec_signer.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-crypto-nss/src/ecdh.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-crypto-nss/src/kdf.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-crypto-nss/src/mac.rs
+
+/root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-crypto-nss/src/lib.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-crypto-nss/src/aead.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-crypto-nss/src/ec.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-crypto-nss/src/ec_signer.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-crypto-nss/src/ecdh.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-crypto-nss/src/kdf.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-crypto-nss/src/mac.rs:

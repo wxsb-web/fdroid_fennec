@@ -1,0 +1,4 @@
+[
+    "/root/fdroid/build/srclib/llvm/build/stage1/clang/bin/clang",
+    "--target=aarch64-linux-android26"
+]

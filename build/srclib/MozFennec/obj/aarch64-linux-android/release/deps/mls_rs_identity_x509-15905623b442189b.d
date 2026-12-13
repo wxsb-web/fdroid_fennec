@@ -1,0 +1,12 @@
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/deps/mls_rs_identity_x509-15905623b442189b.d: /root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-identity-x509/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-identity-x509/src/error.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-identity-x509/src/identity_extractor.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-identity-x509/src/provider.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-identity-x509/src/traits.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-identity-x509/src/util.rs
+
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/deps/libmls_rs_identity_x509-15905623b442189b.rlib: /root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-identity-x509/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-identity-x509/src/error.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-identity-x509/src/identity_extractor.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-identity-x509/src/provider.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-identity-x509/src/traits.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-identity-x509/src/util.rs
+
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/deps/libmls_rs_identity_x509-15905623b442189b.rmeta: /root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-identity-x509/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-identity-x509/src/error.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-identity-x509/src/identity_extractor.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-identity-x509/src/provider.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-identity-x509/src/traits.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-identity-x509/src/util.rs
+
+/root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-identity-x509/src/lib.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-identity-x509/src/error.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-identity-x509/src/identity_extractor.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-identity-x509/src/provider.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-identity-x509/src/traits.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/mls-rs-identity-x509/src/util.rs:

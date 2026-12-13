@@ -1,0 +1,26 @@
+[
+  {
+    "consts": [],
+    "flags": [],
+    "methods": [
+      {
+        "flags": [],
+        "name": "startMonitoring",
+        "params": [
+          {
+            "flags": [
+              "in"
+            ],
+            "type": {
+              "tag": "TD_ASTRING"
+            }
+          }
+        ]
+      }
+    ],
+    "name": "nsIPermissionMonitor",
+    "needs_scriptable": [],
+    "parent": "nsISupports",
+    "uuid": "c5765549-7cf1-4b3d-9baa-5e74282be542"
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "consts": [
+      {
+        "name": "CRASH_TYPE_CRASH",
+        "type": {
+          "tag": "TD_INT32"
+        },
+        "value": 0
+      },
+      {
+        "name": "CRASH_TYPE_HANG",
+        "type": {
+          "tag": "TD_INT32"
+        },
+        "value": 1
+      }
+    ],
+    "flags": [],
+    "methods": [
+      {
+        "flags": [
+          "hasretval"
+        ],
+        "name": "addCrash",
+        "params": [
+          {
+            "flags": [
+              "in"
+            ],
+            "type": {
+              "tag": "TD_INT32"
+            }
+          },
+          {
+            "flags": [
+              "in"
+            ],
+            "type": {
+              "tag": "TD_INT32"
+            }
+          },
+          {
+            "flags": [
+              "in"
+            ],
+            "type": {
+              "tag": "TD_ASTRING"
+            }
+          },
+          {
+            "flags": [
+              "out"
+            ],
+            "type": {
+              "tag": "TD_PROMISE"
+            }
+          }
+        ]
+      }
+    ],
+    "name": "nsICrashService",
+    "needs_scriptable": [],
+    "parent": "nsISupports",
+    "uuid": "70bd93ff-88fa-4600-8af8-57c8d002dbac"
+  }
+]

@@ -1,0 +1,12 @@
+[
+    "compileJava",
+    "compileTestJava",
+    "compileKotlin",
+    "compileTestKotlin",
+    "compileReleaseSources",
+    "compileReleaseUnitTestSources",
+    "compileFocusReleaseSources",
+    "compileFocusReleaseUnitTestSources",
+    "compileKlarReleaseSources",
+    "compileKlarReleaseUnitTestSources"
+]

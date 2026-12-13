@@ -1,0 +1,16 @@
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/deps/scroll-f1c0201f7b9c0483.d: /root/fdroid/build/srclib/MozFennec/third_party/rust/scroll/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/scroll/src/ctx.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/scroll/src/endian.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/scroll/src/error.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/scroll/src/greater.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/scroll/src/leb128.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/scroll/src/lesser.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/scroll/src/pread.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/scroll/src/pwrite.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/scroll/src/../README.md
+
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/deps/libscroll-f1c0201f7b9c0483.rlib: /root/fdroid/build/srclib/MozFennec/third_party/rust/scroll/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/scroll/src/ctx.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/scroll/src/endian.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/scroll/src/error.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/scroll/src/greater.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/scroll/src/leb128.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/scroll/src/lesser.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/scroll/src/pread.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/scroll/src/pwrite.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/scroll/src/../README.md
+
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/deps/libscroll-f1c0201f7b9c0483.rmeta: /root/fdroid/build/srclib/MozFennec/third_party/rust/scroll/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/scroll/src/ctx.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/scroll/src/endian.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/scroll/src/error.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/scroll/src/greater.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/scroll/src/leb128.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/scroll/src/lesser.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/scroll/src/pread.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/scroll/src/pwrite.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/scroll/src/../README.md
+
+/root/fdroid/build/srclib/MozFennec/third_party/rust/scroll/src/lib.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/scroll/src/ctx.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/scroll/src/endian.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/scroll/src/error.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/scroll/src/greater.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/scroll/src/leb128.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/scroll/src/lesser.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/scroll/src/pread.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/scroll/src/pwrite.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/scroll/src/../README.md:

@@ -1,0 +1,8 @@
+[
+    "stage-config",
+    "stage-mach",
+    "stage-extensions",
+    "stage-jstests",
+    "stage-cppunittests",
+    "test-packages-manifest"
+]

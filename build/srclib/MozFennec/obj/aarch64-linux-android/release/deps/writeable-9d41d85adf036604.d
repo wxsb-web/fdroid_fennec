@@ -1,0 +1,14 @@
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/deps/writeable-9d41d85adf036604.d: /root/fdroid/build/srclib/MozFennec/third_party/rust/writeable/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/writeable/src/cmp.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/writeable/src/impls.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/writeable/src/ops.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/writeable/src/parts_write_adapter.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/writeable/src/testing.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/writeable/src/to_string_or_borrow.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/writeable/src/try_writeable.rs
+
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/deps/libwriteable-9d41d85adf036604.rlib: /root/fdroid/build/srclib/MozFennec/third_party/rust/writeable/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/writeable/src/cmp.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/writeable/src/impls.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/writeable/src/ops.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/writeable/src/parts_write_adapter.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/writeable/src/testing.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/writeable/src/to_string_or_borrow.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/writeable/src/try_writeable.rs
+
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/deps/libwriteable-9d41d85adf036604.rmeta: /root/fdroid/build/srclib/MozFennec/third_party/rust/writeable/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/writeable/src/cmp.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/writeable/src/impls.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/writeable/src/ops.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/writeable/src/parts_write_adapter.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/writeable/src/testing.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/writeable/src/to_string_or_borrow.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/writeable/src/try_writeable.rs
+
+/root/fdroid/build/srclib/MozFennec/third_party/rust/writeable/src/lib.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/writeable/src/cmp.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/writeable/src/impls.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/writeable/src/ops.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/writeable/src/parts_write_adapter.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/writeable/src/testing.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/writeable/src/to_string_or_borrow.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/writeable/src/try_writeable.rs:

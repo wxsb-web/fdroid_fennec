@@ -1,0 +1,17 @@
+[
+  {
+    "consts": [],
+    "flags": [],
+    "methods": [
+      {
+        "flags": [],
+        "name": "interrupt",
+        "params": []
+      }
+    ],
+    "name": "mozIInterruptible",
+    "needs_scriptable": [],
+    "parent": "nsISupports",
+    "uuid": "1c06bfd3-76b1-46fa-a64a-db682d478374"
+  }
+]

@@ -1,0 +1,18 @@
+[
+    "common",
+    "awsy",
+    "condprof",
+    "cppunittest",
+    "fuzztest",
+    "jittest",
+    "jsreftest",
+    "mochitest",
+    "perftests",
+    "raptor",
+    "reftest",
+    "talos",
+    "trainhop",
+    "updater-dep",
+    "web-platform",
+    "xpcshell"
+]

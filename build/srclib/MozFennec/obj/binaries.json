@@ -1,0 +1,168 @@
+{
+    "programs": [
+        {
+            "install_target": "dist/bin",
+            "kind": "target",
+            "program": "certutil",
+            "relobjdir": "security/nss/cmd/certutil/certutil_certutil"
+        },
+        {
+            "install_target": "dist/host/bin",
+            "kind": "host",
+            "program": "ld.lld",
+            "relobjdir": "build/unix/elfhack"
+        },
+        {
+            "install_target": "dist/bin",
+            "kind": "target",
+            "program": "libplugin-container.so",
+            "relobjdir": "ipc/app"
+        },
+        {
+            "install_target": "dist/host/bin",
+            "kind": "host",
+            "program": "nsinstall_real",
+            "relobjdir": "config"
+        },
+        {
+            "install_target": "dist/bin",
+            "kind": "target",
+            "program": "pk12util",
+            "relobjdir": "security/nss/cmd/pk12util/pk12util_pk12util"
+        },
+        {
+            "install_target": "dist/host/bin",
+            "kind": "host",
+            "program": "wasm2c",
+            "relobjdir": "config/external/wasm2c_sandbox_compiler"
+        },
+        {
+            "install_target": "dist/bin",
+            "kind": "target",
+            "program": "xpcshell",
+            "relobjdir": "js/xpconnect/shell"
+        }
+    ],
+    "shared_libraries": [
+        {
+            "basename": "EGL_gn",
+            "import_name": "libEGL_angle.so",
+            "install_target": "dist/bin",
+            "lib_name": "libEGL_angle.so",
+            "relobjdir": "third_party/angle/libEGL_gn",
+            "soname": "libEGL_angle.so"
+        },
+        {
+            "basename": "GLESv2_gn",
+            "import_name": "libGLESv2_angle.so",
+            "install_target": "dist/bin",
+            "lib_name": "libGLESv2_angle.so",
+            "relobjdir": "third_party/angle/libGLESv2_gn",
+            "soname": "libGLESv2_angle.so"
+        },
+        {
+            "basename": "clearkey",
+            "import_name": "libclearkey.so",
+            "install_target": "dist/bin",
+            "lib_name": "libclearkey.so",
+            "relobjdir": "media/gmp-clearkey/0.1",
+            "soname": "libclearkey.so"
+        },
+        {
+            "basename": "fake",
+            "import_name": "libfake.so",
+            "install_target": "dist/bin/gmp-fake/1.0",
+            "lib_name": "libfake.so",
+            "relobjdir": "dom/media/fake-cdm",
+            "soname": "libfake.so"
+        },
+        {
+            "basename": "fakeopenh264",
+            "import_name": "libfakeopenh264.so",
+            "install_target": "dist/bin/gmp-fakeopenh264/1.0",
+            "lib_name": "libfakeopenh264.so",
+            "relobjdir": "dom/media/gmp-plugin-openh264",
+            "soname": "libfakeopenh264.so"
+        },
+        {
+            "basename": "freebl3",
+            "import_name": "libfreebl3.so",
+            "install_target": "dist/bin",
+            "lib_name": "libfreebl3.so",
+            "relobjdir": "security/nss/lib/freebl/freebl_freebl3",
+            "soname": "libfreebl3.so"
+        },
+        {
+            "basename": "gkcodecs",
+            "import_name": "libgkcodecs.so",
+            "install_target": "dist/bin",
+            "lib_name": "libgkcodecs.so",
+            "relobjdir": "config/external/gkcodecs",
+            "soname": "libgkcodecs.so"
+        },
+        {
+            "basename": "lgpllibs",
+            "import_name": "liblgpllibs.so",
+            "install_target": "dist/bin",
+            "lib_name": "liblgpllibs.so",
+            "relobjdir": "config/external/lgpllibs",
+            "soname": "liblgpllibs.so"
+        },
+        {
+            "basename": "megazord-so",
+            "import_name": "libmegazord.so",
+            "install_target": "dist/bin",
+            "lib_name": "libmegazord.so",
+            "relobjdir": "third_party/application-services/megazords/fenix-dylib",
+            "soname": "libmegazord.so"
+        },
+        {
+            "basename": "mozavcodec",
+            "import_name": "libmozavcodec.so",
+            "install_target": "dist/bin",
+            "lib_name": "libmozavcodec.so",
+            "relobjdir": "media/ffvpx/libavcodec",
+            "soname": "libmozavcodec.so"
+        },
+        {
+            "basename": "mozavutil",
+            "import_name": "libmozavutil.so",
+            "install_target": "dist/bin",
+            "lib_name": "libmozavutil.so",
+            "relobjdir": "media/ffvpx/libavutil",
+            "soname": "libmozavutil.so"
+        },
+        {
+            "basename": "mozglue",
+            "import_name": "libmozglue.so",
+            "install_target": "dist/bin",
+            "lib_name": "libmozglue.so",
+            "relobjdir": "mozglue/build",
+            "soname": "libmozglue.so"
+        },
+        {
+            "basename": "nss",
+            "import_name": "libnss3.so",
+            "install_target": "dist/bin",
+            "lib_name": "libnss3.so",
+            "relobjdir": "security",
+            "soname": "libnss3.so"
+        },
+        {
+            "basename": "softokn3",
+            "import_name": "libsoftokn3.so",
+            "install_target": "dist/bin",
+            "lib_name": "libsoftokn3.so",
+            "relobjdir": "security/nss/lib/softoken/softoken_softokn3",
+            "soname": "libsoftokn3.so"
+        },
+        {
+            "basename": "xul-real",
+            "import_name": "libxul.so",
+            "install_target": "dist/bin",
+            "lib_name": "libxul.so",
+            "relobjdir": "toolkit/library/build",
+            "soname": "libxul.so"
+        }
+    ]
+}

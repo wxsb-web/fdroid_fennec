@@ -1,0 +1,17 @@
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/deps/uuid-4747e8f2f50f2125.d: /root/fdroid/build/srclib/MozFennec/third_party/rust/uuid/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/uuid/src/builder.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/uuid/src/error.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/uuid/src/parser.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/uuid/src/fmt.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/uuid/src/timestamp.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/uuid/src/v4.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/uuid/src/rng.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/uuid/src/external.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/uuid/src/external/serde_support.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/uuid/src/macros.rs
+
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/deps/libuuid-4747e8f2f50f2125.rlib: /root/fdroid/build/srclib/MozFennec/third_party/rust/uuid/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/uuid/src/builder.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/uuid/src/error.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/uuid/src/parser.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/uuid/src/fmt.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/uuid/src/timestamp.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/uuid/src/v4.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/uuid/src/rng.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/uuid/src/external.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/uuid/src/external/serde_support.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/uuid/src/macros.rs
+
+/root/fdroid/build/srclib/MozFennec/obj/aarch64-linux-android/release/deps/libuuid-4747e8f2f50f2125.rmeta: /root/fdroid/build/srclib/MozFennec/third_party/rust/uuid/src/lib.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/uuid/src/builder.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/uuid/src/error.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/uuid/src/parser.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/uuid/src/fmt.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/uuid/src/timestamp.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/uuid/src/v4.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/uuid/src/rng.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/uuid/src/external.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/uuid/src/external/serde_support.rs /root/fdroid/build/srclib/MozFennec/third_party/rust/uuid/src/macros.rs
+
+/root/fdroid/build/srclib/MozFennec/third_party/rust/uuid/src/lib.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/uuid/src/builder.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/uuid/src/error.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/uuid/src/parser.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/uuid/src/fmt.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/uuid/src/timestamp.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/uuid/src/v4.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/uuid/src/rng.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/uuid/src/external.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/uuid/src/external/serde_support.rs:
+/root/fdroid/build/srclib/MozFennec/third_party/rust/uuid/src/macros.rs:

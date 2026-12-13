@@ -1,0 +1,4 @@
+[
+    "-fprofile-use=/root/fdroid/build/srclib/MozFennec/obj/instrumented/merged.profdata",
+    "-Wno-error=backend-plugin"
+]

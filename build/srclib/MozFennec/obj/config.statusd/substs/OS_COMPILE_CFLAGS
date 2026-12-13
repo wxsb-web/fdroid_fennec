@@ -1,0 +1,5 @@
+[
+    "-DMOZILLA_CLIENT",
+    "-include",
+    "/root/fdroid/build/srclib/MozFennec/obj/mozilla-config.h"
+]

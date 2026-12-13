@@ -1,0 +1,14 @@
+[
+    "--sysroot=/root/fdroid/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/sysroot",
+    "--gcc-toolchain=/root/fdroid/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64",
+    "-fno-short-enums",
+    "-D__ANDROID_UNAVAILABLE_SYMBOLS_ARE_WEAK__",
+    "-Werror=unguarded-availability",
+    "-pthread",
+    "-ffunction-sections",
+    "-fdata-sections",
+    "-fno-math-errno",
+    "-fdiagnostics-absolute-paths",
+    "-faddrsig",
+    "-fPIC"
+]

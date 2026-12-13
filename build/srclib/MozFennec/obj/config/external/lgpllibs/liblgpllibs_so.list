@@ -1,0 +1,7 @@
+../../../media/libsoundtouch/src/wasm2c_rt_mem.o
+../../../media/libsoundtouch/src/wasm2c_rt_minwasi.o
+../../../media/libsoundtouch/src/wasm-rt-impl.o
+../../../media/libsoundtouch/src/wasm-rt-mem-impl.o
+../../../media/libsoundtouch/src/rlboxsoundtouch.wasm.o
+../../../media/libsoundtouch/src/rlbox_wasm2c_thread_locals.o
+../../../media/libsoundtouch/src/RLBoxSoundTouch.o

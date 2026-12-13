@@ -1,0 +1,7 @@
+[
+    "geckoview:lintRelease",
+    ":conventions:lint",
+    ":dependencies:lint",
+    ":publicsuffixlist:lint",
+    ":apksize:lint"
+]

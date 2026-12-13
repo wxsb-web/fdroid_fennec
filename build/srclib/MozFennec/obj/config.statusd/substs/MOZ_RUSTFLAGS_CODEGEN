@@ -1,0 +1,4 @@
+[
+    "-C",
+    "codegen-units=1"
+]

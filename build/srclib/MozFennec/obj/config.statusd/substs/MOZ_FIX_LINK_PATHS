@@ -1,0 +1,3 @@
+[
+    "-Wl,-rpath-link,/root/fdroid/build/srclib/MozFennec/obj/dist/bin"
+]

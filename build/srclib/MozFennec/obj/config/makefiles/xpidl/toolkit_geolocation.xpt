@@ -1,0 +1,17 @@
+[
+  {
+    "consts": [],
+    "flags": [],
+    "methods": [
+      {
+        "flags": [],
+        "name": "stopDevice",
+        "params": []
+      }
+    ],
+    "name": "nsIGeolocationService",
+    "needs_scriptable": [],
+    "parent": "nsISupports",
+    "uuid": "e0d3b40f-7c72-4d08-95d5-a7320c20af14"
+  }
+]

@@ -1,0 +1,5 @@
+[
+    "-I/root/fdroid/build/srclib/MozFennec/obj/dist/system_wrappers",
+    "-include",
+    "/root/fdroid/build/srclib/MozFennec/config/gcc_hidden.h"
+]

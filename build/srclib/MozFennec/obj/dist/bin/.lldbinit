@@ -1,0 +1,12 @@
+script ignore__see_bug_1605268 = True
+
+script topsrcdir = "/root/fdroid/build/srclib/MozFennec"; lldb.debugger.HandleCommand("command source -s true '%s'" % os.path.join(topsrcdir, ".lldbinit"))
+
+settings set symbols.enable-external-lookup true
+
+settings append target.exec-search-paths /root/fdroid/build/srclib/MozFennec/obj/dist/bin
+
+settings append target.debug-file-search-paths /root/fdroid/build/srclib/MozFennec/obj/dist/crashreporter-symbols
+
+settings append target.source-map /builds/worker/workspace/build/src/obj-firefox /root/fdroid/build/srclib/MozFennec/obj
+settings append target.source-map /builds/worker/workspace/build/src /root/fdroid/build/srclib/MozFennec

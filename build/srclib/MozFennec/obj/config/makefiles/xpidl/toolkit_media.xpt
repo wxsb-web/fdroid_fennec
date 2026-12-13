@@ -1,0 +1,126 @@
+[
+  {
+    "consts": [],
+    "flags": [],
+    "methods": [
+      {
+        "flags": [
+          "getter",
+          "hasretval"
+        ],
+        "name": "origin",
+        "params": [
+          {
+            "flags": [
+              "out"
+            ],
+            "type": {
+              "tag": "TD_CSTRING"
+            }
+          }
+        ]
+      },
+      {
+        "flags": [
+          "getter",
+          "hasretval"
+        ],
+        "name": "status",
+        "params": [
+          {
+            "flags": [
+              "out"
+            ],
+            "type": {
+              "tag": "TD_INT32"
+            }
+          }
+        ]
+      }
+    ],
+    "name": "nsIOriginStatusEntry",
+    "needs_scriptable": [],
+    "parent": "nsISupports",
+    "uuid": "1f2d7c8e-5b94-48cf-a5f1-709b6f6d3c4a"
+  },
+  {
+    "consts": [],
+    "flags": [],
+    "methods": [
+      {
+        "flags": [],
+        "name": "onOriginsListLoaded",
+        "params": [
+          {
+            "flags": [
+              "in"
+            ],
+            "type": {
+              "name": "nsIArray",
+              "tag": "TD_INTERFACE_TYPE"
+            }
+          }
+        ]
+      }
+    ],
+    "name": "nsIOriginsListLoadCallback",
+    "needs_scriptable": [],
+    "parent": "nsISupports",
+    "uuid": "9b7f6a4a-8a72-4de4-9157-d45e6e4f9f18"
+  },
+  {
+    "consts": [
+      {
+        "name": "ORIGIN_BLOCKED",
+        "type": {
+          "tag": "TD_INT32"
+        },
+        "value": 0
+      },
+      {
+        "name": "ORIGIN_ALLOWED",
+        "type": {
+          "tag": "TD_INT32"
+        },
+        "value": 1
+      }
+    ],
+    "flags": [],
+    "methods": [
+      {
+        "flags": [],
+        "name": "setCallback",
+        "params": [
+          {
+            "flags": [
+              "in"
+            ],
+            "type": {
+              "name": "nsIOriginsListLoadCallback",
+              "tag": "TD_INTERFACE_TYPE"
+            }
+          }
+        ]
+      },
+      {
+        "flags": [],
+        "name": "removeCallback",
+        "params": [
+          {
+            "flags": [
+              "in"
+            ],
+            "type": {
+              "name": "nsIOriginsListLoadCallback",
+              "tag": "TD_INTERFACE_TYPE"
+            }
+          }
+        ]
+      }
+    ],
+    "name": "nsIWindowsMediaFoundationCDMOriginsListService",
+    "needs_scriptable": [],
+    "parent": "nsISupports",
+    "uuid": "d8a0a9c3-3d0b-4e1a-9a8c-bf542fa318f7"
+  }
+]
