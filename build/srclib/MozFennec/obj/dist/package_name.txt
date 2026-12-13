@@ -1,0 +1,1 @@
+fennec-162.0.multi.android-aarch64
